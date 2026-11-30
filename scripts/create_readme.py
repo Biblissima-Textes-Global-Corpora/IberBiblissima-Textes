@@ -1,5 +1,3 @@
-#!/usr/bin/env python
-# -*- coding: utf-8 -*-
 """
 Statistiques sur un corpus de documents XML-TEI.
 
@@ -38,22 +36,7 @@ NS = {"tei": TEI}
 
 # Intro du README: a remplir manuellement.
 # Son contenu est place au debut du stats/README.md genere.
-INTRO_README = """
-# (Iber)Biblissima-Textes: a XML-TEI corpus of medieval an pre-modern Iberian texts
-
-## The corpus
-
-This repo contains the XML-TEI files of structured litterary texts. 
-These texts have been converted and structured to XML-TEI by Matthias Gille Levenson, 
-from the original OSTA (Old Textual Spanish Archive) maintained by 
-Francisco Gago Jover and Javier Pueyo Mena.
-
-## This repository
-
-This repository contains the texts, the scripts used to generate the statistics,
-and the statistics themselves. And ODD and a schema is also provided.
-
-"""
+INTRO_README = ""
 
 
 def local(tag: str) -> str:
@@ -103,6 +86,9 @@ def parse_file(path: Path):
         "fichier": path.name,
         "titre": "",
         "pb": 0,
+        "cb": 0,
+        "lb": 0,
+        "div": 0,
         "mots": 0,
         "classe_formelle": "",
         "genre": "",
@@ -125,8 +111,11 @@ def parse_file(path: Path):
     if title is not None:
         stats["titre"] = " ".join(title.itertext()).strip()
 
-    # Folios: //tei:pb
+    # Milestones et divisions
     stats["pb"] = len(find_all(root, "pb"))
+    stats["cb"] = len(find_all(root, "cb"))
+    stats["lb"] = len(find_all(root, "lb"))
+    stats["div"] = len(find_all(root, "div"))
 
     # Mots: uniquement dans <tei:text>, header exclu
     if local(root.tag) == "TEI":
@@ -170,7 +159,7 @@ def parse_file(path: Path):
     # Epoque: avant / apres 1500, d'apres les dates du teiHeader
     # (on preferent la date de l'oeuvre (bibl[@type='work']),
     #  sinon l'origDate du msDesc, sinon toute date ISO)
-    stats["epoque"] = "(sans date)"
+    stats["epoque"] = "(no date)"
     candidats = []
     for bibl in find_all(root, "bibl"):
         if (bibl.get("type") or "") == "work":
@@ -198,10 +187,10 @@ def parse_file(path: Path):
         # Regle: apres 1500 si la periode depasse 1500
         # (terminus apres 1500), sinon avant
         if apres is not None:
-            stats["epoque"] = "après 1500" if apres > 1500 else "avant 1500"
+            stats["epoque"] = "after 1500" if apres > 1500 else "before 1500"
         else:
-            stats["epoque"] = ("après 1500" if avant > 1500
-                               else "avant 1500")
+            stats["epoque"] = ("after 1500" if avant > 1500
+                               else "before 1500")
         break
 
     return stats
@@ -237,6 +226,9 @@ def main():
     # Totaux
     nb_textes = len(resultats)
     total_pb = sum(r["pb"] for r in resultats)
+    total_cb = sum(r["cb"] for r in resultats)
+    total_lb = sum(r["lb"] for r in resultats)
+    total_div = sum(r["div"] for r in resultats)
     total_mots = sum(r["mots"] for r in resultats)
 
     # Volumes par catégorisation formelle et par genre
@@ -247,7 +239,7 @@ def main():
     def reagroupe(table):
         nouveau = defaultdict(lambda: [0, 0, 0])
         for k, (t, p, m) in table.items():
-            cle = k if t > SEUIL else "autre"
+            cle = k if t > SEUIL else "other"
             nouveau[cle][0] += t
             nouveau[cle][1] += p
             nouveau[cle][2] += m
@@ -273,8 +265,8 @@ def main():
     for r in resultats:
         if r["erreur"]:
             continue
-        cle = ("Traductions" if r["traduction"] == "oui"
-               else "Oeuvres originales")
+        cle = ("Translations" if r["traduction"] == "oui"
+               else "Original works")
         vol_trad[cle][0] += 1
         vol_trad[cle][1] += r["pb"]
         vol_trad[cle][2] += r["mots"]
@@ -284,58 +276,61 @@ def main():
     for r in resultats:
         if r["erreur"]:
             continue
-        cle = ("Manuscrits" if r["manuscrit"] == "oui"
-               else "Imprimés")
+        cle = ("Manuscripts" if r["manuscrit"] == "oui"
+               else "Print")
         vol_msc[cle][0] += 1
         vol_msc[cle][1] += r["pb"]
         vol_msc[cle][2] += r["mots"]
 
     # Rapport console
     print("=" * 60)
-    print("STATISTIQUES DU CORPUS")
+    print("CORPUS STATISTICS")
     print("=" * 60)
-    print(f"Dossier                    : {dossier}")
-    print(f"Nombre total de textes     : {nb_textes}")
-    print(f"Nombre total de folios (pb): {total_pb}")
-    print(f"Nombre total de tokens     : {total_mots}")
+    print(f"Folder                     : {dossier}")
+    print(f"Total texts                : {nb_textes}")
+    print(f"Total folios (pb)          : {total_pb}")
+    print(f"Total columns (cb)         : {total_cb}")
+    print(f"Total lines (lb)           : {total_lb}")
+    print(f"Total divisions (div)      : {total_div}")
+    print(f"Total tokens               : {total_mots}")
     nb_trad = sum(1 for r in resultats if r["traduction"] == "oui")
-    # print(f"Textes traductions        : {nb_trad}")
+    print(f"Translated texts          : {nb_trad}")
     print()
 
-    print("Par catégorisation formelle:")
+    print("By formal categorisation:")
     for k, (t, p, m) in par_volume(vol_formelle.items()):
-        print(f"  {k:<20} textes: {t:>4}   folios: {p:>6}   mots: {m:>9}")
+        print(f"  {k:<20} texts: {t:>4}   folios: {p:>6}   tokens: {m:>9}")
     print()
 
-    print("Par sous-genre:")
+    print("By genre:")
     for k, (t, p, m) in par_volume(vol_genre.items()):
-        print(f"  {k:<20} textes: {t:>4}   folios: {p:>6}   mots: {m:>9}")
+        print(f"  {k:<20} texts: {t:>4}   folios: {p:>6}   tokens: {m:>9}")
     print()
 
-    print("Traductions et oeuvres originales:")
+    print("Translations / original works:")
     for k, (t, p, m) in par_volume(vol_trad.items()):
-        print(f"  {k:<20} textes: {t:>4}   folios: {p:>6}   mots: {m:>9}")
+        print(f"  {k:<20} texts: {t:>4}   folios: {p:>6}   tokens: {m:>9}")
     print()
 
-    print("Manuscrits / imprimés:")
+    print("Manuscripts / print:")
     for k, (t, p, m) in par_volume(vol_msc.items()):
-        print(f"  {k:<20} textes: {t:>4}   folios: {p:>6}   mots: {m:>9}")
+        print(f"  {k:<20} texts: {t:>4}   folios: {p:>6}   tokens: {m:>9}")
     print()
 
     erreurs = [r for r in resultats if r["erreur"]]
     if erreurs:
-        print(f"Attention, {len(erreurs)} fichier(s) en erreur:")
+        print(f"Warning: {len(erreurs)} file(s) with errors:")
         for r in erreurs:
             print(f"  {r['fichier']}: {r['erreur']}")
         print()
 
     # Liste complète des oeuvres (stdout)
-    print("Liste des oeuvres:")
+    print("List of works:")
     for i, r in enumerate(sorted(resultats,
                                  key=lambda x: (x["titre"] or
                                                  x["fichier"]).lower()), 1):
         titre = r["titre"] or r["fichier"]
-        mention = " (traduction)" if r["traduction"] == "oui" else ""
+        mention = " (translation)" if r["traduction"] == "oui" else ""
         print(f"  {i:>3}. {titre}{mention}  [{r['fichier']}]")
     print()
 
@@ -345,15 +340,17 @@ def main():
     stats_dir.mkdir(exist_ok=True)
 
     tex_out = stats_dir / "tei_stats.tex"
-    write_latex(tex_out, dossier, nb_textes, total_pb, total_mots,
+    write_latex(tex_out, dossier, nb_textes, total_pb, total_cb,
+                total_lb, total_div, total_mots,
                 vol_formelle, vol_genre, nb_trad, vol_trad, vol_msc,
                 resultats)
-    print(f"Tableaux LaTeX écrits dans: {tex_out}")
+    print(f"LaTeX tables written to: {tex_out}")
 
     # Export Markdown
     md_out = stats_dir / "tei_stats.md"
     readme_out = Path("README.md")
-    write_markdown(md_out, dossier, nb_textes, total_pb, total_mots,
+    write_markdown(md_out, dossier, nb_textes, total_pb, total_cb,
+                   total_lb, total_div, total_mots,
                    nb_trad, vol_trad, vol_msc, vol_formelle, vol_genre,
                    vol_formelle_brut, vol_genre_brut, resultats)
     # README a la racine: intro (via INTRO_README) + les stats
@@ -362,7 +359,7 @@ def main():
     readme_out.write_text(
         (intro + "\n\n" if intro else "") + contenu_md,
         encoding="utf-8")
-    print(f"README écrit dans: {readme_out}")
+    print(f"README written to: {readme_out}")
 
 
 LATEX_SPECIAL = {"\\": r"\textbackslash{}",
@@ -376,32 +373,36 @@ def latex_escape(s):
     return "".join(LATEX_SPECIAL.get(c, c) for c in str(s))
 
 
-def write_latex(path, dossier, nb_textes, total_pb, total_mots,
+def write_latex(path, dossier, nb_textes, total_pb, total_cb,
+                total_lb, total_div, total_mots,
                 vol_formelle, vol_genre, nb_traductions, vol_trad,
                 vol_msc, resultats):
     """Écrit les tableaux LaTeX (totaux et volumes par catégorie)."""
     lignes = []
-    lignes.append("% Généré automatiquement par tei_stats.py")
+    lignes.append("% Generated automatically by tei_stats.py")
     lignes.append("\\begin{table}[h]")
     lignes.append("  \\centering")
-    lignes.append("  \\caption{Totaux du corpus}")
+    lignes.append("  \\caption{Corpus totals}")
     lignes.append("  \\begin{tabular}{lr}")
     lignes.append("    \\hline")
-    lignes.append("    Textes & %d \\\\" % nb_textes)
+    lignes.append("    Texts & %d \\\\" % nb_textes)
     lignes.append("    Folios (\\texttt{pb}) & %d \\\\" % total_pb)
-    lignes.append("    Mots & %s \\\\" % f"{total_mots:,}".replace(",", "\\,"))
+    lignes.append("    Columns (\\texttt{cb}) & %d \\\\" % total_cb)
+    lignes.append("    Lines (\\texttt{lb}) & %d \\\\" % total_lb)
+    lignes.append("    Divisions (\\texttt{div}) & %d \\\\" % total_div)
+    lignes.append("    Tokens & %s \\\\" % f"{total_mots:,}".replace(",", "\\,"))
     lignes.append("    \\hline")
     lignes.append("  \\end{tabular}")
     lignes.append("\\end{table}")
     lignes.append("")
 
-    for titre_tab, table in (("Manuscrits / imprimés",
+    for titre_tab, table in (("Manuscripts / print",
                               vol_msc),
-                             ("Traductions / oeuvres originales",
+                             ("Translations / original works",
                               vol_trad),
-                             ("Catégorisation formelle ",
+                             ("Formal categorisation (\\texttt{catRef})",
                               vol_formelle),
-                             ("Sous-genre",
+                             ("Genre (\\texttt{catRef})",
                               vol_genre)):
         if not table:
             continue
@@ -410,7 +411,7 @@ def write_latex(path, dossier, nb_textes, total_pb, total_mots,
         lignes.append("  \\caption{%s}" % titre_tab)
         lignes.append("  \\begin{tabular}{lrrr}")
         lignes.append("    \\hline")
-        lignes.append("    Catégorie & Textes & Folios & Mots \\\\")
+        lignes.append("    Category & Texts & Folios & Tokens \\\\")
         lignes.append("    \\hline")
         for k, (t, p, m) in par_volume(table.items()):
             lignes.append("    %s & %d & %d & %s \\\\"
@@ -428,7 +429,7 @@ def table_md(lignes, table):
     """Écrit un tableau Markdown d'une table de volumes."""
     if not table:
         return
-    lignes.append("| Catégorie | Textes | Folios | Tokens |")
+    lignes.append("| Category | Texts | Folios | Tokens |")
     lignes.append("|---|---:|---:|---:|")
     t_tot = p_tot = m_tot = 0
     for k, (t, p, m) in par_volume(table.items()):
@@ -441,57 +442,59 @@ def table_md(lignes, table):
     lignes.append("")
 
 
-def write_markdown(path, dossier, nb_textes, total_pb, total_mots,
+def write_markdown(path, dossier, nb_textes, total_pb, total_cb,
+                   total_lb, total_div, total_mots,
                    nb_trad, vol_trad, vol_msc, vol_formelle, vol_genre,
                    vol_formelle_brut, vol_genre_brut, resultats):
     """Écrit le rapport Markdown détaillé par catégorie."""
     lignes = []
-    lignes.append("# Statistiques du corpus")
+    lignes.append("# Corpus statistics")
     lignes.append("")
-    lignes.append(f"Dossier analysé : `{dossier}`")
+    lignes.append(f"Analysed folder: `{dossier}`")
     lignes.append("")
 
     # Totaux
-    lignes.append("## Totaux")
+    lignes.append("## Totals")
     lignes.append("")
-    lignes.append("| Indicateur | Valeur |")
+    lignes.append("| Indicator | Value |")
     lignes.append("|---|---:|")
-    lignes.append(f"| Textes | {nb_textes} |")
-    lignes.append(f"| Traductions | {nb_trad} |")
-    lignes.append(f"| Oeuvres originales | {nb_textes - nb_trad} |")
+    lignes.append(f"| Texts | {nb_textes} |")
     lignes.append(f"| Folios (`pb`) | {total_pb} |")
+    lignes.append(f"| Columns (`cb`) | {total_cb} |")
+    lignes.append(f"| Lines (`lb`) | {total_lb} |")
+    lignes.append(f"| Divisions (`div`) | {total_div} |")
     lignes.append(f"| Tokens | {total_mots:,} |".replace(",", "\u202f"))
     lignes.append("")
 
     # Traductions / originales (detail)
-    lignes.append("## Traductions / oeuvres originales")
+    lignes.append("## Translations / original works")
     lignes.append("")
     table_md(lignes, vol_trad)
 
     # Manuscrits / non manuscrits
-    lignes.append("## Manuscrits / imprimés")
+    lignes.append("## Manuscripts / print")
     lignes.append("")
     table_md(lignes, vol_msc)
 
     # Categorisation formelle
-    lignes.append("## Catégorisation formelle")
+    lignes.append("## Formal categorisation (catRef)")
     lignes.append("")
-    lignes.append("### Vue regroupée (classes de plus de 4 textes, "
-                  "sinon « autre »)")
+    lignes.append("### Grouped view (classes with more than 4 texts, "
+                  "otherwise “other”)")
     lignes.append("")
     table_md(lignes, vol_formelle)
-    lignes.append("### Détail par classe (toutes classes, sans fusion)")
+    lignes.append("### Breakdown by class (all classes, no merging)")
     lignes.append("")
     table_md(lignes, vol_formelle_brut)
 
     # Genre
-    lignes.append("## Sous-genre")
+    lignes.append("## Genre (catRef)")
     lignes.append("")
-    lignes.append("### Vue regroupée (classes de plus de 4 textes, "
-                  "sinon « autre »)")
+    lignes.append("### Grouped view (classes with more than 4 texts, "
+                  "otherwise “other”)")
     lignes.append("")
     table_md(lignes, vol_genre)
-    lignes.append("### Détail par classe (toutes classes, sans fusion)")
+    lignes.append("### Breakdown by class (all classes, no merging)")
     lignes.append("")
     table_md(lignes, vol_genre_brut)
 
@@ -503,34 +506,34 @@ def write_markdown(path, dossier, nb_textes, total_pb, total_mots,
             if r["erreur"]:
                 continue
             if analyse == "formelle":
-                cle = r["classe_formelle"] or "(sans classe formelle)"
+                cle = r["classe_formelle"] or "(no formal class)"
             elif analyse == "genre":
-                cle = r["genre"] or "(sans genre)"
+                cle = r["genre"] or "(no genre)"
             elif analyse == "epoque":
-                cle = r["epoque"] or "(sans date)"
+                cle = r["epoque"] or "(no date)"
             else:  # traduction
-                cle = ("Traductions" if r["traduction"] == "oui"
-                       else "Oeuvres originales")
+                cle = ("Translations" if r["traduction"] == "oui"
+                       else "Original works")
             titre = r["titre"] or r["fichier"]
-            mention = " *(traduction)*" if r["traduction"] == "oui" else ""
+            mention = " *(translation)*" if r["traduction"] == "oui" else ""
             groupes[cle].append(titre + mention)
         for cle in groupes:
             groupes[cle] = sorted(groupes[cle], key=str.lower)
         return groupes
 
     for titre_section, analyse in (
-            ("Classification des oeuvres par catégorisation formelle",
+            ("Classification of works by formal categorisation",
              "formelle"),
-            ("Classification des oeuvres par genre", "sous-genre"),
-            ("Classification des oeuvres: traductions et originales",
+            ("Classification of works by genre", "genre"),
+            ("Classification of works: translations and originals",
              "traduction"),
-            ("Classification des oeuvres: avant / après 1500",
+            ("Classification of works: before / after 1500",
              "epoque")):
         lignes.append(f"## {titre_section}")
         lignes.append("")
         groupes = titres_par(analyse)
         if not any(groupes.values()):
-            lignes.append("Aucun texte catégorisé pour cette analyse.")
+            lignes.append("No texts categorised for this analysis.")
             lignes.append("")
             continue
         for cle in sorted(groupes, key=lambda c: c.lower()):
