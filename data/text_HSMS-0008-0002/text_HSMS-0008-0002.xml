@@ -52,9 +52,7 @@
                 <publisher>Publié dans le cadre de Biblissima-textes à partir de
                     matériaux publiés auparavant.</publisher>
                 <availability status="restricted">
-                    <licence
-                        target="http://creativecommons.org/licenses/by-nc-sa/4.0/"
-                        >Creative Commons Attribution Non Commercial Share Alike
+                    <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution Non Commercial Share Alike
                         4.0 International</licence>
                 </availability>
             </publicationStmt>
@@ -73,15 +71,11 @@
                     <publisher>Hispanic Seminary of Medieval Studies</publisher>
                     <date when="2026-03-07"/>
                     <availability status="restricted">
-                        <licence
-                            target="http://creativecommons.org/licenses/by-nc-sa/4.0/"
-                            >Creative Commons Attribution Non Commercial Share
+                        <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution Non Commercial Share
                             Alike 4.0 International</licence>
                     </availability>
                     <note>Projet OSTA (Old Spanish Textual Archive). Source des
-                        données: <ptr
-                            target="https://raw.githubusercontent.com/hispanicseminary/OSTA/refs/heads/main/transcriptions/TEXT.M19.txt"
-                        />, v 1.0.</note>
+                        données: <ptr target="https://raw.githubusercontent.com/hispanicseminary/OSTA/refs/heads/main/transcriptions/TEXT.M19.txt"/>, v 1.0.</note>
                 </bibl>
                 <!--La source premi&#232;re: le projet OSTA-->
 
@@ -89,17 +83,12 @@
                 <!--On va cat&#233;goriser la classe frbr et la forme<-->
                 <bibl ana="#frbr.work" type="work">
                     <title>Las virtudes del romero</title>
-                    <author
-                        corresp="https://database.factgrid.de/entity/Q1076054"
-                            ><surname>de
-                            Vilanova</surname><forename>Arnau</forename></author><date
-                        notBefore-iso="1260" notAfter-iso="1311">1260 -
+                    <author corresp="https://database.factgrid.de/entity/Q1076054"><surname>de
+                            Vilanova</surname><forename>Arnau</forename></author><date notBefore-iso="1260" notAfter-iso="1311">1260 -
                         1311</date>
                     <idno type="HSMS-WORK">HSMS-0008-0002</idno>
                     <idno type="beta-texid">1862</idno>
-                    <idno type="factgrid-id"
-                        corresp="https://database.factgrid.de/entity/Q1084078"
-                        >Q1084078</idno>
+                    <idno type="factgrid-id" corresp="https://database.factgrid.de/entity/Q1084078">Q1084078</idno>
                     <idno type="biblissima-id"/>
                     <idno type="BNF-id"/>
                     <idno type="BNE-id"/>
@@ -128,15 +117,11 @@
                     <msIdentifier>
                         <settlement>Bethesda</settlement>
                         <!--Un identifiant de biblioth&#232;que id&#233;alement-->
-                        <repository
-                            corresp="https://database.factgrid.de/entity/Q743757"
-                            >National Library of Medicine</repository>
+                        <repository corresp="https://database.factgrid.de/entity/Q743757">National Library of Medicine</repository>
                         <!--Un identifiant de biblioth&#232;que id&#233;alement-->
                         <idno type="cote">WZ 240 L697 1519</idno>
                         <idno type="HSMS-ID">HSMS-0008</idno>
-                        <idno type="factgrid-id"
-                            corresp="https://database.factgrid.de/entity/Q1064754"
-                            >Q1064754</idno>
+                        <idno type="factgrid-id" corresp="https://database.factgrid.de/entity/Q1064754">Q1064754</idno>
                         <idno type="biblissima-id"/>
                         <!--Manuscrit-->
                         <!--Manuscrit-->
@@ -152,9 +137,7 @@
                         <msItem xml:id="HSMS-0008-0002">
                             <locus>29rb-31va</locus>
                             <idno type="beta-cnum">13381</idno>
-                            <idno type="factgrid-cnum"
-                                corresp="https://database.factgrid.de/entity/Q1056255"
-                                >Q1056255</idno>
+                            <idno type="factgrid-cnum" corresp="https://database.factgrid.de/entity/Q1056255">Q1056255</idno>
                             <incipit>Dice maestre Arnaldo de Villanova que él
                                 andando por el mundo a buscar las ciencias
                                 filosofales que hubo de llegar a la ciudad de
@@ -220,18 +203,13 @@
             </editorialDecl>
             <refsDecl n="physical">
                 <citeStructure unit="page" match="//body//pb" use="@n">
-                    <citeStructure unit="column" match=".//cb" use="@n"
-                        delim=".">
-                        <citeStructure unit="line" match=".//lb" use="@n"
-                            delim="."/>
+                    <citeStructure unit="column" match="dap:self-closing(cb)" use="@n" delim=".">
+                        <citeStructure unit="line" match="dap:self-closing(lb)" use="@n" delim="."/>
                     </citeStructure>
                 </citeStructure>
-            </refsDecl>
-            <refsDecl n="default">
-                <citeStructure match="/TEI/text/body/div" use="@n"
-                    unit="chapter">
-                    <citeStructure match=".//milestone[@unit='section']"
-                        use="@n" unit="section" delim="."/>
+            </refsDecl><refsDecl n="default">
+                <citeStructure match="/TEI/text/body/div" use="@n" unit="chapter">
+                    <citeStructure match=".//milestone[@unit='section']" use="@n" unit="section" delim="."/>
                 </citeStructure>
             </refsDecl>
             <classDecl>
@@ -247,29 +225,23 @@
                     </category>
                 </taxonomy>
                 <!--Merci &#224; Morgane PICA pour son aide sur l'adaptation &#224; la mod&#233;lisation FRBR-->
-                <taxonomy xml:id="frbr"
-                    sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/">
+                <taxonomy xml:id="frbr" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/">
                     <bibl>
                         <title>Catégories FRBRoo</title>
                     </bibl>
-                    <category xml:id="frbr.work"
-                        sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F1">
+                    <category xml:id="frbr.work" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F1">
                         <catDesc>Work</catDesc>
                     </category>
-                    <category xml:id="frbr.expression"
-                        sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F2">
+                    <category xml:id="frbr.expression" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F2">
                         <catDesc>Expression</catDesc>
                     </category>
-                    <category xml:id="frbr.manifestation"
-                        sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F3">
+                    <category xml:id="frbr.manifestation" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F3">
                         <catDesc>Manifestation</catDesc>
                     </category>
-                    <category xml:id="frbr.manifestation_singleton"
-                        sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F4">
+                    <category xml:id="frbr.manifestation_singleton" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F4">
                         <catDesc>Manifestation Singleton</catDesc>
                     </category>
-                    <category xml:id="frbr.item"
-                        sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F5">
+                    <category xml:id="frbr.item" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F5">
                         <catDesc>Item</catDesc>
                     </category>
                 </taxonomy>
@@ -309,8 +281,7 @@
                 <head><lb break="yes"/><hi rend="rubrique"><g ref="#calderon1"/>
                         Aqui comiençan las reçebtas del ro<lb break="no"/>mero
                         en que declara las grandes virtu<lb break="no"/>des que
-                        tiene: &amp; otras reçebtas muy <lb break="yes"
-                        />marauillosas.</hi>
+                        tiene: &amp; otras reçebtas muy <lb break="yes"/>marauillosas.</hi>
                 </head>
                 <div type="section" n="1">
                     <p><lb break="yes"/><hi rend="initiale" n="4">M</hi>Uy
@@ -326,8 +297,7 @@
                             obra<lb break="no"/>ras &amp; curaras infinitas
                         passiones de en<lb break="no"/>fermedades &amp;
                         primeramente este confor<lb break="no"/>ta mucho el
-                        coraçon &amp; da fortaleza alos <lb break="yes"
-                        />miembros enflaquecidos &amp; cura alos q<ex>ue</ex>
+                        coraçon &amp; da fortaleza alos <lb break="yes"/>miembros enflaquecidos &amp; cura alos q<ex>ue</ex>
                         <lb break="yes"/>tiemblan la cabeça: &amp; las manos
                         &amp; qui<lb break="no"/>ta las manzillas dela cara
                         &amp; conserua a <lb break="yes"/>la persona que se
@@ -337,9 +307,7 @@
                             la<lb break="no"/>grima q<ex>ue</ex> empache la
                         vista todo lo des<lb break="no"/>haze &amp; sana &amp;
                         ponlo por tres vezes. O<lb break="no"/>trosy aprouecha
-                        mucho a aq<ex>ue</ex>llos o aq<ex>ue</ex><lb break="no"
-                        />llas q<ex>ue</ex> touieren enlos miembros algund <lb
-                            break="yes"/>mal &amp; se vntaren con este azeyte
+                        mucho a aq<ex>ue</ex>llos o aq<ex>ue</ex><lb break="no"/>llas q<ex>ue</ex> touieren enlos miembros algund <lb break="yes"/>mal &amp; se vntaren con este azeyte
                         seran sa<lb break="no"/>nos. Otrosy aprouecha<ex>n</ex>
                         a todos los do<lb break="no"/>lores de frialdad o de
                         humor descendien<lb break="no"/>tes coyunturas. Otrosy
@@ -347,8 +315,7 @@
                         de colica &amp; a<lb break="no"/>prouechan alas
                         enfermedades d<ex>e</ex>las mu<lb break="no"/>geres de
                         tañimiento dela madre Otro<lb break="no"/>sy aprouechan
-                        a qualesquier enfermos <lb break="yes"/>de postemas. <lb
-                            break="yes"/></p>
+                        a qualesquier enfermos <lb break="yes"/>de postemas. <lb break="yes"/></p>
                 </div>
                 <div type="section" n="2">
                     <head><hi rend="rubrique"><g ref="#calderon1"/> Otra
@@ -359,32 +326,20 @@
                             <corr>t</corr>
                             <sic>t</sic>
                         </choice>o muy ma<lb break="no"/>rauilloso de como se ha
-                        de <lb break="yes"/>sacar el azeyte dela flor del <lb
-                            break="yes"/>romero. Sepas que maestre <lb
-                            break="yes"/>arnaldo de villa noua esta<ex>n</ex>do
+                        de <lb break="yes"/>sacar el azeyte dela flor del <lb break="yes"/>romero. Sepas que maestre <lb break="yes"/>arnaldo de villa noua esta<ex>n</ex>do
                         en Bauilo<lb break="no"/>nia estaua ende vn moro muy
                         grande fi<lb break="no"/>losofo &amp; maestro en
                         medecina &amp; era muy <lb break="yes"/>grande
-                        astrologo. &amp; rogole muy ahinca<lb break="no"
-                        />damente quele enseñasse hazer el olio <lb break="yes"
-                            />d<ex>e</ex>la flor del romero: &amp; el moro le
+                        astrologo. &amp; rogole muy ahinca<lb break="no"/>damente quele enseñasse hazer el olio <lb break="yes"/>d<ex>e</ex>la flor del romero: &amp; el moro le
                         dixo pu-es <pb n="29v"/>
                         <fw rend="titre-courant">Las virtudes del Romero.</fw>
                         <cb type="double-column"/><lb break="yes"/>te he
                         enseñado las virtudes del rome<lb break="no"/>ro.
                         Plazeme de te enseñar a hazer el a<lb break="no"/>zeyte
-                        dela flor del. &amp; dixo el moro al chris<lb break="no"
-                        />tiano. Amigo sabe que vna delas mas <lb break="yes"
-                        />exçelentes virtudes quel romero tiene <lb break="yes"
-                        />es en flor que se haze assy como miel ha <lb
-                            break="yes"/>manera de balsamo &amp; es muy grande
+                        dela flor del. &amp; dixo el moro al chris<lb break="no"/>tiano. Amigo sabe que vna delas mas <lb break="yes"/>exçelentes virtudes quel romero tiene <lb break="yes"/>es en flor que se haze assy como miel ha <lb break="yes"/>manera de balsamo &amp; es muy grande
                             se<lb break="no"/>creto en medeçina: &amp; la manera
                         del di<lb break="no"/>cho olio de como se ha de hazer es
-                        esta. <lb break="yes"/><hi rend="initiale" n="4"
-                        >T</hi>Oma la flor del romero q<ex>ue</ex> sea <lb
-                            break="yes"/>limpia y pura y metela en v<lb
-                            break="no"/>na redoma de vidrio &amp; hin<lb
-                            break="no"/>chela muy bie<ex>n</ex> dela flor en
+                        esta. <lb break="yes"/><hi rend="initiale" n="4">T</hi>Oma la flor del romero q<ex>ue</ex> sea <lb break="yes"/>limpia y pura y metela en v<lb break="no"/>na redoma de vidrio &amp; hin<lb break="no"/>chela muy bie<ex>n</ex> dela flor en
                             ma<lb break="no"/>nera que no aya alli otra cosa:
                         saluo q<ex>ue</ex>
                         <lb break="yes"/>ella sea pura: &amp; sea bien atapada
@@ -396,8 +351,7 @@
                         &amp; dexela estar al <lb break="yes"/>sol &amp; al
                         sereno por treynta dias despues <lb break="yes"/>quitalo
                         de alli &amp; abrela &amp; colareys lo q<ex>ue</ex>
-                        <lb break="yes"/>dentro hallardes en manera que dela <lb
-                            break="yes"/>flor no caya cosa alguna: con vn paño
+                        <lb break="yes"/>dentro hallardes en manera que dela <lb break="yes"/>flor no caya cosa alguna: con vn paño
                             <lb break="yes"/>delgado de lino limpio &amp; sea
                         bien espre<lb break="no"/>mido que no quede cosa alguna
                         de olio <lb break="yes"/>enla flor &amp; ello sea puesto
@@ -405,8 +359,7 @@
                         muy bien como de <lb break="yes"/>antes estaua &amp; sea
                         puesta al sol &amp; al sere<lb break="no"/>no por
                         cinquenta dias &amp; hazer se ha espe<lb break="no"/>so
-                        como miel &amp; despues el dicho olio sea <lb
-                            break="yes"/>bien guardado &amp; coneste olio
+                        como miel &amp; despues el dicho olio sea <lb break="yes"/>bien guardado &amp; coneste olio
                         vntaras <lb break="yes"/>alos pacientes &amp; enfermos
                         enlos loga<lb break="no"/>res en q<ex>ue</ex> se
                         sintieren pena &amp; passion. Ansi <lb break="yes"/>al
@@ -419,32 +372,23 @@
                         <choice>
                             <corr>a</corr>
                             <sic>a</sic>
-                        </choice>l grand dolor que esta enel cele<lb break="no"
-                        />bro: &amp; avn alos paños delos ojos &amp; ma<lb
-                            break="no"/>culas &amp; lagrima. E ansi mesmo
+                        </choice>l grand dolor que esta enel cele<lb break="no"/>bro: &amp; avn alos paños delos ojos &amp; ma<lb break="no"/>culas &amp; lagrima. E ansi mesmo
                         alimpia <lb break="yes"/>todas &amp; qualesquier ma<choice>
                             <corr>n</corr>
                             <sic>n</sic>
                         </choice>zillas que es<lb break="no"/>te enel rostro.
                         &amp; assy mesmo tiene virtud <lb break="yes"/>que
-                        conserua &amp; guarda en su jouentud: &amp; <lb
-                            break="yes"/><choice>
+                        conserua &amp; guarda en su jouentud: &amp; <lb break="yes"/><choice>
                             <sic>&amp;</sic>
                             <corr/>
-                        </choice> tambien alas nubes que se hazen en <cb
-                            type="double-column"/><lb break="yes"/>los ojos:
+                        </choice> tambien alas nubes que se hazen en <cb type="double-column"/><lb break="yes"/>los ojos:
                         &amp; al paño &amp; ala lagrima. E pa<lb break="no"/>ra
-                        curar esto toma ala noche &amp; hecha v<lb break="no"
-                        />na gota de aqueste olio enel ojo que esta <lb
-                            break="yes"/>&amp; aquesto se haga por tres vezes
+                        curar esto toma ala noche &amp; hecha v<lb break="no"/>na gota de aqueste olio enel ojo que esta <lb break="yes"/>&amp; aquesto se haga por tres vezes
                         &amp; lue<lb break="no"/>go sera sano &amp; guarido el
                         paciente &amp; que<lb break="no"/>da la vista muy clara
                         &amp; buena: &amp; assy cu<lb break="no"/>ra todos los
                         males del cuerpo maraui<lb break="no"/>llosamente. E
-                        sabed que haze prueua d<ex>e</ex>l <lb break="yes"
-                        />balsamo que sy vna gota deste olio lan<lb break="no"
-                        />çares enel agua luego se yra alo fondo. <lb
-                            break="yes"/>juntamente assi como si fuesse balsamo.
+                        sabed que haze prueua d<ex>e</ex>l <lb break="yes"/>balsamo que sy vna gota deste olio lan<lb break="no"/>çares enel agua luego se yra alo fondo. <lb break="yes"/>juntamente assi como si fuesse balsamo.
                             <lb break="yes"/>Otrosy dize q<ex>ue</ex> sy la flor
                         del romero &amp; las <lb break="yes"/>hojas del cañamo
                         verdes o secas fuere<ex>n</ex>
@@ -452,16 +396,13 @@
                         &amp; <lb break="yes"/>la pusieren a<choice>
                             <corr> </corr>
                             <sic/>
-                        </choice>cozer hasta que mengue vn <lb break="yes"
-                        />tercio &amp; tenga hecha vna estufa de ma<lb
-                            break="no"/>dera o en vn baño arteficial: &amp; se
+                        </choice>cozer hasta que mengue vn <lb break="yes"/>tercio &amp; tenga hecha vna estufa de ma<lb break="no"/>dera o en vn baño arteficial: &amp; se
                         lauare <lb break="yes"/>enel mes dos vezes: &amp; lo
                         continuare se<lb break="no"/>pa que biuira sano enlos
                         dias que dios <lb break="yes"/>le prometio &amp; sin
                         ninguna enfermedad &amp; <lb break="yes"/>renouarse ha
                         su carne en juuentud del a<lb break="no"/>guila. E
-                        secreto es de fuera dela medeci<lb break="no"/>na. <lb
-                            break="yes"/></p>
+                        secreto es de fuera dela medeci<lb break="no"/>na. <lb break="yes"/></p>
                 </div>
                 <div type="section" n="3">
                     <head><hi rend="rubrique"><g ref="#calderon1"/> Otra
@@ -472,8 +413,7 @@
                             <sic>x</sic>
                         </choice>o este moro que <lb break="yes"/>la flor del
                         romero echada <lb break="yes"/>enla miel: E primero sea
-                            <lb break="yes"/>espumada la miel. Antes <lb
-                            break="yes"/>que la dicha flor sea echada. &amp;
+                            <lb break="yes"/>espumada la miel. Antes <lb break="yes"/>que la dicha flor sea echada. &amp;
                         assi que <lb break="yes"/>despues sea hecho letuario
                         della ha ma<lb break="no"/>nera de miel rosada. &amp;
                         assy que la perso<lb break="no"/>na que lo continuare a
@@ -509,14 +449,11 @@
                         </choice> trabajo <lb break="yes"/>por auer conel
                         conuersacion de mucha <lb break="yes"/>amistança &amp;
                         esto hazia por sacar del mo<lb break="no"/>ro algunos
-                        secretos filosofales &amp; esta<ex>n</ex>do <lb
-                            break="yes"/>assi en su amistança dixole con grand
+                        secretos filosofales &amp; esta<ex>n</ex>do <lb break="yes"/>assi en su amistança dixole con grand
                             di<lb break="no"/>ligencia rogandole que por bondad
-                        le q<ex>u</ex><hi rend="superscript">i</hi><lb
-                            break="no"/>siesse dezir &amp; enseñar las virtudes
+                        le q<ex>u</ex><hi rend="superscript">i</hi><lb break="no"/>siesse dezir &amp; enseñar las virtudes
                         que el <lb break="yes"/>romero hauia &amp; ha
-                            q<ex>ue</ex> enfermedades ap<ex>ro</ex><lb
-                            break="no"/>uechaua: &amp; esso mesmo que lo
+                            q<ex>ue</ex> enfermedades ap<ex>ro</ex><lb break="no"/>uechaua: &amp; esso mesmo que lo
                         enseñasse <lb break="yes"/>a sacar el olio dela flor
                         &amp; para que enfer<lb break="no"/>medades aprouechaua.
                         E el moro le res<lb break="no"/>pondio que vno delos
@@ -526,18 +463,14 @@
                         que jamas a ninguno ha<lb break="no"/>uia reuelado nin
                         enseñado tales cosas. <lb break="yes"/>Empero pues quel
                         le rogaua &amp; co<ex>n</ex> muy <lb break="yes"/>grand
-                        diligencia de saber los muchos &amp; <lb break="yes"
-                        />grandes secretos encerrados &amp; escondi<lb
-                            break="no"/>dos delas virtudes del romero: queria
+                        diligencia de saber los muchos &amp; <lb break="yes"/>grandes secretos encerrados &amp; escondi<lb break="no"/>dos delas virtudes del romero: queria
                             <lb break="yes"/>saber que el con mucho amor gelo
                             q<ex>ue</ex>ria <lb break="yes"/>enseñar &amp;
                         declarar. Lo que nunca hasta <lb break="yes"/>oy hauia
                         hecho a criatura ninguna. E <lb break="yes"/>esto hazia
                         por vn solo dios en vnidad. <lb break="yes"/>Que todas
                         las cosas crio para seruidu<ex>m</ex><lb break="no"/>bre
-                        delos hombres. &amp; dixole el sobredi<lb break="no"
-                        />cho moro q<ex>ue</ex> vna delas mas exçellentes <lb
-                            break="yes"/>cosas delas virtudes que el romero en
+                        delos hombres. &amp; dixole el sobredi<lb break="no"/>cho moro q<ex>ue</ex> vna delas mas exçellentes <lb break="yes"/>cosas delas virtudes que el romero en
                             <lb break="yes"/>sy ha: es que la su flor sy fuere
                         puesta en <lb break="yes"/>el mosto quando sale delas
                         vbas &amp; her<lb break="no"/>uiere conella. E si por
@@ -545,15 +478,11 @@
                         buen vino pu<lb break="no"/>ro oliente tinto &amp;
                         hierua hasta que men<lb break="no"/>gue el tercio. E
                         tome el vino conla flor <lb break="yes"/>&amp; beua
-                        dello hasta que sienta en si su sa-lud <cb
-                            type="double-column"/><lb break="yes"/>E avn assi
+                        dello hasta que sienta en si su sa-lud <cb type="double-column"/><lb break="yes"/>E avn assi
                         mismo sana &amp; cura todas <lb break="yes"/>las
                         enfermedades del dolor del estoma<lb break="no"/>go que
                         viene por partes de frialdad: O <lb break="yes"/>por
-                        pujamiento de colora. O de mucha <lb break="yes"
-                        />fleuma: &amp; sana todo gomito: &amp; avn sa<lb
-                            break="no"/>na a todos los que han dolor enla yja<lb
-                            break="no"/>da que es de frialdad. o de
+                        pujamiento de colora. O de mucha <lb break="yes"/>fleuma: &amp; sana todo gomito: &amp; avn sa<lb break="no"/>na a todos los que han dolor enla yja<lb break="no"/>da que es de frialdad. o de
                             congelamien<lb break="no"/>to de piedra &amp; purga
                         el estomago &amp; sa<lb break="no"/>na a los que tienen
                         colica passio: E la cu<lb break="no"/>ra es en vn
@@ -565,10 +494,7 @@
                         accidente. E mas aproue<lb break="no"/>cha alos que
                         pierden el comer. E el olor <lb break="yes"/>de aquel
                         vino conforta el celebro &amp; ale<lb break="no"/>gra
-                        todos los sentidos del cuerpo &amp; si ti<lb break="no"
-                        />empo fuere que el mosto hallares fazlo <lb break="yes"
-                        />heruir conla flor &amp; demedie el tercio. E <lb
-                            break="yes"/>para todas estas passiones suso dichas
+                        todos los sentidos del cuerpo &amp; si ti<lb break="no"/>empo fuere que el mosto hallares fazlo <lb break="yes"/>heruir conla flor &amp; demedie el tercio. E <lb break="yes"/>para todas estas passiones suso dichas
                             <lb break="yes"/>&amp; enfermedades beua dello assy
                         como <lb break="yes"/>te he dicho del vino &amp; luego
                         sera cura<lb break="no"/>do &amp; sano de qualquier
@@ -576,9 +502,7 @@
                         humor corrien<lb break="no"/>te &amp; fortefica todos
                         los miembros del cu<lb break="no"/>erpo &amp; conserua
                         &amp; conforta propriamen<lb break="no"/>te la
-                        substancia del cuerpo. &amp; haze soste<lb break="no"
-                        />ner la juuentud &amp; quien vsare a beuer a<lb
-                            break="no"/>queste mosto: o el vino nunca sera
+                        substancia del cuerpo. &amp; haze soste<lb break="no"/>ner la juuentud &amp; quien vsare a beuer a<lb break="no"/>queste mosto: o el vino nunca sera
                             cor<lb break="no"/>rompido su cuerpo de postemacion.
                         E <lb break="yes"/>sy lauare su rostro co<ex>n</ex>el
                         vino o conel mo<lb break="no"/>sto renouara su rostro en
@@ -589,8 +513,7 @@
                         &amp; curadas. E mas <lb break="yes"/>guaresçe las
                         fistolas &amp; otras quales qui<lb break="no"/>er
                         plagas. E sy alguno estouiere en<lb break="no"/>fermo
-                            d<ex>e</ex> luengo tiempo &amp; estouiere muy <lb
-                            break="yes"/>flaco tome del pan &amp; tuestelo al
+                            d<ex>e</ex> luengo tiempo &amp; estouiere muy <lb break="yes"/>flaco tome del pan &amp; tuestelo al
                         huego <lb break="yes"/>&amp; metalo enel vino o mosto
                         &amp; acostum<lb break="no"/>brelo a comer &amp; dar le
                         ha mucha alegria <lb break="yes"/>enel coraçon &amp;
@@ -599,8 +522,7 @@
                         vino sea aguado co<ex>n</ex> agua <pb n="30v"/>
                         <fw rend="titre-courant">Las virtudes del Romero</fw>
                         <cb type="double-column"/><lb break="yes"/>de luuia
-                        cocha conla flor del romero &amp; <lb break="yes"
-                            />continua<ex>n</ex>dolos a beuer guaresçe alos
+                        cocha conla flor del romero &amp; <lb break="yes"/>continua<ex>n</ex>dolos a beuer guaresçe alos
                             ti<lb break="no"/>sicos. E este secreto medicinal es
                             proua<lb break="no"/>do çiertamente. E mas aprouecha
                         este <lb break="yes"/>vino alos que han fiebres
@@ -611,9 +533,7 @@
                             <corr>r</corr>
                             <sic>r</sic>
                         </choice>auilloso que no se puede <lb break="yes"/>hazer
-                        fina atriaca sin ello: y aprouecha <lb break="yes"
-                        />contra las viandas venenosas &amp; contra <lb
-                            break="yes"/>todo venino &amp; ponçoña: y aprouecha
+                        fina atriaca sin ello: y aprouecha <lb break="yes"/>contra las viandas venenosas &amp; contra <lb break="yes"/>todo venino &amp; ponçoña: y aprouecha
                         a <lb break="yes"/>los que tiemblan las manos y la
                         cabeça <lb break="yes"/>y aprouecha mucho alas passiones
                             d<ex>e</ex>las <lb break="yes"/>mugeres humidas de
@@ -629,10 +549,7 @@
                         rostro. Otrosy toma la flor <lb break="yes"/>del romero
                         &amp; hazla heruir en agua has<lb break="no"/>ta que
                         mengue la meytad del agua &amp; be<lb break="no"/>ue
-                        della que ha donde te sentieres em<lb break="no"
-                        />bargado &amp; lleno el estomago de malos <lb
-                            break="yes"/>humores. Sepas que quanto mal to<lb
-                            break="no"/>uieres enel cuerpo de todo seras sano
+                        della que ha donde te sentieres em<lb break="no"/>bargado &amp; lleno el estomago de malos <lb break="yes"/>humores. Sepas que quanto mal to<lb break="no"/>uieres enel cuerpo de todo seras sano
                         &amp; <lb break="yes"/>conseruado. <lb break="yes"/></p>
                 </div>
                 <div type="section" n="5">
@@ -645,9 +562,7 @@
                         noble &amp; laua la ca<lb break="no"/>ra &amp; las
                         sienes y sepas que nu<ex>n</ex><lb break="no"/>ca te
                         envejeceras nin se te arrugaran <lb break="yes"/>las
-                        arrugas del rostro &amp; quitar se ha<ex>n</ex> las <lb
-                            break="yes"/>manzillas del rostro &amp; rugas. <lb
-                            break="yes"/></p>
+                        arrugas del rostro &amp; quitar se ha<ex>n</ex> las <lb break="yes"/>manzillas del rostro &amp; rugas. <lb break="yes"/></p>
                 </div>
                 <div type="section" n="6">
                     <head><hi rend="rubrique"><g ref="#calderon1"/> Otra
@@ -659,16 +574,13 @@
                         muelelos &amp; haz los <lb break="yes"/>poluos <choice>
                             <corr>&amp; ponlos</corr>
                             <sic/>
-                        </choice> en vn paño delgado <cb type="double-column"
-                            /><lb break="yes"/>nueuo &amp; frega los dientes
+                        </choice> en vn paño delgado <cb type="double-column"/><lb break="yes"/>nueuo &amp; frega los dientes
                         conello &amp; tor<lb break="no"/>nar se han blancos
-                        &amp; nu<ex>n</ex>ca cayra en<ex>e</ex>llos <lb
-                            break="yes"/>gusano: ni niguijon q<ex>ue</ex> come
+                        &amp; nu<ex>n</ex>ca cayra en<ex>e</ex>llos <lb break="yes"/>gusano: ni niguijon q<ex>ue</ex> come
                         los die<ex>n</ex>tes <lb break="yes"/><choice>
                             <corr>E si los ouiere enlos dientes.</corr>
                             <sic/>
-                        </choice> cahersehan &amp; no cayra cancer enla bo<lb
-                            break="no"/>ca: ni enfermedad enella &amp; los
+                        </choice> cahersehan &amp; no cayra cancer enla bo<lb break="no"/>ca: ni enfermedad enella &amp; los
                         dientes <lb break="yes"/>&amp; muelas seran firmes &amp;
                         sanos. <lb break="yes"/></p>
                 </div>
@@ -692,12 +604,10 @@
                     <p><lb break="yes"/><hi rend="initiale" n="4">E</hi> Otrosy
                         toma la flor del ro<lb break="no"/>mero &amp; con pan de
                         centeno <lb break="yes"/>comela ansi en ayunas &amp;
-                            to<lb break="no"/>das las enfermedades de tu <lb
-                            break="yes"/>cuerpo seran sanas. Assi de hombre
+                            to<lb break="no"/>das las enfermedades de tu <lb break="yes"/>cuerpo seran sanas. Assi de hombre
                             co<lb break="no"/>mo de muger. E sy las vsares a
                         comer <lb break="yes"/>nunca seras enfermo. Ni la muger
-                        sera <lb break="yes"/>enferma dela madre. <lb
-                            break="yes"/></p>
+                        sera <lb break="yes"/>enferma dela madre. <lb break="yes"/></p>
                 </div>
                 <div type="section" n="9">
                     <head><hi rend="rubrique"><g ref="#calderon1"/> Otra
@@ -712,8 +622,7 @@
                             <corr> </corr>
                             <sic/>
                         </choice>menos: &amp; sye<ex>m</ex><lb break="no"/>pre
-                        seras sano: &amp; seras renouado como <lb break="yes"
-                        />el aguila. <lb break="yes"/></p>
+                        seras sano: &amp; seras renouado como <lb break="yes"/>el aguila. <lb break="yes"/></p>
                 </div>
                 <div type="section" n="10">
                     <head><hi rend="rubrique"><g ref="#calderon1"/> Otra
@@ -723,8 +632,7 @@
                         vsaras sahumar tu ca<lb break="no"/>mara o palacio
                             co<ex>n</ex>el romero <lb break="yes"/>sepas que
                             fuyra<ex>n</ex> las culebras <lb break="yes"/>&amp;
-                            salama<ex>n</ex>quesas &amp; todas las <lb
-                            break="yes"/>malas cosas q<ex>ue</ex>sta<ex>n</ex>
+                            salama<ex>n</ex>quesas &amp; todas las <lb break="yes"/>malas cosas q<ex>ue</ex>sta<ex>n</ex>
                         ala vmidad &amp; faze sa<lb break="no"/>na la casa. </p>
                 </div>
                 <div type="section" n="11">
@@ -735,9 +643,7 @@
                         corteza d<ex>e</ex>l ro<ex>m</ex>ero &amp; po<ex>n</ex>
                         <lb break="yes"/>lo sobre el borrajo &amp; atauiate la
                             <lb break="yes"/>cabeça &amp; r<ex>e</ex>scibe el
-                        vmo por las <lb break="yes"/>narizes q<ex>u</ex><hi
-                            rend="superscript">a</hi>ndo estes arromadi-zado <pb
-                            n="31r"/>
+                        vmo por las <lb break="yes"/>narizes q<ex>u</ex><hi rend="superscript">a</hi>ndo estes arromadi-zado <pb n="31r"/>
                         <fw rend="titre-courant">Las virtudes del Romero Fo.
                             xxxj</fw>
                         <cb type="double-column"/><lb break="yes"/>&amp; luego
@@ -752,8 +658,7 @@
                         vino que no sea azedo <lb break="yes"/>nin aya mal
                         sabor. Toma la <lb break="yes"/>flor del romero ponla
                         dentro <lb break="yes"/>enla tinaja &amp; conserualo: E
-                            <lb break="yes"/>esto sea quando se trassiega. <lb
-                            break="yes"/></p>
+                            <lb break="yes"/>esto sea quando se trassiega. <lb break="yes"/></p>
                 </div>
                 <div type="section" n="13">
                     <head><hi rend="rubrique"><g ref="#calderon1"/> Otra
@@ -775,14 +680,11 @@
                         pongalas <lb break="yes"/>enel ag<choice>
                             <corr>u</corr>
                             <sic>u</sic>
-                        </choice>a fasta que mengue el tercio: &amp; <lb
-                            break="yes"/>haganle baño con ella &amp; sude conel
+                        </choice>a fasta que mengue el tercio: &amp; <lb break="yes"/>haganle baño con ella &amp; sude conel
                         &amp; gu<lb break="no"/>arde bie<choice>
                             <sic>ñ</sic>
                             <corr>n</corr>
-                        </choice> el sudor &amp; vselo por algunos <lb
-                            break="yes"/>dias &amp; sera guarido: <lb
-                            break="yes"/></p>
+                        </choice> el sudor &amp; vselo por algunos <lb break="yes"/>dias &amp; sera guarido: <lb break="yes"/></p>
                 </div>
                 <div type="section" n="15">
                     <head><hi rend="rubrique"><g ref="#calderon1"/> Otra
@@ -816,8 +718,7 @@
                         aguisada <lb break="yes"/>sin espeçias. Saluo sy fuere
                         canela y a<lb break="no"/>çafran enla salsa: &amp; la
                         canela sea hecha<lb break="no"/>da enel caldo conlas
-                        sopas. <cb type="double-column"/><lb break="yes"/><hi
-                            rend="initiale" n="4">T</hi>Oma hermodatiles
+                        sopas. <cb type="double-column"/><lb break="yes"/><hi rend="initiale" n="4">T</hi>Oma hermodatiles
                             monda<lb break="no"/>dos de dentro y d<ex>e</ex>
                         fuera &amp; me<lb break="no"/>dia onça de Turbit
                             monda<lb break="no"/>do de dentro y de fuera. Jten
@@ -846,8 +747,7 @@
                         sano &amp; su<lb break="no"/>elda la quebradura. Para
                         esto mismo <lb break="yes"/>toma los pelos d<ex>e</ex>la
                         liebre co<ex>n</ex>facionados <lb break="yes"/>conla
-                        miel. &amp; hazlos pildoras &amp; dalos <lb break="yes"
-                        />a comer. &amp; sabe q<ex>ue</ex> muy ayna consuelda.
+                        miel. &amp; hazlos pildoras &amp; dalos <lb break="yes"/>a comer. &amp; sabe q<ex>ue</ex> muy ayna consuelda.
                             <lb break="yes"/>E dixo el dicho moro que sy el
                         dicho ro<lb break="no"/>mero de su hoja echares enel
                         vino tinto <lb break="yes"/>&amp; sacares ag<choice>
@@ -855,8 +755,7 @@
                             <sic>u</sic>
                         </choice>a ardiente que sea fina. cu<lb break="no"/>ra
                         toda fleuma: &amp; toda sarna: E lauan<lb break="no"/>do
-                        conella el cancer curalo: E la fistola <lb break="yes"
-                        />marauillosamente. <lb break="yes"/></p>
+                        conella el cancer curalo: E la fistola <lb break="yes"/>marauillosamente. <lb break="yes"/></p>
                 </div>
                 <div type="section" n="18">
                     <head><hi rend="rubrique"><g ref="#calderon1"/> Recebta para
@@ -866,56 +765,41 @@
                         toma pesso de vna o<lb break="no"/>chaua de piedra
                             yma<ex>n</ex> y sea <lb break="yes"/>bien molida: y
                         toma peso d<ex>e</ex>
-                        <lb break="yes"/>vn tomin de limadura de A<lb break="no"
-                        />zero: y confacionalo en vno y dalo a be<lb break="no"
-                        />uer con vna poca de miel al que esta en<lb break="no"
-                        />fermo por espacio de treynta dias: &amp; lue<lb
-                            break="no"/>go haras emplasto para que le pongas <lb
-                            break="yes"/>enla q<ex>ue</ex>bradura en aquesta
+                        <lb break="yes"/>vn tomin de limadura de A<lb break="no"/>zero: y confacionalo en vno y dalo a be<lb break="no"/>uer con vna poca de miel al que esta en<lb break="no"/>fermo por espacio de treynta dias: &amp; lue<lb break="no"/>go haras emplasto para que le pongas <lb break="yes"/>enla q<ex>ue</ex>bradura en aquesta
                         manera. To<lb break="no"/>ma vna parte de sangre de
                         Drago: E <pb n="31v"/>
                         <fw rend="titre-courant">Decima Distincion</fw>
                         <cb type="double-column"/><lb break="yes"/>otra de
                         almastiga &amp; otra parte de enci<lb break="no"/>enso
-                        macho &amp; otra parte de pez griega: <lb break="yes"
-                        />&amp; todo esto sea muy bien molido cada v<lb
-                            break="no"/>no sobre sy: &amp; desque sean bien
+                        macho &amp; otra parte de pez griega: <lb break="yes"/>&amp; todo esto sea muy bien molido cada v<lb break="no"/>no sobre sy: &amp; desque sean bien
                         molidos <lb break="yes"/>todos aquestos materiales &amp;
                             sea<ex>n</ex> todos <lb break="yes"/>muy bien
                         encorporados en vno. &amp; avn se<lb break="no"/>an
-                        todos ellos hechos pesos yguales ta<ex>n</ex><lb
-                            break="no"/>to de vno como de otro. &amp; assy que
+                        todos ellos hechos pesos yguales ta<ex>n</ex><lb break="no"/>to de vno como de otro. &amp; assy que
                             de<lb break="no"/>ues de hazer de todo lo sobre
                         dicho em<lb break="no"/>plasto en vna caçuela
-                            en<ex>e</ex>l huego: &amp; haz <lb break="yes"
-                        />emplasto &amp; po<ex>n</ex>lo enla quebradura &amp;
+                            en<ex>e</ex>l huego: &amp; haz <lb break="yes"/>emplasto &amp; po<ex>n</ex>lo enla quebradura &amp;
                         sea <cb type="double-column"/><lb break="yes"/>renouado
                         de diez en diez dias hasta tre<lb break="no"/>ynta dias
-                        &amp; sera sano el paciente. <lb break="yes"/><hi
-                            rend="initiale" n="4">Y</hi>Ten para esta enfermedad
+                        &amp; sera sano el paciente. <lb break="yes"/><hi rend="initiale" n="4">Y</hi>Ten para esta enfermedad
                             d<ex>e</ex>
-                        <lb break="yes"/>los quebrados toma la ra<lb break="no"
-                        />yz de vna yerua que se lla<lb break="no"/>ma brusco.
+                        <lb break="yes"/>los quebrados toma la ra<lb break="no"/>yz de vna yerua que se lla<lb break="no"/>ma brusco.
                         &amp; muelela bien &amp; <lb break="yes"/>çernida &amp;
                         dala a beuer al quebrado dos <lb break="yes"/>vezes cada
                         dia en vn huebo y este quin<lb break="no"/>ze dias enla
-                        cama que no se leua<ex>n</ex>te &amp; lue<lb break="no"
-                        />go sera sano. <foreign xml:lang="lat"><g
-                                ref="#calderon1"/> Deo gratias.</foreign>
+                        cama que no se leua<ex>n</ex>te &amp; lue<lb break="no"/>go sera sano. <foreign xml:lang="lat"><g ref="#calderon1"/> Deo gratias.</foreign>
                     </p>
                 </div>
             </div>
             <div type="sommaire" n="index">
-                <p><cb type="double-column"/><lb break="yes"/><hi
-                        rend="rubrique">Aqui comiença la tabla del presente
+                <p><cb type="double-column"/><lb break="yes"/><hi rend="rubrique">Aqui comiença la tabla del presente
                             li<lb break="no"/>bro llamado Maçer q<ex>ue</ex>
                         habla delos man<lb break="no"/>tenimie<ex>n</ex>tos. El
                             q<ex>u</ex><hi rend="superscript">a</hi>l
                             co<ex>n</ex>tiene .x. distincio<ex>n</ex>es.</hi>
                     <lb break="yes"/><g ref="#calderon1"/> El prohemio.
                         fo<ex>lio</ex>. j. <lb break="yes"/>El prologo
-                        fo<ex>lio</ex>. ii. <lb break="yes"/>Por q<ex>u</ex><hi
-                        rend="superscript">a</hi>l razon fue menester de ser
+                        fo<ex>lio</ex>. ii. <lb break="yes"/>Por q<ex>u</ex><hi rend="superscript">a</hi>l razon fue menester de ser
                         halla<lb break="no"/>da la fisica fo<ex>lio</ex>. ii.
                         <lb break="yes"/>De como fue hallada la sciencia dela fi<choice>
                         <corr>sica fo<ex>lio</ex>. iij.</corr>
@@ -927,83 +811,53 @@
                     trigo fo<ex>lio</ex>. v: <lb break="yes"/>Capitulo .ii. del
                     çenteno. fo<ex>lio</ex>. v. <lb break="yes"/>Capitulo .iii.
                     dela çebada. fo<ex>lio</ex>. vi. <lb break="yes"/>Capitulo
-                    .iiij. dela auena. fo<ex>lio</ex>. vi. <lb break="yes"
-                    />Capitulo .v. del mijo. fo<ex>lio</ex>. vi. <lb break="yes"
-                    />Capitulo .vi. del arroz fo<ex>lio</ex>. vi. <lb
-                        break="yes"/><g ref="#calderon1"/> La segunda tiene
+                    .iiij. dela auena. fo<ex>lio</ex>. vi. <lb break="yes"/>Capitulo .v. del mijo. fo<ex>lio</ex>. vi. <lb break="yes"/>Capitulo .vi. del arroz fo<ex>lio</ex>. vi. <lb break="yes"/><g ref="#calderon1"/> La segunda tiene
                     .iiii. cap<ex>itu</ex>los. fo vi. <lb break="yes"/>Capitulo
-                    .j. delas hauas. fo<ex>lio</ex>. vi <lb break="yes"
-                    />Capitulo .ii. delos garuanços fo<ex>lio</ex>. vi. <lb
-                        break="yes"/>Ca<ex>pitulo</ex> .iii. d<ex>e</ex>los
-                    aruejones &amp; aruejas: fo<ex>lio</ex>. vii: <lb
-                        break="yes"/>Capitulo .iiij. delas lantejas.
-                        fo<ex>lio</ex>. vii. <lb break="yes"/><g
-                        ref="#calderon1"/> La .iii. distincion .vii.
-                        cap<ex>itu</ex>los. fo<ex>lio</ex>. vii. <lb break="yes"
-                        />Ca<ex>pitulo</ex> .j. d<ex>e</ex>las
+                    .j. delas hauas. fo<ex>lio</ex>. vi <lb break="yes"/>Capitulo .ii. delos garuanços fo<ex>lio</ex>. vi. <lb break="yes"/>Ca<ex>pitulo</ex> .iii. d<ex>e</ex>los
+                    aruejones &amp; aruejas: fo<ex>lio</ex>. vii: <lb break="yes"/>Capitulo .iiij. delas lantejas.
+                        fo<ex>lio</ex>. vii. <lb break="yes"/><g ref="#calderon1"/> La .iii. distincion .vii.
+                        cap<ex>itu</ex>los. fo<ex>lio</ex>. vii. <lb break="yes"/>Ca<ex>pitulo</ex> .j. d<ex>e</ex>las
                         co<ex>n</ex>dicio<ex>n</ex>es d<ex>e</ex>las yeruas.
                         fo<ex>lio</ex>. vii <lb break="yes"/>Capitulo .ii. delas
                     coles. fo<ex>lio</ex>. vii. <lb break="yes"/>Capitulo .iii.
-                    delas espinacas. fo<ex>lio</ex>. vii. <lb break="yes"
-                        />Ca<ex>pitulo</ex> .iiii d<ex>e</ex>las vorrajas o
-                        le<ex>n</ex>guabuey. fo<ex>lio</ex>. vii <lb break="yes"
-                        />Cap<ex>itulo</ex> .v. delas lechugas. fo<ex>lio</ex>.
+                    delas espinacas. fo<ex>lio</ex>. vii. <lb break="yes"/>Ca<ex>pitulo</ex> .iiii d<ex>e</ex>las vorrajas o
+                        le<ex>n</ex>guabuey. fo<ex>lio</ex>. vii <lb break="yes"/>Cap<ex>itulo</ex> .v. delas lechugas. fo<ex>lio</ex>.
                     viii <lb break="yes"/>Cap<ex>itulo</ex> .vi. delas
-                    verdolagas. fo<ex>lio</ex>. viii. <lb break="yes"
-                        />Cap<ex>itulo</ex> .vii. delas hortigas.
+                    verdolagas. fo<ex>lio</ex>. viii. <lb break="yes"/>Cap<ex>itulo</ex> .vii. delas hortigas.
                     fo<ex>lio</ex>. viii. <lb break="yes"/><g ref="#calderon1"/>
                     La .iiii. distincion .vii. cap<ex>itu</ex>los.
                         fo<ex>lio</ex>. viii. <lb break="yes"/>Cap<ex>itulo</ex>
-                    .j. delos rauanos fo<ex>lio</ex>. viii. <lb break="yes"
-                        />Cap<ex>itulo</ex> .ii. delas çanahorias
+                    .j. delos rauanos fo<ex>lio</ex>. viii. <lb break="yes"/>Cap<ex>itulo</ex> .ii. delas çanahorias
                     fo<ex>lio</ex>. viii. <lb break="yes"/>Cap<ex>itulo</ex>
-                    .iii. delos nabos: fo<ex>lio</ex>. vii. <cb
-                        type="double-column"/><lb break="yes"/>Cap<ex>itulo</ex>
-                    .iiii. delas cebollas. fo<ex>lio</ex>. ix. <lb break="yes"
-                    />Capitulo .v. delos puerros. fo<ex>lio</ex>. ix. <lb
-                        break="yes"/>Capitulo .vi. delos ajos. fo: ix. <lb
-                        break="yes"/>Capitulo .vii. delas cheriuias.
-                        fo<ex>lio</ex>. ix. <lb break="yes"/><g ref="#calderon1"
-                    /> La .v. distincion .xxx. cap<ex>itu</ex>los.
+                    .iii. delos nabos: fo<ex>lio</ex>. vii. <cb type="double-column"/><lb break="yes"/>Cap<ex>itulo</ex>
+                    .iiii. delas cebollas. fo<ex>lio</ex>. ix. <lb break="yes"/>Capitulo .v. delos puerros. fo<ex>lio</ex>. ix. <lb break="yes"/>Capitulo .vi. delos ajos. fo: ix. <lb break="yes"/>Capitulo .vii. delas cheriuias.
+                        fo<ex>lio</ex>. ix. <lb break="yes"/><g ref="#calderon1"/> La .v. distincion .xxx. cap<ex>itu</ex>los.
                         fo<ex>lio</ex>. ix. <lb break="yes"/>Ca<ex>pitulo</ex>
-                    .i. de todas las frutas. fo<ex>lio</ex>. ix. <lb break="yes"
-                    />Capitulo .ii. d<ex>e</ex>las calabaças. fo<ex>lio</ex>.
+                    .i. de todas las frutas. fo<ex>lio</ex>. ix. <lb break="yes"/>Capitulo .ii. d<ex>e</ex>las calabaças. fo<ex>lio</ex>.
                     xi. <lb break="yes"/>Capitulo .iii. delas alcaparras.
                         fo<ex>lio</ex>. xii. <lb break="yes"/>Capitu<ex>lo</ex>
-                    .iiii. delas verengenas. fo<ex>lio</ex>. xii. <lb
-                        break="yes"/>Capitulo .v. delos esparragos.
+                    .iiii. delas verengenas. fo<ex>lio</ex>. xii. <lb break="yes"/>Capitulo .v. delos esparragos.
                         fo<ex>lio</ex>. xii. <lb break="yes"/>Ca<ex>pitulo</ex>
                     .vi. d<ex>e</ex>los pepinos &amp; coho<ex>m</ex>bros.
                         fo<ex>lio</ex>. xii. <lb break="yes"/>Ca<ex>pitulo</ex>
-                    .vii. delas vadeas &amp; melones. fo<ex>lio</ex>. xii. <lb
-                        break="yes"/>Ca<ex>pitulo</ex> .viii. d<ex>e</ex> higos
-                    frescos &amp; pasad<ex>os</ex>. fo<ex>lio</ex>. xiii. <lb
-                        break="yes"/>Ca<ex>pitulo</ex> .ix. d<ex>e</ex> vuas
-                    frescas &amp; pasadas. fo<ex>lio</ex>. xiii. <lb break="yes"
-                    />Capitulo .x. delas moras. fo: xiii. <lb break="yes"
-                    />Capitulo .xi. delas mançanas. fo<ex>lio</ex>. xiii. <lb
-                        break="yes"/>Cap<ex>itulo</ex> .xii. delas peras.
+                    .vii. delas vadeas &amp; melones. fo<ex>lio</ex>. xii. <lb break="yes"/>Ca<ex>pitulo</ex> .viii. d<ex>e</ex> higos
+                    frescos &amp; pasad<ex>os</ex>. fo<ex>lio</ex>. xiii. <lb break="yes"/>Ca<ex>pitulo</ex> .ix. d<ex>e</ex> vuas
+                    frescas &amp; pasadas. fo<ex>lio</ex>. xiii. <lb break="yes"/>Capitulo .x. delas moras. fo: xiii. <lb break="yes"/>Capitulo .xi. delas mançanas. fo<ex>lio</ex>. xiii. <lb break="yes"/>Cap<ex>itulo</ex> .xii. delas peras.
                         fo<ex>lio</ex>. xiii <lb break="yes"/>Ca<ex>pitulo</ex>
-                    .xiii. delos membrillos. fo<ex>lio</ex>. xiiii. <lb
-                        break="yes"/>Cap<ex>itulo</ex> .xiiii. delas seruas.
+                    .xiii. delos membrillos. fo<ex>lio</ex>. xiiii. <lb break="yes"/>Cap<ex>itulo</ex> .xiiii. delas seruas.
                         fo<ex>lio</ex>. xiiii <lb break="yes"/>Ca<ex>pitulo</ex>
                     .xv: d<ex>e</ex>los duraznos &amp; p<ex>ri</ex>scos.
-                        fo<ex>lio</ex>. xiiii. <lb break="yes"
-                        />Ca<ex>pitulo</ex> .xvi. delos aluarcoques.
-                        fo<ex>lio</ex>. xiiii. <lb break="yes"
-                        />Ca<ex>pitulo</ex> .xvii. delas ciruelas
+                        fo<ex>lio</ex>. xiiii. <lb break="yes"/>Ca<ex>pitulo</ex> .xvi. delos aluarcoques.
+                        fo<ex>lio</ex>. xiiii. <lb break="yes"/>Ca<ex>pitulo</ex> .xvii. delas ciruelas
                     fo<ex>lio</ex>. xiiii. <lb break="yes"/>Ca<ex>pitulo</ex>
-                    .xviii. delas cerezas fo<ex>lio</ex>. xiiii. <lb break="yes"
-                        />Ca<ex>pitulo</ex> .xix. delas guindas. fo<ex>lio</ex>.
+                    .xviii. delas cerezas fo<ex>lio</ex>. xiiii. <lb break="yes"/>Ca<ex>pitulo</ex> .xix. delas guindas. fo<ex>lio</ex>.
                     xiiii. <lb break="yes"/>Ca<ex>pitulo</ex> .xx. delos
-                    datiles. fo<ex>lio</ex>. xiiii. <lb break="yes"
-                        />Ca<ex>pitulo</ex> .xxi. delas azeytunas.
+                    datiles. fo<ex>lio</ex>. xiiii. <lb break="yes"/>Ca<ex>pitulo</ex> .xxi. delas azeytunas.
                         fo<ex>lio</ex>. <choice>
                         <corr>x</corr>
                         <sic>x</sic>
                     </choice>v. <lb break="yes"/>Cap<ex>itulo</ex> .xxii. delas
-                    jujubas. fo<ex>lio</ex>. xv. <lb break="yes"
-                        />Ca<ex>pitulo</ex> .xxiii. delos niesperos:
+                    jujubas. fo<ex>lio</ex>. xv. <lb break="yes"/>Ca<ex>pitulo</ex> .xxiii. delos niesperos:
                         fo<ex>lio</ex>. xv. <lb break="yes"/>Ca<ex>pitulo</ex> .xx<choice>
                         <sic>.</sic>
                         <corr/>
@@ -1014,102 +868,71 @@
                         d<ex>e</ex>las castañas &amp; vellotas. fo<ex>lio</ex>.
                     xv <lb break="yes"/>Ca<ex>pitulo</ex> .xxvi. delas nuezes
                         fo<ex>lio</ex>. xv. <lb break="yes"/>Ca<ex>pitulo</ex>
-                    .xxvii. delas almendras. fo<ex>lio</ex>. xv: <lb break="yes"
-                        />Ca<ex>pitulo</ex> .xxviii. delas auellanas.
+                    .xxvii. delas almendras. fo<ex>lio</ex>. xv: <lb break="yes"/>Ca<ex>pitulo</ex> .xxviii. delas auellanas.
                         fo<ex>lio</ex>. xvi <pb n="32r"/>
                     <fw rend="titre-courant">Tabla Fo. xxxij</fw>
                     <cb type="double-column"/><lb break="yes"/>Cap<ex>itulo</ex>
-                    .xxix. d<ex>e</ex>los piñones. fo<ex>lio</ex>. xvi <lb
-                        break="yes"/>Cap<ex>itulo</ex>: xxx. Delas alfostigas.
-                        fo<ex>lio</ex>. xvi. <lb break="yes"/><g
-                        ref="#calderon1"/> Sesta distincion tiene .x.
-                        cap<ex>itulos</ex>. fo<ex>lio</ex>. xvi. <lb break="yes"
-                        />Cap<ex>itulo</ex> .j. d<ex>e</ex>las carnes
+                    .xxix. d<ex>e</ex>los piñones. fo<ex>lio</ex>. xvi <lb break="yes"/>Cap<ex>itulo</ex>: xxx. Delas alfostigas.
+                        fo<ex>lio</ex>. xvi. <lb break="yes"/><g ref="#calderon1"/> Sesta distincion tiene .x.
+                        cap<ex>itulos</ex>. fo<ex>lio</ex>. xvi. <lb break="yes"/>Cap<ex>itulo</ex> .j. d<ex>e</ex>las carnes
                         d<ex>e</ex>las a<ex>n</ex>i<ex>m</ex>alias.
                         fo<ex>lio</ex>. xvi <lb break="yes"/>Ca<ex>pitulo</ex>
                     .ii. d<ex>e</ex>las carnes d<ex>e</ex>las aues.
                         fo<ex>lio</ex>. xviii. <lb break="yes"/>Capitulo .iii.
                     delas gallinas &amp; capones y <lb break="yes"/>pollos &amp;
-                    pollas. fo<ex>lio</ex>. xviii. <lb break="yes"
-                        />Cap<ex>itulo</ex> .iiii. d<ex>e</ex>las
+                    pollas. fo<ex>lio</ex>. xviii. <lb break="yes"/>Cap<ex>itulo</ex> .iiii. d<ex>e</ex>las
                     p<ex>er</ex>dizes &amp; p<ex>er</ex>digones. fo<ex>lio</ex>.
                     xix. <lb break="yes"/>Cap<ex>itulo</ex> .v delas tortolas.
                         fo<ex>lio</ex>. xix. <lb break="yes"/>Cap<ex>itulo</ex>
-                    .vi. Delas codornizes. fo: xix. <lb break="yes"
-                        />Cap<ex>itulo</ex> .vii. Delas palomas. fo<ex>lio</ex>.
+                    .vi. Delas codornizes. fo: xix. <lb break="yes"/>Cap<ex>itulo</ex> .vii. Delas palomas. fo<ex>lio</ex>.
                     xix. <lb break="yes"/>Ca<ex>pitulo</ex> .viii.
                     d<ex>e</ex>los tordos &amp; gurriones. fo<ex>lio</ex>. xix
                         <lb break="yes"/>Ca<ex>pitulo</ex> .ix d<ex>e</ex>las
-                    ansares &amp; anades. fo<ex>lio</ex>. xix. <lb break="yes"
-                    />Capitulo .x. delas garças &amp; grullas &amp; <lb
-                        break="yes"/>gallinas ciegas &amp; otras aues de ca<lb
-                        break="no"/>ça. fo<ex>lio</ex>. xx. <lb break="yes"/><g
-                        ref="#calderon1"/> Septima distincion tiene vn capitu<lb
-                        break="no"/>lo: el q<ex>u</ex><hi rend="superscript"
-                        >a</hi>l trata delos hueuos. fo xx. <lb break="yes"/><g
-                        ref="#calderon1"/> Octaua distincio<ex>n</ex>
+                    ansares &amp; anades. fo<ex>lio</ex>. xix. <lb break="yes"/>Capitulo .x. delas garças &amp; grullas &amp; <lb break="yes"/>gallinas ciegas &amp; otras aues de ca<lb break="no"/>ça. fo<ex>lio</ex>. xx. <lb break="yes"/><g ref="#calderon1"/> Septima distincion tiene vn capitu<lb break="no"/>lo: el q<ex>u</ex><hi rend="superscript">a</hi>l trata delos hueuos. fo xx. <lb break="yes"/><g ref="#calderon1"/> Octaua distincio<ex>n</ex>
                         tien<ex>e</ex> .xxii. cap<ex>itulos</ex> fo<ex>lio</ex>.
                     xxi. <lb break="yes"/>Ca<ex>pitulo</ex> .j. d<ex>e</ex>los
                     ojos d<ex>e</ex>las a<ex>n</ex>i<ex>m</ex>alias.
                         fo<ex>lio</ex>. xxi. <lb break="yes"/>Cap<ex>itulo</ex>
-                    .ii. delas orejas. fo<ex>lio</ex>. xxi. <lb break="yes"
-                        />Ca<ex>pitulo</ex> .iii. d<ex>e</ex>las cabeças &amp;
-                    carrillos. fo<ex>lio</ex>. xxi. <lb break="yes"
-                        />Cap<ex>itulo</ex> .iiii. delas lenguas.
+                    .ii. delas orejas. fo<ex>lio</ex>. xxi. <lb break="yes"/>Ca<ex>pitulo</ex> .iii. d<ex>e</ex>las cabeças &amp;
+                    carrillos. fo<ex>lio</ex>. xxi. <lb break="yes"/>Cap<ex>itulo</ex> .iiii. delas lenguas.
                     fo<ex>lio</ex>. xxi. <lb break="yes"/>Cap<ex>itulo</ex> .v.
-                    delos pescueços. fo<ex>lio</ex>. xxi. <lb break="yes"
-                        />Cap<ex>itulo</ex> .vi. delos pulmones. fo<ex>lio</ex>.
+                    delos pescueços. fo<ex>lio</ex>. xxi. <lb break="yes"/>Cap<ex>itulo</ex> .vi. delos pulmones. fo<ex>lio</ex>.
                     xxi. <lb break="yes"/>Cap<ex>itulo</ex> .vii. delos
-                    coraçones. fo<ex>lio</ex>. xxi. <cb type="double-column"
-                        /><lb break="yes"/>Ca<ex>pitulo</ex> .viii. delos
-                    estomagos. fo<ex>lio</ex>. xxii. <lb break="yes"
-                        />Cap<ex>itulo</ex> .ix. del higado fo<ex>lio</ex>.
+                    coraçones. fo<ex>lio</ex>. xxi. <cb type="double-column"/><lb break="yes"/>Ca<ex>pitulo</ex> .viii. delos
+                    estomagos. fo<ex>lio</ex>. xxii. <lb break="yes"/>Cap<ex>itulo</ex> .ix. del higado fo<ex>lio</ex>.
                     xxii. <lb break="yes"/>Cap<ex>itulo</ex> .x. del baço.
                         fo<ex>lio</ex>. xxii. <lb break="yes"/>Cap<ex>itulo</ex>
-                    .xi. delos riñones fo<ex>lio</ex>. xxii. <lb break="yes"
-                        />Cap<ex>itulo</ex> .xii. delas tripas. fo<ex>lio</ex>.
+                    .xi. delos riñones fo<ex>lio</ex>. xxii. <lb break="yes"/>Cap<ex>itulo</ex> .xii. delas tripas. fo<ex>lio</ex>.
                     xxii. <lb break="yes"/>Cap<ex>itulo</ex> .xiii. dela
-                    grossura: fo<ex>lio</ex>. xxii. <lb break="yes"
-                        />Cap<ex>itulo</ex> .xiiii. delos neruios.
+                    grossura: fo<ex>lio</ex>. xxii. <lb break="yes"/>Cap<ex>itulo</ex> .xiiii. delos neruios.
                         fo<ex>lio</ex>. xxii. <lb break="yes"/>Cap<ex>itulo</ex>
-                    .xv. delos jarretes &amp; pies. fo<ex>lio</ex>. xxii. <lb
-                        break="yes"/>Ca<ex>pitulo</ex> .xvi. dela vbre.
+                    .xv. delos jarretes &amp; pies. fo<ex>lio</ex>. xxii. <lb break="yes"/>Ca<ex>pitulo</ex> .xvi. dela vbre.
                         fo<ex>lio</ex>. xxii. <lb break="yes"/>Ca<choice>
                         <corr>p</corr>
                         <sic>p</sic>
                     </choice><ex>itulo</ex> xvii. dela carne delos cabritos
-                        le<lb break="no"/>chares fo<ex>lio</ex>. xxii. <lb
-                        break="yes"/>Ca<ex>pitulo</ex> .xviii. d<ex>e</ex>l
+                        le<lb break="no"/>chares fo<ex>lio</ex>. xxii. <lb break="yes"/>Ca<ex>pitulo</ex> .xviii. d<ex>e</ex>l
                     carnero <choice>
                         <corr>de</corr>
                         <sic/>
-                    </choice> .ii. die<ex>n</ex>tes. fo<ex>lio</ex>. xxiii. <lb
-                        break="yes"/>Ca<ex>pitulo</ex> .xix. d<ex>e</ex>los
+                    </choice> .ii. die<ex>n</ex>tes. fo<ex>lio</ex>. xxiii. <lb break="yes"/>Ca<ex>pitulo</ex> .xix. d<ex>e</ex>los
                     puercos q<ex>ue</ex> no so<ex>n</ex> ver<ex>racos</ex>.
                         fo<ex>lio</ex>. xxiii <lb break="yes"/>Ca<ex>pitulo</ex>
                     .xx. d<ex>e</ex>la carne d<ex>e</ex>las vacas.
-                        fo<ex>lio</ex>. xxiii. <lb break="yes"
-                        />Ca<ex>pitulo</ex> .xxi. delos çieruos. fo<ex>lio</ex>.
+                        fo<ex>lio</ex>. xxiii. <lb break="yes"/>Ca<ex>pitulo</ex> .xxi. delos çieruos. fo<ex>lio</ex>.
                     xxiiii. <lb break="yes"/>Cap<ex>itulo</ex> .xxii. delos
-                    conejos. fo<ex>lio</ex>. xxiiii: <lb break="yes"/><g
-                        ref="#calderon1"/> La .ix. distincion q<ex>ue</ex> trata
+                    conejos. fo<ex>lio</ex>. xxiiii: <lb break="yes"/><g ref="#calderon1"/> La .ix. distincion q<ex>ue</ex> trata
                     dela leche &amp; <lb break="yes"/>q<ex>ue</ex>sos
-                        q<ex>ue</ex> tiene q<ex>u</ex><hi rend="superscript"
-                        >a</hi>tro cap<ex>itulos</ex>. fo<ex>lio</ex>. xxiiii.
+                        q<ex>ue</ex> tiene q<ex>u</ex><hi rend="superscript">a</hi>tro cap<ex>itulos</ex>. fo<ex>lio</ex>. xxiiii.
                         <lb break="yes"/>Ca<ex>pitulo</ex> .j. d<ex>e</ex>la
-                    leche d<ex>e</ex>las mugeres. fo<ex>lio</ex>. xxiiii. <lb
-                        break="yes"/>Ca<ex>pitulo</ex> .ii. dela leche delas
-                        a<ex>n</ex>i<ex>m</ex>alias. fo<ex>lio</ex>. xxv. <lb
-                        break="yes"/>Ca<ex>pitulo</ex> .iii. del queso
+                    leche d<ex>e</ex>las mugeres. fo<ex>lio</ex>. xxiiii. <lb break="yes"/>Ca<ex>pitulo</ex> .ii. dela leche delas
+                        a<ex>n</ex>i<ex>m</ex>alias. fo<ex>lio</ex>. xxv. <lb break="yes"/>Ca<ex>pitulo</ex> .iii. del queso
                         fo<ex>lio</ex>. xxv. <lb break="yes"/>Ca<ex>pitulo</ex>
-                    .iiii. delas mantecas. fo<ex>lio</ex>. xxv. <lb break="yes"
-                        /><g ref="#calderon1"/> La dezena distincion &amp;
+                    .iiii. delas mantecas. fo<ex>lio</ex>. xxv. <lb break="yes"/><g ref="#calderon1"/> La dezena distincion &amp;
                     vltima deste li<lb break="no"/>bro trata dela manera
                         d<ex>e</ex>los pescados <lb break="yes"/>la qual tiene
-                    vn capitulo. fo<ex>lio</ex>. xxvi. <lb break="yes"/><g
-                        ref="#calderon1"/> Las v<ex>ir</ex>tudes d<ex>e</ex>l
-                    romero. fo<ex>lio</ex>. xxix. <cb type="single-column"/><lb
-                        break="yes"/><g ref="#calderon1"/>
+                    vn capitulo. fo<ex>lio</ex>. xxvi. <lb break="yes"/><g ref="#calderon1"/> Las v<ex>ir</ex>tudes d<ex>e</ex>l
+                    romero. fo<ex>lio</ex>. xxix. <cb type="single-column"/><lb break="yes"/><g ref="#calderon1"/>
                     <foreign xml:lang="lat">Deo gratias.</foreign>
                     <lb break="yes"/><g ref="#calderon1"/> A gloria de
                         n<ex>uest</ex>ro rede<ex>m</ex>ptor ihesu
@@ -1118,8 +941,7 @@
                         p<ex>ro</ex>uechoso libro llamado Maçer. que es para
                         conseruacio<ex>n</ex> dela salud <lb break="yes"/>delos
                     hombres. Por que habla delos mantenimientos. Quales son
-                    malos &amp; q<ex>u</ex><hi rend="superscript">a</hi><lb
-                        break="no"/>les buenos. Agora segunda vez enmendado
+                    malos &amp; q<ex>u</ex><hi rend="superscript">a</hi><lb break="no"/>les buenos. Agora segunda vez enmendado
                     &amp; corregido: &amp; puestos los capitu<lb break="no"/>los
                     a parte. E puesto en mejor romançe q<ex>ue</ex> solia.
                     Porque la primera vez estaua <lb break="yes"/>en romançe
@@ -1129,8 +951,7 @@
                     buenas. Nue<lb break="no"/>bamente añadidas.</p>
             </div>
             <div type="colophon">
-                <p>Fue ympresso enla insigne noble &amp; muy grande nombrada <lb
-                        break="yes"/>çibdad de Granada en casa de Andres de
+                <p>Fue ympresso enla insigne noble &amp; muy grande nombrada <lb break="yes"/>çibdad de Granada en casa de Andres de
                     Burgos ympressor. Por mandado <lb break="yes"/>de Juan
                     lorencio mercader de libros. Acabose a doze de Março Año del
                         nas<lb break="no"/>çimiento de nuestro saluador ihesu

@@ -52,9 +52,7 @@
                 <publisher>Publié dans le cadre de Biblissima-textes à partir de
                     matériaux publiés auparavant.</publisher>
                 <availability status="restricted">
-                    <licence
-                        target="http://creativecommons.org/licenses/by-nc-sa/4.0/"
-                        >Creative Commons Attribution Non Commercial Share Alike
+                    <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution Non Commercial Share Alike
                         4.0 International</licence>
                 </availability>
             </publicationStmt>
@@ -73,15 +71,11 @@
                     <publisher>Hispanic Seminary of Medieval Studies</publisher>
                     <date when="2026-03-07"/>
                     <availability status="restricted">
-                        <licence
-                            target="http://creativecommons.org/licenses/by-nc-sa/4.0/"
-                            >Creative Commons Attribution Non Commercial Share
+                        <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution Non Commercial Share
                             Alike 4.0 International</licence>
                     </availability>
                     <note>Projet OSTA (Old Spanish Textual Archive). Source des
-                        données: <ptr
-                            target="https://raw.githubusercontent.com/hispanicseminary/OSTA/refs/heads/main/transcriptions/TEXT.TVZ.txt"
-                        />, v 1.0.</note>
+                        données: <ptr target="https://raw.githubusercontent.com/hispanicseminary/OSTA/refs/heads/main/transcriptions/TEXT.TVZ.txt"/>, v 1.0.</note>
                 </bibl>
                 <!--La source premi&#232;re: le projet OSTA-->
 
@@ -89,16 +83,11 @@
                 <!--On va cat&#233;goriser la classe frbr et la forme<-->
                 <bibl ana="#frbr.work" type="work">
                     <title>Doctrinal de privados</title>
-                    <author
-                        corresp="https://database.factgrid.de/entity/Q425410"
-                            ><surname>López de
-                            Mendoza</surname><forename>Íñigo</forename></author><date
-                        notBefore-iso="1453-06-02">1453-06-02 a quo</date>
+                    <author corresp="https://database.factgrid.de/entity/Q425410"><surname>López de
+                            Mendoza</surname><forename>Íñigo</forename></author><date notBefore-iso="1453-06-02">1453-06-02 a quo</date>
                     <idno type="HSMS-WORK">HSMS-0200-0002</idno>
                     <idno type="beta-texid">1591</idno>
-                    <idno type="factgrid-id"
-                        corresp="https://database.factgrid.de/entity/Q1083850"
-                        >Q1083850</idno>
+                    <idno type="factgrid-id" corresp="https://database.factgrid.de/entity/Q1083850">Q1083850</idno>
                     <idno type="biblissima-id"/>
                     <idno type="BNF-id"/>
                     <idno type="BNE-id"/>
@@ -111,21 +100,15 @@
                     <msIdentifier>
                         <settlement>Milán</settlement>
                         <!--Un identifiant de biblioth&#232;que id&#233;alement-->
-                        <repository
-                            corresp="https://database.factgrid.de/entity/Q1061187"
-                            >Biblioteca Trivulziana dell’Archivio
+                        <repository corresp="https://database.factgrid.de/entity/Q1061187">Biblioteca Trivulziana dell’Archivio
                             Storico-Civico</repository>
                         <!--Un identifiant de biblioth&#232;que id&#233;alement-->
                         <idno type="cote">Cod. Triv. 940</idno>
                         <idno type="HSMS-ID">HSMS-0200</idno>
-                        <idno type="factgrid-id"
-                            corresp="https://database.factgrid.de/entity/Q1040395"
-                            >Q1040395</idno>
+                        <idno type="factgrid-id" corresp="https://database.factgrid.de/entity/Q1040395">Q1040395</idno>
                         <idno type="biblissima-id"/>
                         <!--Manuscrit-->
-                        <idno type="beta-manid"
-                            corresp="https://philobiblon.upf.edu/xtf/servlet/org.cdlib.xtf.dynaXML.DynaXML?source=/unified/Display/2696BETA.MsEd.xml&amp;style=MsEd.xsl"
-                            >2696</idno>
+                        <idno type="beta-manid" corresp="https://philobiblon.upf.edu/xtf/servlet/org.cdlib.xtf.dynaXML.DynaXML?source=/unified/Display/2696BETA.MsEd.xml&amp;style=MsEd.xsl">2696</idno>
                         <!--Manuscrit-->
                         <!--Imprim&#233;-->
                         <!--Imprim&#233;-->
@@ -137,9 +120,7 @@
                     <history>
                         <!--Le corresp permet de lier la date &#224; l'unit&#233; codicologique, dans le cas de recueils organis&#233;s-->
                         <origin>
-                            <origDate corresp="#HSMS-0200-0002"
-                                notBefore-iso="1512" notAfter-iso="1546-06-13"
-                                >1512 a quo- 1546-06-13 ad quem</origDate>
+                            <origDate corresp="#HSMS-0200-0002" notBefore-iso="1512" notAfter-iso="1546-06-13">1512 a quo- 1546-06-13 ad quem</origDate>
                         </origin>
                         <!--Le corresp permet de lier la date &#224; l'unit&#233; codicologique -->
                     </history>
@@ -148,9 +129,7 @@
                         <msItem xml:id="HSMS-0200-0002">
                             <locus>77r-87v</locus>
                             <idno type="beta-cnum">2993</idno>
-                            <idno type="factgrid-cnum"
-                                corresp="https://database.factgrid.de/entity/Q1046627"
-                                >Q1046627</idno>
+                            <idno type="factgrid-cnum" corresp="https://database.factgrid.de/entity/Q1046627">Q1046627</idno>
                             <incipit>vy tesoros ayuntados | por gran daño de su
                                 dueño</incipit>
                             <explicit>pues rogad a dios por mi | gentes de todos
@@ -192,20 +171,14 @@
                 <p>Pour plus d'informations, voir l'ODD.</p>
             </editorialDecl>
             <refsDecl n="physical">
-
                 <citeStructure unit="page" match="//body//pb" use="@n">
-                    <citeStructure unit="column" match=".//cb" use="@n"
-                        delim=".">
-                        <citeStructure unit="line" match=".//lb" use="@n"
-                            delim="."/>
+                    <citeStructure unit="column" match="dap:self-closing(cb)" use="@n" delim=".">
+                        <citeStructure unit="line" match="dap:self-closing(lb)" use="@n" delim="."/>
                     </citeStructure>
                 </citeStructure>
-            </refsDecl>
-            <refsDecl n="default">
-                <citeStructure match="/TEI/text/body/div" use="@n"
-                    unit="chapter">
-                    <citeStructure match=".//milestone[@unit='section']"
-                        use="@n" unit="section" delim="."/>
+            </refsDecl><refsDecl n="default">
+                <citeStructure match="/TEI/text/body/div" use="@n" unit="chapter">
+                    <citeStructure match=".//milestone[@unit='section']" use="@n" unit="section" delim="."/>
                 </citeStructure>
             </refsDecl>
             <classDecl>
@@ -221,29 +194,23 @@
                     </category>
                 </taxonomy>
                 <!--Merci &#224; Morgane PICA pour son aide sur l'adaptation &#224; la mod&#233;lisation FRBR-->
-                <taxonomy xml:id="frbr"
-                    sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/">
+                <taxonomy xml:id="frbr" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/">
                     <bibl>
                         <title>Catégories FRBRoo</title>
                     </bibl>
-                    <category xml:id="frbr.work"
-                        sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F1">
+                    <category xml:id="frbr.work" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F1">
                         <catDesc>Work</catDesc>
                     </category>
-                    <category xml:id="frbr.expression"
-                        sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F2">
+                    <category xml:id="frbr.expression" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F2">
                         <catDesc>Expression</catDesc>
                     </category>
-                    <category xml:id="frbr.manifestation"
-                        sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F3">
+                    <category xml:id="frbr.manifestation" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F3">
                         <catDesc>Manifestation</catDesc>
                     </category>
-                    <category xml:id="frbr.manifestation_singleton"
-                        sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F4">
+                    <category xml:id="frbr.manifestation_singleton" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F4">
                         <catDesc>Manifestation Singleton</catDesc>
                     </category>
-                    <category xml:id="frbr.item"
-                        sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F5">
+                    <category xml:id="frbr.item" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F5">
                         <catDesc>Item</catDesc>
                     </category>
                 </taxonomy>
@@ -280,8 +247,7 @@
         <body>
             <div type="texte">
                 <cb type="single-column"/>
-                <head><hi rend="rubrique">Dotrinal de los p<ex>r</ex><hi
-                            rend="superscript">i</hi>uados q<ex>ue</ex> fizo el
+                <head><hi rend="rubrique">Dotrinal de los p<ex>r</ex><hi rend="superscript">i</hi>uados q<ex>ue</ex> fizo el
                             <lb break="yes"/>Marq<ex>ue</ex>s de Santillana al
                         Maestre <lb break="yes"/>de Sa<choice>
                             <sic>ñ</sic>
@@ -303,9 +269,7 @@
                 <lg n="2">
                     <l><lb break="yes"/>Abrid abrid v<ex>uest</ex>ros ojos</l>
                     <l><lb break="yes"/>gentios mirad a mi</l>
-                    <l><lb break="yes"/>q<ex>u</ex><hi rend="superscript"
-                        >a</hi>ntos vistos q<ex>u</ex><hi rend="superscript"
-                            >a</hi>nto vi</l>
+                    <l><lb break="yes"/>q<ex>u</ex><hi rend="superscript">a</hi>ntos vistos q<ex>u</ex><hi rend="superscript">a</hi>nto vi</l>
                     <l><lb break="yes"/>fa<ex>n</ex>tasmas fuero<ex>n</ex> y
                         antojos</l>
                     <l><lb break="yes"/>co<ex>n</ex> trabajos y enojos</l>
@@ -320,11 +284,9 @@
                     <l><lb break="yes"/>Cosa ajena no dexe</l>
                     <l><lb break="yes"/>ta<ex>n</ex>to quixo quanto vi</l>
                     <l><lb break="yes"/>Agora pues ved aqui</l>
-                    <l><lb break="yes"/>q<ex>u</ex><hi rend="superscript"
-                        >a</hi>nto valen mis riq<ex>ue</ex>zas</l>
+                    <l><lb break="yes"/>q<ex>u</ex><hi rend="superscript">a</hi>nto valen mis riq<ex>ue</ex>zas</l>
                     <l><lb break="yes"/>terras villas fortalezas</l>
-                    <l><lb break="yes"/>tras q<ex>u</ex><hi rend="superscript"
-                            >i</hi>en mi tie<ex>n</ex>po perdi</l>
+                    <l><lb break="yes"/>tras q<ex>u</ex><hi rend="superscript">i</hi>en mi tie<ex>n</ex>po perdi</l>
                 </lg>
                 <lg n="4">
                     <l><lb break="yes"/>O fanbre de oro Rauiosa</l>
@@ -350,8 +312,7 @@
                     <l><lb break="yes"/>nin lo deste cadahalso</l>
                     <l><lb break="yes"/>mu<ex>n</ex>do malo mu<ex>n</ex>do
                         falso</l>
-                    <l><lb break="yes"/>no es q<ex>u</ex><hi rend="superscript"
-                            >i</hi>en co<ex>n</ex><choice>
+                    <l><lb break="yes"/>no es q<ex>u</ex><hi rend="superscript">i</hi>en co<ex>n</ex><choice>
                             <sic> </sic>
                             <corr/>
                         </choice>tigo pueda</l>
@@ -383,10 +344,8 @@
                 <lg n="8">
                     <l><lb break="yes"/>Guardad os de mal biuir</l>
                     <l><lb break="yes"/>pues canes a noche mala</l>
-                    <l><lb break="yes"/>no ladra<ex>n</ex> ni es q<ex>u</ex><hi
-                            rend="superscript">i</hi>en vala</l>
-                    <l><lb break="yes"/>sy dios nos q<ex>u</ex><hi
-                            rend="superscript">i</hi>er punir</l>
+                    <l><lb break="yes"/>no ladra<ex>n</ex> ni es q<ex>u</ex><hi rend="superscript">i</hi>en vala</l>
+                    <l><lb break="yes"/>sy dios nos q<ex>u</ex><hi rend="superscript">i</hi>er punir</l>
                     <l><lb break="yes"/>que nos p<ex>re</ex>sta refuyr</l>
                     <l><lb break="yes"/>ni co<ex>n</ex>trastatar a su yra</l>
                     <l><lb break="yes"/>sy se al ve<ex>n</ex>ga no se tira</l>
@@ -397,23 +356,20 @@
                 </lg>
                 <lg n="9">
                     <l><lb break="yes"/>Ca si fue desenartado</l>
-                    <l><lb break="yes"/>O sy q<ex>u</ex><hi rend="superscript"
-                            >i</hi>siera proueer</l>
+                    <l><lb break="yes"/>O sy q<ex>u</ex><hi rend="superscript">i</hi>siera proueer</l>
                     <l><lb break="yes"/>bie<ex>n</ex> se me deue
                         ente<ex>n</ex>der</l>
                     <l><lb break="yes"/>mas co<ex>n</ex>trastar lo fadado</l>
                     <l><lb break="yes"/>o forzar lo q<ex>ue</ex> el forzado</l>
                     <l><lb break="yes"/>a dios solo pertenesce</l>
-                    <l><lb break="yes"/>pues q<ex>u</ex><hi rend="superscript"
-                            >i</hi>en no ge lo merece</l>
+                    <l><lb break="yes"/>pues q<ex>u</ex><hi rend="superscript">i</hi>en no ge lo merece</l>
                     <l><lb break="yes"/>pase por lo destinado</l>
                 </lg>
                 <lg n="10">
                     <l><lb break="yes"/>Deste fauore cortesano</l>
                     <l><lb break="yes"/>Lo que nu<ex>n</ex>ca supe se</l>
                     <l><lb break="yes"/>no aduerti nin pense</l>
-                    <l><lb break="yes"/>qua<ex>n</ex>to es caduco e vano <pb
-                            n="79r"/>
+                    <l><lb break="yes"/>qua<ex>n</ex>to es caduco e vano <pb n="79r"/>
                         <cb type="single-column"/></l>
                     <l><lb break="yes"/>asy q<ex>ue</ex> de llano en llano</l>
                     <l><lb break="yes"/>syn ni<ex>n</ex>gu<ex>n</ex> temor y
@@ -423,21 +379,17 @@
                     <l><lb break="yes"/>abraze toda la mano</l>
                 </lg>
                 <lg n="11">
-                    <l><lb break="yes"/>Mal jugar faze q<ex>u</ex><hi
-                            rend="superscript">i</hi>en juega</l>
-                    <l><lb break="yes"/>co<ex>n</ex> q<ex>u</ex><hi
-                            rend="superscript">i</hi>en syente maguer calle</l>
+                    <l><lb break="yes"/>Mal jugar faze q<ex>u</ex><hi rend="superscript">i</hi>en juega</l>
+                    <l><lb break="yes"/>co<ex>n</ex> q<ex>u</ex><hi rend="superscript">i</hi>en syente maguer calle</l>
                     <l><lb break="yes"/>de lo que fize en la Calle</l>
-                    <l><lb break="yes"/>q<ex>u</ex><hi rend="superscript"
-                        >i</hi>en es el q<ex>ue</ex> se des<choice>
+                    <l><lb break="yes"/>q<ex>u</ex><hi rend="superscript">i</hi>en es el q<ex>ue</ex> se des<choice>
                             <corr>n</corr>
                             <sic>n</sic>
                         </choice>iega</l>
                     <l><lb break="yes"/>ambicio<ex>n</ex> es cosa ciega</l>
                     <l><lb break="yes"/>E rescibo disoluto</l>
                     <l><lb break="yes"/>poder e ma<ex>n</ex>do absoluto</l>
-                    <l><lb break="yes"/>fy de madre es q<ex>u</ex><hi
-                            rend="superscript">i</hi>en lo <subst hand="#self">
+                    <l><lb break="yes"/>fy de madre es q<ex>u</ex><hi rend="superscript">i</hi>en lo <subst hand="#self">
                             <del>m</del>
                             <add>ni</add>
                         </subst>ega</l>
@@ -455,8 +407,7 @@
                 </lg>
                 <lg n="13">
                     <l><lb break="yes"/>Ca si fuerdes me<subst hand="#self">
-                            <del><gap reason="illegible" extent="subword"
-                                /></del>
+                            <del><gap reason="illegible" extent="subword"/></del>
                             <add>d</add>
                         </subst>idos</l>
                     <l><lb break="yes"/>en rezebir no dubdedes</l>
@@ -514,8 +465,7 @@
                     <l><lb break="yes"/>por tal guisa ni ma<ex>n</ex>daron</l>
                     <l><lb break="yes"/>en ciuil ni Criminal</l>
                     <l><lb break="yes"/>a todos en general</l>
-                    <l><lb break="yes"/>nin pie<ex>n</ex>so que lo pensaron <pb
-                            n="80v"/>
+                    <l><lb break="yes"/>nin pie<ex>n</ex>so que lo pensaron <pb n="80v"/>
                         <cb type="single-column"/></l>
                 </lg>
                 <lg n="18">
@@ -527,8 +477,7 @@
                             bue<ex>n</ex> uiento</l>
                     <l><lb break="yes"/>Le vinciere de priua<ex>n</ex>za</l>
                     <l><lb break="yes"/>la reziba co<ex>n</ex> tenplanza</l>
-                    <l><lb break="yes"/>co<ex>n</ex> seso peso y buen tien<subst
-                            hand="#self">
+                    <l><lb break="yes"/>co<ex>n</ex> seso peso y buen tien<subst hand="#self">
                             <del>po</del>
                             <add>to</add>
                         </subst>
@@ -549,8 +498,7 @@
                     <l><lb break="yes"/>Que dire si no temedes</l>
                     <l><lb break="yes"/>tan gran clyse de la luna</l>
                     <l><lb break="yes"/>qual ha fecho la fortuna</l>
-                    <l><lb break="yes"/>por tal q<ex>ue</ex> vos auisedes <pb
-                            n="81r"/>
+                    <l><lb break="yes"/>por tal q<ex>ue</ex> vos auisedes <pb n="81r"/>
                         <cb type="single-column"/></l>
                     <l><lb break="yes"/>fize gracias y mercedes</l>
                     <l><lb break="yes"/>no comi solo mi gallo</l>
@@ -559,8 +507,7 @@
                 </lg>
                 <lg n="21">
                     <l><lb break="yes"/>Pero bien lo meresco</l>
-                    <l><lb break="yes"/>pues a q<ex>u</ex><hi rend="superscript"
-                            >i</hi>en tanto me fizo</l>
+                    <l><lb break="yes"/>pues a q<ex>u</ex><hi rend="superscript">i</hi>en tanto me fizo</l>
                     <l><lb break="yes"/>fize por que me desfizo</l>
                     <l><lb break="yes"/>tanto me ensoberuesci</l>
                     <l><lb break="yes"/>pues sy yo no referi</l>
@@ -582,9 +529,7 @@
                 <lg n="23">
                     <l><lb break="yes"/>Fuy de la Caridad</l>
                     <l><lb break="yes"/>e caridad me fuyo</l>
-                    <l><lb break="yes"/>q<ex>u</ex><hi rend="superscript"
-                        >i</hi>en es el q<ex>ue</ex> me <del hand="#self"
-                            >fugyo</del> siguyo</l>
+                    <l><lb break="yes"/>q<ex>u</ex><hi rend="superscript">i</hi>en es el q<ex>ue</ex> me <del hand="#self">fugyo</del> siguyo</l>
                     <l><lb break="yes"/>en tanta necesidad</l>
                     <l><lb break="yes"/>buscades amor amad</l>
                     <l><lb break="yes"/>sy buenas obras fazerlas</l>
@@ -604,25 +549,20 @@
                 </lg>
                 <lg n="25">
                     <l><lb break="yes"/>Pues el sotil palanciano</l>
-                    <l><lb break="yes"/>q<ex>u</ex><hi rend="superscript"
-                        >a</hi>nto mas y mas p<ex>r</ex><hi rend="superscript"
-                            >i</hi>uare</l>
+                    <l><lb break="yes"/>q<ex>u</ex><hi rend="superscript">a</hi>nto mas y mas p<ex>r</ex><hi rend="superscript">i</hi>uare</l>
                     <l><lb break="yes"/>por tal yerro no desuare</l>
-                    <l><lb break="yes"/>E ser le ha co<ex>n</ex>sejo sano <pb
-                            n="82r"/>
+                    <l><lb break="yes"/>E ser le ha co<ex>n</ex>sejo sano <pb n="82r"/>
                         <cb type="single-column"/></l>
                     <l><lb break="yes"/>el Incenso luciferano</l>
                     <l><lb break="yes"/>ya vedes como se paga</l>
-                    <l><lb break="yes"/>e q<ex>u</ex><hi rend="superscript"
-                            >i</hi>en tal bocado traga</l>
+                    <l><lb break="yes"/>e q<ex>u</ex><hi rend="superscript">i</hi>en tal bocado traga</l>
                     <l><lb break="yes"/>gormalo tarde / o / te<ex>n</ex>prano
                     </l>
                 </lg>
                 <lg n="26">
                     <l><lb break="yes"/>Avn a v<ex>uest</ex>ros Conpañeros</l>
                     <l><lb break="yes"/>amigos / o / seruidores</l>
-                    <l><lb break="yes"/>q<ex>u</ex><hi rend="superscript"
-                        >a</hi>nto mas alos señores</l>
+                    <l><lb break="yes"/>q<ex>u</ex><hi rend="superscript">a</hi>nto mas alos señores</l>
                     <l><lb break="yes"/>e domestigos no fieros</l>
                     <l><lb break="yes"/>Ca n<ex>uest</ex>ros vejos primeros</l>
                     <l><lb break="yes"/>dizen sufrense las cargas</l>
@@ -647,8 +587,7 @@
                         <cb type="single-column"/></l>
                 </lg>
                 <lg n="28">
-                    <l><lb break="yes"/>Vnos q<ex>u</ex><hi rend="superscript"
-                            >i</hi>eren reposar</l>
+                    <l><lb break="yes"/>Vnos q<ex>u</ex><hi rend="superscript">i</hi>eren reposar</l>
                     <l><lb break="yes"/>a otros plaze<ex>n</ex> las guerras</l>
                     <l><lb break="yes"/>a otros canpos y syerras</l>
                     <l><lb break="yes"/>o los uenados cazar</l>
@@ -675,8 +614,7 @@
                     <l><lb break="yes"/>Ca si uos plaze razon /</l>
                     <l><lb break="yes"/>de lo tal seredes
                             co<ex>n</ex>te<ex>n</ex>tos</l>
-                    <l><lb break="yes"/>q<ex>u</ex><hi rend="superscript"
-                        >a</hi>ntos miesen los aume<ex>n</ex>tos</l>
+                    <l><lb break="yes"/>q<ex>u</ex><hi rend="superscript">a</hi>ntos miesen los aume<ex>n</ex>tos</l>
                     <l><lb break="yes"/>tomados por opinion <pb n="83r"/>
                         <cb type="single-column"/></l>
                     <l><lb break="yes"/><del hand="#self">tomados por
@@ -753,9 +691,7 @@
                     <l><lb break="yes"/>ya vedes si me misieron</l>
                     <l><lb break="yes"/>pasa tie<ex>n</ex>pos y dilaciones</l>
                     <l><lb break="yes"/>todas gentes y naciones</l>
-                    <l><lb break="yes"/>obra q<ex>u</ex><hi rend="superscript"
-                            >i</hi>eren y q<ex>u</ex><hi rend="superscript"
-                            >i</hi>sicion</l>
+                    <l><lb break="yes"/>obra q<ex>u</ex><hi rend="superscript">i</hi>eren y q<ex>u</ex><hi rend="superscript">i</hi>sicion</l>
                 </lg>
                 <lg n="37">
                     <l><lb break="yes"/>Mas vale prestamente</l>
@@ -794,8 +730,7 @@
                     <l><lb break="yes"/>agora me es forzado</l>
                     <l><lb break="yes"/>de fazer nueva carrera</l>
                     <l><lb break="yes"/>mudaremos la mañera</l>
-                    <l><lb break="yes"/>del p<ex>r</ex><hi rend="superscript"
-                            >o</hi>ceso procesado</l>
+                    <l><lb break="yes"/>del p<ex>r</ex><hi rend="superscript">o</hi>ceso procesado</l>
                 </lg>
                 <lg n="40">
                     <l><lb break="yes"/>Casi de los curiales</l>
@@ -858,8 +793,7 @@
                     <l><lb break="yes"/>ma todos sus vedamie<ex>n</ex>tos</l>
                 </lg>
                 <lg n="45">
-                    <l><lb break="yes"/>A qual q<ex>u</ex><hi rend="superscript"
-                            >i</hi>era pecador</l>
+                    <l><lb break="yes"/>A qual q<ex>u</ex><hi rend="superscript">i</hi>era pecador</l>
                     <l><lb break="yes"/>o q<ex>ue</ex> mas / o / menos yerra</l>
                     <l><lb break="yes"/>Le de gracia</l>
                     <l><lb break="yes"/>E se le faze mayor <pb n="86r"/>
@@ -927,8 +861,7 @@
                     <l><lb break="yes"/>Grandes fuero<ex>n</ex> mis pecados</l>
                     <l><lb break="yes"/>gra<ex>n</ex> misericordia pido</l>
                     <l><lb break="yes"/>a ti mi dios ynfinido</l>
-                    <l><lb break="yes"/>q<ex>ue</ex> perdones los culpados <pb
-                            n="87r"/>
+                    <l><lb break="yes"/>q<ex>ue</ex> perdones los culpados <pb n="87r"/>
                         <cb type="single-column"/></l>
                     <l><lb break="yes"/>qua<ex>n</ex>tos son Canonizados</l>
                     <l><lb break="yes"/>y bueltos de p<ex>er</ex>dicion</l>
@@ -943,16 +876,14 @@
                         meresci</l>
                     <l><lb break="yes"/>En maldad enuejesci</l>
                     <l><lb break="yes"/>mas dema<ex>n</ex>dote perdon</l>
-                    <l><lb break="yes"/>no q<ex>u</ex><hi rend="superscript"
-                            >i</hi>eras mi danacion</l>
+                    <l><lb break="yes"/>no q<ex>u</ex><hi rend="superscript">i</hi>eras mi danacion</l>
                     <l><lb break="yes"/>pues para pecar nasci</l>
                 </lg>
                 <lg n="52">
                     <l><lb break="yes"/>Mas sea la conclusyon</l>
                     <l><lb break="yes"/>que de todos mis pecados</l>
                     <l><lb break="yes"/>co<ex>n</ex>fesados oluidados</l>
-                    <l><lb break="yes"/>q<ex>u</ex><hi rend="superscript"
-                        >a</hi>ntos fuero<ex>n</ex> y qua<ex>n</ex>tos son</l>
+                    <l><lb break="yes"/>q<ex>u</ex><hi rend="superscript">a</hi>ntos fuero<ex>n</ex> y qua<ex>n</ex>tos son</l>
                     <l><lb break="yes"/>Señor te pido perdon</l>
                     <l><lb break="yes"/>e a vos maestre de espina</l>
                     <l><lb break="yes"/>honesta p<ex>er</ex>sona y diuina</l>
@@ -968,8 +899,7 @@
                     <l><lb break="yes"/>saped e sepa toda onbre</l>
                     <l><lb break="yes"/>q<ex>ue</ex> este mi sermo<ex>n</ex> a
                             no<ex>n</ex>bre</l>
-                    <l><lb break="yes"/>dotrinal de los p<ex>r</ex><hi
-                            rend="superscript">i</hi>uados</l>
+                    <l><lb break="yes"/>dotrinal de los p<ex>r</ex><hi rend="superscript">i</hi>uados</l>
                     <l><lb break="yes"/>mis dias son ya llegados</l>
                     <l><lb break="yes"/>e me dexar desde a<choice>
                             <sic> </sic>

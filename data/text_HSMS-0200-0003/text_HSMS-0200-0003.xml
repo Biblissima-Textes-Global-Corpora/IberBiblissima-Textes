@@ -53,9 +53,7 @@
                 <publisher>Publié dans le cadre de Biblissima-textes à partir de
                     matériaux publiés auparavant.</publisher>
                 <availability status="restricted">
-                    <licence
-                        target="http://creativecommons.org/licenses/by-nc-sa/4.0/"
-                        >Creative Commons Attribution Non Commercial Share Alike
+                    <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution Non Commercial Share Alike
                         4.0 International</licence>
                 </availability>
             </publicationStmt>
@@ -74,15 +72,11 @@
                     <publisher>Hispanic Seminary of Medieval Studies</publisher>
                     <date when="2026-03-07"/>
                     <availability status="restricted">
-                        <licence
-                            target="http://creativecommons.org/licenses/by-nc-sa/4.0/"
-                            >Creative Commons Attribution Non Commercial Share
+                        <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution Non Commercial Share
                             Alike 4.0 International</licence>
                     </availability>
                     <note>Projet OSTA (Old Spanish Textual Archive). Source des
-                        données: <ptr
-                            target="https://raw.githubusercontent.com/hispanicseminary/OSTA/refs/heads/main/transcriptions/TEXT.TVZ.txt"
-                        />, v 1.0.</note>
+                        données: <ptr target="https://raw.githubusercontent.com/hispanicseminary/OSTA/refs/heads/main/transcriptions/TEXT.TVZ.txt"/>, v 1.0.</note>
                 </bibl>
                 <!--La source premi&#232;re: le projet OSTA-->
 
@@ -91,17 +85,11 @@
                 <bibl ana="#frbr.work" type="work">
                     <title>Coplas hechas al ilustre rey don Alfonso de
                         Portugal</title>
-                    <author
-                        corresp="https://database.factgrid.de/entity/Q425410"
-                            ><surname>López de
-                            Mendoza</surname><forename>Íñigo</forename></author><date
-                        notBefore-iso="1483-09-17" notAfter-iso="1458-03-25"
-                        >1483-09-17 a quo- 1458-03-25 ad quem</date>
+                    <author corresp="https://database.factgrid.de/entity/Q425410"><surname>López de
+                            Mendoza</surname><forename>Íñigo</forename></author><date notBefore-iso="1483-09-17" notAfter-iso="1458-03-25">1483-09-17 a quo- 1458-03-25 ad quem</date>
                     <idno type="HSMS-WORK">HSMS-0200-0003</idno>
                     <idno type="beta-texid">4740</idno>
-                    <idno type="factgrid-id"
-                        corresp="https://database.factgrid.de/entity/Q1086678"
-                        >Q1086678</idno>
+                    <idno type="factgrid-id" corresp="https://database.factgrid.de/entity/Q1086678">Q1086678</idno>
                     <idno type="biblissima-id"/>
                     <idno type="BNF-id"/>
                     <idno type="BNE-id"/>
@@ -114,21 +102,15 @@
                     <msIdentifier>
                         <settlement>Milán</settlement>
                         <!--Un identifiant de biblioth&#232;que id&#233;alement-->
-                        <repository
-                            corresp="https://database.factgrid.de/entity/Q1061187"
-                            >Biblioteca Trivulziana dell’Archivio
+                        <repository corresp="https://database.factgrid.de/entity/Q1061187">Biblioteca Trivulziana dell’Archivio
                             Storico-Civico</repository>
                         <!--Un identifiant de biblioth&#232;que id&#233;alement-->
                         <idno type="cote">Cod. Triv. 940</idno>
                         <idno type="HSMS-ID">HSMS-0200</idno>
-                        <idno type="factgrid-id"
-                            corresp="https://database.factgrid.de/entity/Q1040395"
-                            >Q1040395</idno>
+                        <idno type="factgrid-id" corresp="https://database.factgrid.de/entity/Q1040395">Q1040395</idno>
                         <idno type="biblissima-id"/>
                         <!--Manuscrit-->
-                        <idno type="beta-manid"
-                            corresp="https://philobiblon.upf.edu/xtf/servlet/org.cdlib.xtf.dynaXML.DynaXML?source=/unified/Display/2696BETA.MsEd.xml&amp;style=MsEd.xsl"
-                            >2696</idno>
+                        <idno type="beta-manid" corresp="https://philobiblon.upf.edu/xtf/servlet/org.cdlib.xtf.dynaXML.DynaXML?source=/unified/Display/2696BETA.MsEd.xml&amp;style=MsEd.xsl">2696</idno>
                         <!--Manuscrit-->
                         <!--Imprim&#233;-->
                         <!--Imprim&#233;-->
@@ -140,9 +122,7 @@
                     <history>
                         <!--Le corresp permet de lier la date &#224; l'unit&#233; codicologique, dans le cas de recueils organis&#233;s-->
                         <origin>
-                            <origDate corresp="#HSMS-0200-0003"
-                                notBefore-iso="1512" notAfter-iso="1546-06-13"
-                                >1512 a quo- 1546-06-13 ad quem</origDate>
+                            <origDate corresp="#HSMS-0200-0003" notBefore-iso="1512" notAfter-iso="1546-06-13">1512 a quo- 1546-06-13 ad quem</origDate>
                         </origin>
                         <!--Le corresp permet de lier la date &#224; l'unit&#233; codicologique -->
                     </history>
@@ -151,9 +131,7 @@
                         <msItem xml:id="HSMS-0200-0003">
                             <locus>87v-89r</locus>
                             <idno type="beta-cnum">9502</idno>
-                            <idno type="factgrid-cnum"
-                                corresp="https://database.factgrid.de/entity/Q1052601"
-                                >Q1052601</idno>
+                            <idno type="factgrid-cnum" corresp="https://database.factgrid.de/entity/Q1052601">Q1052601</idno>
                             <incipit>Rey Alphonso cuyo nombre | es y fuy de
                                 Reyes buenos</incipit>
                             <explicit>por que podades seguir | el bien que de
@@ -195,20 +173,14 @@
                 <p>Pour plus d'informations, voir l'ODD.</p>
             </editorialDecl>
             <refsDecl n="physical">
-
                 <citeStructure unit="page" match="//body//pb" use="@n">
-                    <citeStructure unit="column" match=".//cb" use="@n"
-                        delim=".">
-                        <citeStructure unit="line" match=".//lb" use="@n"
-                            delim="."/>
+                    <citeStructure unit="column" match="dap:self-closing(cb)" use="@n" delim=".">
+                        <citeStructure unit="line" match="dap:self-closing(lb)" use="@n" delim="."/>
                     </citeStructure>
                 </citeStructure>
-            </refsDecl>
-            <refsDecl n="default">
-                <citeStructure match="/TEI/text/body/div" use="@n"
-                    unit="chapter">
-                    <citeStructure match=".//milestone[@unit='section']"
-                        use="@n" unit="section" delim="."/>
+            </refsDecl><refsDecl n="default">
+                <citeStructure match="/TEI/text/body/div" use="@n" unit="chapter">
+                    <citeStructure match=".//milestone[@unit='section']" use="@n" unit="section" delim="."/>
                 </citeStructure>
             </refsDecl>
             <classDecl>
@@ -224,29 +196,23 @@
                     </category>
                 </taxonomy>
                 <!--Merci &#224; Morgane PICA pour son aide sur l'adaptation &#224; la mod&#233;lisation FRBR-->
-                <taxonomy xml:id="frbr"
-                    sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/">
+                <taxonomy xml:id="frbr" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/">
                     <bibl>
                         <title>Catégories FRBRoo</title>
                     </bibl>
-                    <category xml:id="frbr.work"
-                        sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F1">
+                    <category xml:id="frbr.work" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F1">
                         <catDesc>Work</catDesc>
                     </category>
-                    <category xml:id="frbr.expression"
-                        sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F2">
+                    <category xml:id="frbr.expression" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F2">
                         <catDesc>Expression</catDesc>
                     </category>
-                    <category xml:id="frbr.manifestation"
-                        sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F3">
+                    <category xml:id="frbr.manifestation" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F3">
                         <catDesc>Manifestation</catDesc>
                     </category>
-                    <category xml:id="frbr.manifestation_singleton"
-                        sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F4">
+                    <category xml:id="frbr.manifestation_singleton" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F4">
                         <catDesc>Manifestation Singleton</catDesc>
                     </category>
-                    <category xml:id="frbr.item"
-                        sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F5">
+                    <category xml:id="frbr.item" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F5">
                         <catDesc>Item</catDesc>
                     </category>
                 </taxonomy>
@@ -282,8 +248,7 @@
     <text>
         <body>
             <div type="texte">
-                <head><hi rend="rubrique">Coplas del Marques de S<ex>an</ex><hi
-                            rend="superscript">ta</hi> ll<choice>
+                <head><hi rend="rubrique">Coplas del Marques de S<ex>an</ex><hi rend="superscript">ta</hi> ll<choice>
                             <corr>a</corr>
                             <sic>a</sic>
                         </choice>na <lb break="yes"/>al Rey de
@@ -299,8 +264,7 @@
                         <l><lb break="yes"/>Asy v<ex>uest</ex>ros como ajenos </l>
                         <l><lb break="yes"/>synepre fuero<ex>n</ex> virtuosos </l>
                         <l><lb break="yes"/>guerreros y venturosos </l>
-                        <l><lb break="yes"/>qual mas / o / qual menos <pb
-                                n="88r"/>
+                        <l><lb break="yes"/>qual mas / o / qual menos <pb n="88r"/>
                             <cb type="single-column"/></l>
                     </lg>
                     <lg n="3">
@@ -321,10 +285,8 @@
                         <l><lb break="yes"/>a dios pues los eligio </l>
                         <l><lb break="yes"/>q<ex>ue</ex> guarden sus santas
                             leyes </l>
-                        <l><lb break="yes"/>pues gelas enconme<ex>n</ex>d<subst
-                                hand="#self">
-                                <del><gap reason="illegible" extent="subword"
-                                    /></del>
+                        <l><lb break="yes"/>pues gelas enconme<ex>n</ex>d<subst hand="#self">
+                                <del><gap reason="illegible" extent="subword"/></del>
                                 <add>o</add>
                             </subst>
                         </l>
@@ -400,8 +362,7 @@
                         <l><lb break="yes"/>nin es blasmo de la gente </l>
                     </lg>
                     <lg n="16">
-                        <l><lb break="yes"/>Rey pues sed vos d<subst
-                                hand="#self">
+                        <l><lb break="yes"/>Rey pues sed vos d<subst hand="#self">
                                 <del>e</del>
                                 <add>i</add>
                             </subst>ligente </l>

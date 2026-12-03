@@ -52,9 +52,7 @@
                 <publisher>Publié dans le cadre de Biblissima-textes à partir de
                     matériaux publiés auparavant.</publisher>
                 <availability status="restricted">
-                    <licence
-                        target="http://creativecommons.org/licenses/by-nc-sa/4.0/"
-                        >Creative Commons Attribution Non Commercial Share Alike
+                    <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution Non Commercial Share Alike
                         4.0 International</licence>
                 </availability>
             </publicationStmt>
@@ -73,15 +71,11 @@
                     <publisher>Hispanic Seminary of Medieval Studies</publisher>
                     <date when="2026-03-07"/>
                     <availability status="restricted">
-                        <licence
-                            target="http://creativecommons.org/licenses/by-nc-sa/4.0/"
-                            >Creative Commons Attribution Non Commercial Share
+                        <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution Non Commercial Share
                             Alike 4.0 International</licence>
                     </availability>
                     <note>Projet OSTA (Old Spanish Textual Archive). Source des
-                        données: <ptr
-                            target="https://raw.githubusercontent.com/hispanicseminary/OSTA/refs/heads/main/transcriptions/TEXT.TVZ.txt"
-                        />, v 1.0.</note>
+                        données: <ptr target="https://raw.githubusercontent.com/hispanicseminary/OSTA/refs/heads/main/transcriptions/TEXT.TVZ.txt"/>, v 1.0.</note>
                 </bibl>
                 <!--La source premi&#232;re: le projet OSTA-->
 
@@ -89,16 +83,11 @@
                 <!--On va cat&#233;goriser la classe frbr et la forme<-->
                 <bibl ana="#frbr.work" type="work">
                     <title>Los gozos de Nuestra Señora</title>
-                    <author
-                        corresp="https://database.factgrid.de/entity/Q425410"
-                            ><surname>López de
-                            Mendoza</surname><forename>Íñigo</forename></author><date
-                        notAfter-iso="1458-03-25">1458-03-25 ad quem</date>
+                    <author corresp="https://database.factgrid.de/entity/Q425410"><surname>López de
+                            Mendoza</surname><forename>Íñigo</forename></author><date notAfter-iso="1458-03-25">1458-03-25 ad quem</date>
                     <idno type="HSMS-WORK">HSMS-0200-0005</idno>
                     <idno type="beta-texid">4742</idno>
-                    <idno type="factgrid-id"
-                        corresp="https://database.factgrid.de/entity/Q1086680"
-                        >Q1086680</idno>
+                    <idno type="factgrid-id" corresp="https://database.factgrid.de/entity/Q1086680">Q1086680</idno>
                     <idno type="biblissima-id"/>
                     <idno type="BNF-id"/>
                     <idno type="BNE-id"/>
@@ -111,21 +100,15 @@
                     <msIdentifier>
                         <settlement>Milán</settlement>
                         <!--Un identifiant de biblioth&#232;que id&#233;alement-->
-                        <repository
-                            corresp="https://database.factgrid.de/entity/Q1061187"
-                            >Biblioteca Trivulziana dell’Archivio
+                        <repository corresp="https://database.factgrid.de/entity/Q1061187">Biblioteca Trivulziana dell’Archivio
                             Storico-Civico</repository>
                         <!--Un identifiant de biblioth&#232;que id&#233;alement-->
                         <idno type="cote">Cod. Triv. 940</idno>
                         <idno type="HSMS-ID">HSMS-0200</idno>
-                        <idno type="factgrid-id"
-                            corresp="https://database.factgrid.de/entity/Q1040395"
-                            >Q1040395</idno>
+                        <idno type="factgrid-id" corresp="https://database.factgrid.de/entity/Q1040395">Q1040395</idno>
                         <idno type="biblissima-id"/>
                         <!--Manuscrit-->
-                        <idno type="beta-manid"
-                            corresp="https://philobiblon.upf.edu/xtf/servlet/org.cdlib.xtf.dynaXML.DynaXML?source=/unified/Display/2696BETA.MsEd.xml&amp;style=MsEd.xsl"
-                            >2696</idno>
+                        <idno type="beta-manid" corresp="https://philobiblon.upf.edu/xtf/servlet/org.cdlib.xtf.dynaXML.DynaXML?source=/unified/Display/2696BETA.MsEd.xml&amp;style=MsEd.xsl">2696</idno>
                         <!--Manuscrit-->
                         <!--Imprim&#233;-->
                         <!--Imprim&#233;-->
@@ -137,9 +120,7 @@
                     <history>
                         <!--Le corresp permet de lier la date &#224; l'unit&#233; codicologique, dans le cas de recueils organis&#233;s-->
                         <origin>
-                            <origDate corresp="#HSMS-0200-0005"
-                                notBefore-iso="1512" notAfter-iso="1546-06-13"
-                                >1512 a quo- 1546-06-13 ad quem</origDate>
+                            <origDate corresp="#HSMS-0200-0005" notBefore-iso="1512" notAfter-iso="1546-06-13">1512 a quo- 1546-06-13 ad quem</origDate>
                         </origin>
                         <!--Le corresp permet de lier la date &#224; l'unit&#233; codicologique -->
                     </history>
@@ -148,9 +129,7 @@
                         <msItem xml:id="HSMS-0200-0005">
                             <locus>89v-92r</locus>
                             <idno type="beta-cnum">9504</idno>
-                            <idno type="factgrid-cnum"
-                                corresp="https://database.factgrid.de/entity/Q1052603"
-                                >Q1052603</idno>
+                            <idno type="factgrid-cnum" corresp="https://database.factgrid.de/entity/Q1052603">Q1052603</idno>
                             <incipit>Gozate gozate madre | gozo de la
                                 humanidad</incipit>
                             <explicit>a los bienaventurados | señora entre las
@@ -192,20 +171,14 @@
                 <p>Pour plus d'informations, voir l'ODD.</p>
             </editorialDecl>
             <refsDecl n="physical">
-
                 <citeStructure unit="page" match="//body//pb" use="@n">
-                    <citeStructure unit="column" match=".//cb" use="@n"
-                        delim=".">
-                        <citeStructure unit="line" match=".//lb" use="@n"
-                            delim="."/>
+                    <citeStructure unit="column" match="dap:self-closing(cb)" use="@n" delim=".">
+                        <citeStructure unit="line" match="dap:self-closing(lb)" use="@n" delim="."/>
                     </citeStructure>
                 </citeStructure>
-            </refsDecl>
-            <refsDecl n="default">
-                <citeStructure match="/TEI/text/body/div" use="@n"
-                    unit="chapter">
-                    <citeStructure match=".//milestone[@unit='section']"
-                        use="@n" unit="section" delim="."/>
+            </refsDecl><refsDecl n="default">
+                <citeStructure match="/TEI/text/body/div" use="@n" unit="chapter">
+                    <citeStructure match=".//milestone[@unit='section']" use="@n" unit="section" delim="."/>
                 </citeStructure>
             </refsDecl>
             <classDecl>
@@ -221,29 +194,23 @@
                     </category>
                 </taxonomy>
                 <!--Merci &#224; Morgane PICA pour son aide sur l'adaptation &#224; la mod&#233;lisation FRBR-->
-                <taxonomy xml:id="frbr"
-                    sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/">
+                <taxonomy xml:id="frbr" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/">
                     <bibl>
                         <title>Catégories FRBRoo</title>
                     </bibl>
-                    <category xml:id="frbr.work"
-                        sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F1">
+                    <category xml:id="frbr.work" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F1">
                         <catDesc>Work</catDesc>
                     </category>
-                    <category xml:id="frbr.expression"
-                        sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F2">
+                    <category xml:id="frbr.expression" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F2">
                         <catDesc>Expression</catDesc>
                     </category>
-                    <category xml:id="frbr.manifestation"
-                        sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F3">
+                    <category xml:id="frbr.manifestation" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F3">
                         <catDesc>Manifestation</catDesc>
                     </category>
-                    <category xml:id="frbr.manifestation_singleton"
-                        sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F4">
+                    <category xml:id="frbr.manifestation_singleton" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F4">
                         <catDesc>Manifestation Singleton</catDesc>
                     </category>
-                    <category xml:id="frbr.item"
-                        sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F5">
+                    <category xml:id="frbr.item" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F5">
                         <catDesc>Item</catDesc>
                     </category>
                 </taxonomy>
@@ -292,8 +259,7 @@
                     <l><lb break="yes"/>virgen que por el oydo </l>
                     <l><lb break="yes"/>Conzebisti </l>
                     <l><lb break="yes"/>grande virgo Mater xp<ex>ist</ex>i </l>
-                    <l><lb break="yes"/>y n<ex>uest</ex>ro gozo ynfinido <pb
-                            n="90r"/>
+                    <l><lb break="yes"/>y n<ex>uest</ex>ro gozo ynfinido <pb n="90r"/>
                         <cb type="single-column"/></l>
                 </lg>
                 <lg n="2">
@@ -319,8 +285,7 @@
                 <lg n="4">
                     <l><lb break="yes"/>Gozate ca p<ex>re</ex>stamente </l>
                     <l><lb break="yes"/>de Rabbes sin mas tardar </l>
-                    <l><lb break="yes"/>Lo vinieron adorar<del hand="#self"
-                            >e</del>
+                    <l><lb break="yes"/>Lo vinieron adorar<del hand="#self">e</del>
                     </l>
                     <l><lb break="yes"/>Los tres Reyes de oriente <pb n="90v"/>
                         <cb type="single-column"/></l>
@@ -396,8 +361,7 @@
                     <l><lb break="yes"/>Gozate <del hand="#self">vna</del>
                         <add hand="#self">strella</add> serena </l>
                     <l><lb break="yes"/>bendita por elecion </l>
-                    <l><lb break="yes"/>por la santa a<del hand="#self"
-                            >s</del>ce<ex>n</ex>sion </l>
+                    <l><lb break="yes"/>por la santa a<del hand="#self">s</del>ce<ex>n</ex>sion </l>
                     <l><lb break="yes"/>entre los santos </l>
                     <l><lb break="yes"/>gozate por la nobleza </l>
                     <l><lb break="yes"/>Mater dei </l>
@@ -415,8 +379,7 @@
                             <add>o</add>
                         </subst>zate santa en eterno </l>
                     <l><lb break="yes"/>por aquel resplendor santo </l>
-                    <l><lb break="yes"/>de q<ex>u</ex><hi rend="superscript"
-                            >i</hi>en fuyste co<ex>n</ex>solada </l>
+                    <l><lb break="yes"/>de q<ex>u</ex><hi rend="superscript">i</hi>en fuyste co<ex>n</ex>solada </l>
                     <l><lb break="yes"/>y fauoryda </l>
                     <l><lb break="yes"/>gozate daflytos vyda </l>
                     <l><lb break="yes"/>desde ab Inicio criada <pb n="92r"/>

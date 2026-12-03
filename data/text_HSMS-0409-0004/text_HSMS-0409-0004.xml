@@ -52,9 +52,7 @@
                 <publisher>Publié dans le cadre de Biblissima-textes à partir de
                     matériaux publiés auparavant.</publisher>
                 <availability status="restricted">
-                    <licence
-                        target="http://creativecommons.org/licenses/by-nc-sa/4.0/"
-                        >Creative Commons Attribution Non Commercial Share Alike
+                    <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution Non Commercial Share Alike
                         4.0 International</licence>
                 </availability>
             </publicationStmt>
@@ -73,15 +71,11 @@
                     <publisher>Hispanic Seminary of Medieval Studies</publisher>
                     <date when="2026-03-07"/>
                     <availability status="restricted">
-                        <licence
-                            target="http://creativecommons.org/licenses/by-nc-sa/4.0/"
-                            >Creative Commons Attribution Non Commercial Share
+                        <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution Non Commercial Share
                             Alike 4.0 International</licence>
                     </availability>
                     <note>Projet OSTA (Old Spanish Textual Archive). Source des
-                        données: <ptr
-                            target="https://raw.githubusercontent.com/hispanicseminary/OSTA/refs/heads/main/transcriptions/TEXT.FEG.txt"
-                        />, v 1.0.</note>
+                        données: <ptr target="https://raw.githubusercontent.com/hispanicseminary/OSTA/refs/heads/main/transcriptions/TEXT.FEG.txt"/>, v 1.0.</note>
                 </bibl>
                 <!--La source premi&#232;re: le projet OSTA-->
 
@@ -89,15 +83,10 @@
                 <!--On va cat&#233;goriser la classe frbr et la forme<-->
                 <bibl ana="#frbr.work" type="work">
                     <title>Farsa o cuasi comedia 2</title>
-                    <author
-                        corresp="https://database.factgrid.de/entity/Q1078188"
-                            ><surname>Fernández</surname><forename>Lucas</forename></author><date
-                        when="1499">1499</date>
+                    <author corresp="https://database.factgrid.de/entity/Q1078188"><surname>Fernández</surname><forename>Lucas</forename></author><date when="1499">1499</date>
                     <idno type="HSMS-WORK">HSMS-0409-0004</idno>
                     <idno type="beta-texid">4130</idno>
-                    <idno type="factgrid-id"
-                        corresp="https://database.factgrid.de/entity/Q1086095"
-                        >Q1086095</idno>
+                    <idno type="factgrid-id" corresp="https://database.factgrid.de/entity/Q1086095">Q1086095</idno>
                     <idno type="biblissima-id"/>
                     <idno type="BNF-id"/>
                     <idno type="BNE-id"/>
@@ -125,24 +114,17 @@
 
                 <!--Exemplaire / manuscrit = frbr.item (imprim&#233;) ou frbr.manifestation_singleton (manuscrit). Attribut ajout&#233; automatiquement.-->
                 <msDesc ana="#frbr.item">
-                    <msIdentifier
-                        facs="http://bdh.bne.es/bnesearch/detalle/bdh0000064193">
+                    <msIdentifier facs="http://bdh.bne.es/bnesearch/detalle/bdh0000064193">
                         <settlement>Madrid</settlement>
                         <!--Un identifiant de biblioth&#232;que id&#233;alement-->
-                        <repository
-                            corresp="https://database.factgrid.de/entity/Q390927"
-                            >Biblioteca Nacional de España</repository>
+                        <repository corresp="https://database.factgrid.de/entity/Q390927">Biblioteca Nacional de España</repository>
                         <!--Un identifiant de biblioth&#232;que id&#233;alement-->
                         <idno type="cote">R/9018</idno>
                         <idno type="HSMS-ID">HSMS-0409</idno>
-                        <idno type="factgrid-id"
-                            corresp="https://database.factgrid.de/entity/Q1041823"
-                            >Q1041823</idno>
+                        <idno type="factgrid-id" corresp="https://database.factgrid.de/entity/Q1041823">Q1041823</idno>
                         <idno type="biblissima-id"/>
                         <!--Manuscrit-->
-                        <idno type="beta-manid"
-                            corresp="https://philobiblon.upf.edu/xtf/servlet/org.cdlib.xtf.dynaXML.DynaXML?source=/unified/Display/4189BETA.MsEd.xml&amp;style=MsEd.xsl"
-                            >4189</idno>
+                        <idno type="beta-manid" corresp="https://philobiblon.upf.edu/xtf/servlet/org.cdlib.xtf.dynaXML.DynaXML?source=/unified/Display/4189BETA.MsEd.xml&amp;style=MsEd.xsl">4189</idno>
                         <!--Manuscrit-->
                         <!--Imprim&#233;-->
                         <!--Imprim&#233;-->
@@ -154,9 +136,7 @@
                         <msItem xml:id="HSMS-0409-0004">
                             <locus>11r-16v</locus>
                             <idno type="beta-cnum">7488</idno>
-                            <idno type="factgrid-cnum"
-                                corresp="https://database.factgrid.de/entity/Q1050633"
-                                >Q1050633</idno>
+                            <idno type="factgrid-cnum" corresp="https://database.factgrid.de/entity/Q1050633">Q1050633</idno>
                             <incipit/>
                             <explicit/>
                             <colophon/>
@@ -198,41 +178,30 @@
                 <p>Pour plus d'informations, voir l'ODD.</p>
             </editorialDecl>
             <refsDecl n="physical">
-                
                 <citeStructure unit="page" match="//body//pb" use="@n">
-                    <citeStructure unit="colonne" match=".//cb" use="@n"
-                        delim=".">
-                        <citeStructure unit="ligne" match=".//lb" use="@n"
-                            delim="."/>
+                    <citeStructure unit="column" match="dap:self-closing(cb)" use="@n" delim=".">
+                        <citeStructure unit="line" match="dap:self-closing(lb)" use="@n" delim="."/>
                     </citeStructure>
                 </citeStructure>
-                
-            </refsDecl>
-            <classDecl>
+            </refsDecl><classDecl>
                 <!--Merci &#224; Morgane PICA pour son aide sur l'adaptation &#224; la mod&#233;lisation FRBR-->
-                <taxonomy xml:id="frbr"
-                    sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/">
+                <taxonomy xml:id="frbr" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/">
                     <bibl>
                         <title>Catégories FRBRoo</title>
                     </bibl>
-                    <category xml:id="frbr.work"
-                        sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F1">
+                    <category xml:id="frbr.work" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F1">
                         <catDesc>Work</catDesc>
                     </category>
-                    <category xml:id="frbr.expression"
-                        sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F2">
+                    <category xml:id="frbr.expression" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F2">
                         <catDesc>Expression</catDesc>
                     </category>
-                    <category xml:id="frbr.manifestation"
-                        sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F3">
+                    <category xml:id="frbr.manifestation" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F3">
                         <catDesc>Manifestation</catDesc>
                     </category>
-                    <category xml:id="frbr.manifestation_singleton"
-                        sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F4">
+                    <category xml:id="frbr.manifestation_singleton" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F4">
                         <catDesc>Manifestation Singleton</catDesc>
                     </category>
-                    <category xml:id="frbr.item"
-                        sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F5">
+                    <category xml:id="frbr.item" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F5">
                         <catDesc>Item</catDesc>
                     </category>
                 </taxonomy>
@@ -264,27 +233,23 @@
     <text>
         <body>
             <div type="piece">
-                <pb n="11r"
-                    facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0409/pg_0028.pdf"/>
+                <pb n="11r" facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0409/pg_0028.pdf"/>
                 <cb type="single-column"/>
                 <argument>
                     <p><hi rend="rubrique"><hi rend="initiale" n="2">F</hi>Arsa
                             o quasi comedia hecha por Lucas fernandez: Enla
                                 q<ex>u</ex><hi rend="superscript">a</hi>l se
-                            introduzen q<ex>u</ex><hi rend="superscript"
-                            >a</hi>tro <lb break="yes"/>persona<choice>
+                            introduzen q<ex>u</ex><hi rend="superscript">a</hi>tro <lb break="yes"/>persona<choice>
                                 <sic> </sic>
                                 <corr/>
                             </choice>s combiene a saber dos pastores &amp; vn
-                            Soldado &amp; vna pastora. El primer <lb break="yes"
-                            />pastor llamado Prauos entra primero muy fatigado
+                            Soldado &amp; vna pastora. El primer <lb break="yes"/>pastor llamado Prauos entra primero muy fatigado
                             de amores de vna zagala llama<lb break="no"/>da
                             Antona. El q<ex>u</ex><hi rend="superscript">a</hi>l
                             pastor arrojado enel suelo conten<choice>
                                 <sic> </sic>
                                 <corr/>
-                            </choice>plando y hablando en su mal lle<lb
-                                break="no"/>ga el Soldado: El qual estando
+                            </choice>plando y hablando en su mal lle<lb break="no"/>ga el Soldado: El qual estando
                             platicando conel pastor en su pena: entra el segundo
                                 <lb break="yes"/>pastor &amp; tercera persona el
                             qual se llama Pascual: Con el qual el Soldado ha
@@ -334,8 +299,7 @@
                         <l><lb break="yes"/>y rellanando </l>
                         <l><lb break="yes"/>quel cuerpo se maz pedaços </l>
                         <l><lb break="yes"/>A rauia doy tal dollencia </l>
-                        <l><lb break="yes"/>que ño tien nengun sossiego <cb
-                                type="double-column"/></l>
+                        <l><lb break="yes"/>que ño tien nengun sossiego <cb type="double-column"/></l>
                         <l><lb break="yes"/>dende aqui della reniego </l>
                         <l><lb break="yes"/>pues que ño tien resistencia </l>
                         <l><lb break="yes"/>haz al ho<ex>m</ex>bre andar perdido </l>
@@ -374,8 +338,7 @@
                         <l>
                             <lb break="yes"/>
                             <fw type="signature">C</fw>
-                            <pb n="11v"
-                                facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0409/pg_0029.pdf"/>
+                            <pb n="11v" facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0409/pg_0029.pdf"/>
                             <cb type="double-column"/>
                         </l>
                         <l><lb break="yes"/>pues lo que busco ño espero </l>
@@ -387,8 +350,7 @@
                         <stage>
                             <lb break="yes"/>
                             <hi rend="rubrique"><g ref="#calderon1"/> Aqui se
-                                sienta el pastor enel suelo y dize <lb
-                                    break="yes"/>las siguientes coplas</hi>
+                                sienta el pastor enel suelo y dize <lb break="yes"/>las siguientes coplas</hi>
                         </stage>
                         <l><lb break="yes"/>Quiero me aqui rellanar </l>
                         <l><lb break="yes"/>por perllotrar bien mi pena </l>
@@ -684,8 +646,7 @@
                     <lg>
                         <l> De amores tan mal te sientes </l>
                         <l><lb break="yes"/>enestas brauas montañas </l>
-                        <l><lb break="yes"/>entre peñas y cabañas <pb n="12r"
-                                facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0409/pg_0030.pdf"/>
+                        <l><lb break="yes"/>entre peñas y cabañas <pb n="12r" facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0409/pg_0030.pdf"/>
                             <cb type="double-column"/></l>
                         <l><lb break="yes"/>no conuersando con gentes </l>
                     </lg>
@@ -811,8 +772,7 @@
                                 <corr>u</corr>
                                 <sic>u</sic>
                             </choice>mbres </l>
-                        <l><lb break="yes"/>hasta que topo conella <cb
-                                type="double-column"/></l>
+                        <l><lb break="yes"/>hasta que topo conella <cb type="double-column"/></l>
                         <l><lb break="yes"/>y aun mingo si se decrala </l>
                         <l><lb break="yes"/>por pascuala </l>
                         <l><lb break="yes"/>mil quillotranças passo </l>
@@ -901,8 +861,7 @@
                         <l>
                             <lb break="yes"/>
                             <fw type="signature">C ij</fw>
-                            <pb n="12v"
-                                facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0409/pg_0031.pdf"/>
+                            <pb n="12v" facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0409/pg_0031.pdf"/>
                             <cb type="double-column"/>
                         </l>
                         <l><lb break="yes"/>ni habrar </l>
@@ -1069,8 +1028,7 @@
                         <l><lb break="yes"/>la nieue fria y elada </l>
                         <l><lb break="yes"/>no las visto derretida </l>
                         <l><lb break="yes"/>y al heruor con su heruer </l>
-                        <l><lb break="yes"/>descrecer <cb type="double-column"
-                            /></l>
+                        <l><lb break="yes"/>descrecer <cb type="double-column"/></l>
                         <l><lb break="yes"/>y al toro brauo en melena </l>
                         <l><lb break="yes"/>y alo verde seco ser </l>
                         <l><lb break="yes"/>ansi a mi ver </l>
@@ -1290,8 +1248,7 @@
                             </choice></hi>
                     </speaker>
                     <lg>
-                        <l> que hablas auillanado <pb n="13r"
-                                facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0409/pg_0032.pdf"/>
+                        <l> que hablas auillanado <pb n="13r" facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0409/pg_0032.pdf"/>
                             <cb type="double-column"/></l>
                         <l><lb break="yes"/>bastardado </l>
                         <l><lb break="yes"/>bruto tosco melenudo </l>
@@ -1463,8 +1420,7 @@
                     </speaker>
                     <lg>
                         <l> mas cuydo que anda senor </l>
-                        <l><lb break="yes"/>saluo honor <cb type="double-column"
-                            /></l>
+                        <l><lb break="yes"/>saluo honor <cb type="double-column"/></l>
                         <l><lb break="yes"/>trasijado de correncia </l>
                     </lg>
                 </sp>
@@ -1592,8 +1548,7 @@
                         <l>
                             <lb break="yes"/>
                             <fw type="signature">C iij</fw>
-                            <pb n="13v"
-                                facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0409/pg_0033.pdf"/>
+                            <pb n="13v" facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0409/pg_0033.pdf"/>
                             <cb type="double-column"/>
                         </l>
                     </lg>
@@ -1772,8 +1727,7 @@
                         <l><lb break="yes"/>andays hechos ganapanes </l>
                         <l><lb break="yes"/>sin verguença y sin concencia </l>
                         <l><lb break="yes"/>con hemencia </l>
-                        <l><lb break="yes"/>alçays todo lo mal puesto <cb
-                                type="double-column"/></l>
+                        <l><lb break="yes"/>alçays todo lo mal puesto <cb type="double-column"/></l>
                         <l><lb break="yes"/>mostrays muy fiera presencia </l>
                         <l><lb break="yes"/>sin resistencia </l>
                         <l><lb break="yes"/>tal viuir es desonesto </l>
@@ -1914,8 +1868,7 @@
                             </choice></hi>
                     </speaker>
                     <lg>
-                        <l> miafe con vuestra codicia <pb n="14r"
-                                facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0409/pg_0034.pdf"/>
+                        <l> miafe con vuestra codicia <pb n="14r" facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0409/pg_0034.pdf"/>
                             <cb type="double-column"/></l>
                         <l><lb break="yes"/>y auaricia </l>
                         <l><lb break="yes"/>la confundeys segun vemos </l>
@@ -2111,8 +2064,7 @@
                     <lg>
                         <l> pues dar te vna bofetada </l>
                         <l><lb break="yes"/>tan pegada </l>
-                        <l><lb break="yes"/>que scupas diez años muelas <cb
-                                type="double-column"/></l>
+                        <l><lb break="yes"/>que scupas diez años muelas <cb type="double-column"/></l>
                     </lg>
                 </sp>
                 <sp>
@@ -2360,8 +2312,7 @@
                     </speaker>
                     <lg>
                         <l> passo passo ya senor </l>
-                        <l><lb break="yes"/>por mi amor <pb n="14v"
-                                facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0409/pg_0035.pdf"/>
+                        <l><lb break="yes"/>por mi amor <pb n="14v" facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0409/pg_0035.pdf"/>
                             <cb type="double-column"/></l>
                         <l><lb break="yes"/>y tan presto os enojays </l>
                     </lg>
@@ -2669,8 +2620,7 @@
                             </choice></hi>
                     </speaker>
                     <lg>
-                        <l> mas garrote de recuero <cb type="double-column"
-                            /></l>
+                        <l> mas garrote de recuero <cb type="double-column"/></l>
                     </lg>
                 </sp>
                 <sp>
@@ -2969,8 +2919,7 @@
                             </choice></hi>
                     </speaker>
                     <lg>
-                        <l> vencio mill furias y fuegos <pb n="15r"
-                                facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0409/pg_0036.pdf"/>
+                        <l> vencio mill furias y fuegos <pb n="15r" facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0409/pg_0036.pdf"/>
                             <cb type="double-column"/></l>
                         <l><lb break="yes"/>con sus ruegos </l>
                         <l><lb break="yes"/>y dio desca<ex>n</ex>so al cuydado </l>
@@ -3064,8 +3013,7 @@
                             </choice></hi>
                     </speaker>
                     <lg>
-                        <l> el senor muy bien a habrado <cb type="double-column"
-                            /></l>
+                        <l> el senor muy bien a habrado <cb type="double-column"/></l>
                         <l><lb break="yes"/>mas c<choice>
                                 <corr>u</corr>
                                 <sic><hi rend="inverted-char">u</hi></sic>
@@ -3246,8 +3194,7 @@
                             </choice></hi>
                     </speaker>
                     <lg>
-                        <l> ño podre con omezillo <pb n="15v"
-                                facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0409/pg_0037.pdf"/>
+                        <l> ño podre con omezillo <pb n="15v" facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0409/pg_0037.pdf"/>
                             <cb type="double-column"/></l>
                         <l><lb break="yes"/>de sentillo </l>
                     </lg>
@@ -3438,8 +3385,7 @@
                     </speaker>
                     <lg>
                         <l> ven aca presto carilla </l>
-                        <l><lb break="yes"/>ve<ex>n</ex> bobilla <cb
-                                type="double-column"/></l>
+                        <l><lb break="yes"/>ve<ex>n</ex> bobilla <cb type="double-column"/></l>
                         <l><lb break="yes"/>dexa el hato y llega aca </l>
                     </lg>
                 </sp>
@@ -3701,8 +3647,7 @@
                     <lg>
                         <l> ño me embreuajes con yel </l>
                         <l><lb break="yes"/>pues la miel </l>
-                        <l><lb break="yes"/>de tu gala me dio daño <pb n="16r"
-                                facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0409/pg_0038.pdf"/>
+                        <l><lb break="yes"/>de tu gala me dio daño <pb n="16r" facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0409/pg_0038.pdf"/>
                             <cb type="double-column"/></l>
                         <l><lb break="yes"/>O desdichado de mi </l>
                         <l><lb break="yes"/>que en mal punto te mire </l>
@@ -4040,9 +3985,7 @@
                         <l><lb break="yes"/>y se oluido </l>
                         <l><lb break="yes"/>son tañe hazia el llugar </l>
                         <l><lb break="yes"/>Y haremos el desposorio </l>
-                        <l><lb break="yes"/>pubrico a todas las gentes <pb
-                                n="16v"
-                                facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0409/pg_0039.pdf"/>
+                        <l><lb break="yes"/>pubrico a todas las gentes <pb n="16v" facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0409/pg_0039.pdf"/>
                             <cb type="double-column"/></l>
                         <l><lb break="yes"/>llamaremos los parientes </l>
                         <l><lb break="yes"/>decendientes de abolorio </l>
@@ -4252,8 +4195,7 @@
                     <l><lb break="yes"/>y aunque el dolor </l>
                     <l><lb break="yes"/>le quite esperança </l>
                     <l><lb break="yes"/>con su confiança </l>
-                    <l><lb break="yes"/>podra auer fabor <cb
-                            type="double-column"/></l>
+                    <l><lb break="yes"/>podra auer fabor <cb type="double-column"/></l>
                     <l><lb break="yes"/>Y aunque no halle </l>
                     <l><lb break="yes"/>remedio en su amiga </l>
                     <l><lb break="yes"/>sufra se y calle </l>
