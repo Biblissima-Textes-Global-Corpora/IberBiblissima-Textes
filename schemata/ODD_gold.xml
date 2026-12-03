@@ -2297,6 +2297,31 @@
                         </sch:pattern>
                      </constraint>
                   </constraintSpec>
+                  <constraintSpec ident="idx-prlg" scheme="schematron"
+                     mode="add">
+                     <desc>Avertit si les prologues et les index ont les bons
+                        @n.</desc>
+                     <constraint>
+                        <sch:pattern
+                           xmlns:sch="http://purl.oclc.org/dsdl/schematron">
+                           <sch:rule context="tei:div[@type='prologue']">
+                              <sch:assert test="@n = 'pr'" role="error">Le div
+                                 doit avoir un @n='pr'.</sch:assert>
+                           </sch:rule>
+                        </sch:pattern>
+                     </constraint>
+                  </constraintSpec>
+                  <constraintSpec ident="idx" scheme="schematron"
+                     mode="add">
+                     <constraint>
+                        <sch:pattern
+                           xmlns:sch="http://purl.oclc.org/dsdl/schematron">
+                           <sch:rule context="tei:div[@type='sommaire']">
+                              <sch:assert test="@n = 'index'" role="error">Le
+                                 div doit avoir un @n='index'.</sch:assert>
+                           </sch:rule>
+                        </sch:pattern></constraint>
+                  </constraintSpec>
                   <attList>
                      <attDef ident="ana" mode="delete"/>
                      <attDef ident="facs" mode="delete"/>
