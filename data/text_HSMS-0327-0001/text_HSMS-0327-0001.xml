@@ -283,7 +283,7 @@
     <text>
         <front> </front>
         <body n="1">
-            <div type="sommaire">
+            <div type="sommaire" n="index">
                 <p><list>
                         <pb n="77r"/>
                         <pb n="77v"/>

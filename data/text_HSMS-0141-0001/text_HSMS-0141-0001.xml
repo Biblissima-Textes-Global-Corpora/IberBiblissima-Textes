@@ -306,7 +306,7 @@
         <body n="1">
             <div type="texte">
                 <div type="livre" n="1">
-                    <div type="prologue">
+                    <div type="prologue" n="pr">
                         <p><pb n="97r"/>
                             <cb type="single-column"/><lb break="yes"/>
                             <hi rend="initiale" n="5"/><supplied>C</supplied>omo
@@ -2838,7 +2838,7 @@
                     </div>
                 </div>
                 <div type="livre" n="2">
-                    <div type="prologue">
+                    <div type="prologue" n="pr">
                         <p><hi rend="initiale" n="3"/><choice>
                                 <corr>O</corr>
                                 <sic/>
@@ -6516,7 +6516,7 @@
                     </div>
                 </div>
                 <div type="livre" n="3">
-                    <div type="prologue">
+                    <div type="prologue" n="pr">
                         <p><hi rend="initiale" n="3"/><choice>
                                 <corr>S</corr>
                                 <sic/>

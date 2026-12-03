@@ -268,7 +268,7 @@
     </teiHeader>
     <text>
         <front>
-            <div type="prologue">
+            <div type="prologue" n="pr">
                 <p><cb type="single-column"/>
                     <hi rend="rubrique"><g ref="#calderon1"/> la hystoria
                             d<ex>e</ex>l viaje q<ex>ue</ex> almj<ex>rant</ex><hi

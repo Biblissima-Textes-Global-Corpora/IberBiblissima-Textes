@@ -283,7 +283,7 @@
     </teiHeader>
     <text>
         <body>
-            <div type="prologue">
+            <div type="prologue" n="pr">
                 <pb n="1r"/>
                 <cb type="single-column"/>
                 <lb break="yes"/>

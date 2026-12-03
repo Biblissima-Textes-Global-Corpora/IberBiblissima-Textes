@@ -321,7 +321,7 @@
                         break="yes"/>a los grandes reyes &amp;
                     p<ex>ri</ex>nçipes &amp; a todos los otros
                 estados.</hi></head>
-            <div type="prologue">
+            <div type="prologue" n="pr">
                 <div type="section">
                     <p>
                         <lb break="yes"/><seg ana="#addendum"><add hand="#other"
@@ -8665,7 +8665,7 @@
                     <head><hi rend="rubrique">Comje<ex>n</ex>ça el libro <lb
                                 break="yes"/>terçero.</hi>
                     </head>
-                    <div type="prologue">
+                    <div type="prologue" n="pr">
                         <div type="section" n="1">
                             <p><lb break="yes"/><hi rend="initiale" n="2"
                                 >A</hi>quj comje<ex>n</ex>çan los ti<lb
@@ -14364,7 +14364,7 @@
                     </div>
                 </div>
                 <div type="livre" n="4">
-                    <div type="sommaire">
+                    <div type="sommaire" n="index">
                         <div type="section">
                             <p><lb break="yes"/>Aquj comjençan los capi<lb
                                     break="no"/>tulos del quarto Libro de <lb
@@ -14605,7 +14605,7 @@
                                     break="yes"/></p>
                         </div>
                     </div>
-                    <div type="prologue">
+                    <div type="prologue" n="pr">
                         <head><hi rend="rubrique">Capitulo p<ex>ri</ex>mero <choice>
                                     <sic>que <lb break="yes"/>fabla como las
                                         çibdades <lb break="yes"/>se

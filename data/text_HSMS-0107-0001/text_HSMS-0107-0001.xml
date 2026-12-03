@@ -206,7 +206,6 @@
                 <p>Pour plus d'informations, voir l'ODD.</p>
             </editorialDecl>
             <refsDecl n="physical">
-
                 <citeStructure unit="page" match="//body//pb" use="@n">
                     <citeStructure unit="column" match=".//cb" use="@n"
                         delim=".">
@@ -214,7 +213,6 @@
                             delim="."/>
                     </citeStructure>
                 </citeStructure>
-
             </refsDecl>
             <refsDecl n="default">
                 <citeStructure match="/TEI/text/body/div[@type='livre']"
@@ -293,7 +291,7 @@
     </teiHeader>
     <text>
         <body>
-            <div type="sommaire">
+            <div type="sommaire" n="index">
                 <div type="section" n="1">
                     <p><pb n="1r"
                             facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0107/pg_0007.pdf"/>
@@ -5399,7 +5397,7 @@
                             <sic/>
                         </choice>as.</p>
                 </div>
-                <div type="prologue">
+                <div type="prologue" n="pr">
                     <p><pb n="18v"
                             facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0107/pg_0042.pdf"/>
                         <pb n="19r"

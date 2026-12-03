@@ -278,7 +278,7 @@
     </teiHeader>
     <text>
         <body>
-            <div type="sommaire">
+            <div type="sommaire" n="index">
                 <p><pb n="51r"/>
                     <fw rend="titre-courant">\ Lj</fw>
                     <cb type="double-column"/><lb break="yes"/>
@@ -1036,7 +1036,7 @@
                             >o</hi>.</add>
                     <pb n="52r"/></p>
             </div>
-            <div type="prologue">
+            <div type="prologue" n="pr">
                 <p>
                     <fw rend="titre-courant">\ Lij</fw>
                     <cb type="single-column"/><lb break="yes"/><foreign
@@ -4965,7 +4965,7 @@
                     </div>
                 </div>
                 <div type="section" n="2">
-                    <div type="sommaire">
+                    <div type="sommaire" n="index">
                         <pb n="66r"/>
                         <fw rend="titre-courant">Libro .ij<hi rend="superscript"
                                 >o</hi>. .<supplied>T<ex>itul</ex><hi
@@ -12900,7 +12900,7 @@
                     </div>
                 </div>
                 <div type="section" n="3">
-                    <div type="sommaire">
+                    <div type="sommaire" n="index">
                         <p>
                             <lb break="yes"/><supplied>.j.</supplied>
                             <hi rend="initiale" n="2">T</hi>Jtulo delos

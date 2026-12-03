@@ -299,7 +299,7 @@
             <fw rend="titre-courant">ih<ex>esu</ex>s xp<ex>istu</ex>s</fw>
             <cb type="single-column"/>
             <lb break="yes"/>
-            <div type="sommaire">
+            <div type="sommaire" n="index">
                 <head><hi rend="rubrique"><hi rend="initiale" n="3">E</hi>sta es
                         taula delos libros sigujentes por la qual por el conto
                         delas <lb break="yes"/>cartas et por los

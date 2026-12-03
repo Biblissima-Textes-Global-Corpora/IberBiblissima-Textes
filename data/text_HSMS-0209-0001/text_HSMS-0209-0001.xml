@@ -282,7 +282,7 @@
     </teiHeader>
     <text>
         <body>
-            <div type="sommaire">
+            <div type="sommaire" n="index">
                 <p><cb type="double-column"/>
                     <hi rend="initiale" n="1">T</hi>itulo delas cartas leygales.
                         <hi rend="initiale" n="1">I</hi>n <lb break="yes"/>primo
@@ -474,7 +474,7 @@
                         <corr/>
                     </choice>c. &amp; .lxxxi. anno. </p>
             </div>
-            <div type="prologue">
+            <div type="prologue" n="pr">
                 <div type="section">
                     <p><lb break="yes"/><hi rend="initiale" n="7">C<figure
                                 type="illumination"/></hi>on coydado del amor
@@ -2699,7 +2699,7 @@
                                     prim<ex>us</ex>.</foreign></hi>
                     </head>
                     <div type="sous-section" n="1">
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >Q</hi>val deue seer el arte d<ex>e</ex>
                                     faz<ex>er</ex> las leyes .i<hi
@@ -3039,7 +3039,7 @@
                         <head><hi rend="rubrique">Segu<ex>n</ex>do titulo
                                     d<ex>e</ex>las leyes.</hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >Q</hi>ve d<ex>e</ex>ue guardar el fazedor
                                     d<ex>e</ex>la ley q<ex>u</ex><hi
@@ -3340,7 +3340,7 @@
                             primero.</hi>
                     </head>
                     <div type="sous-section" n="1">
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >E</hi>n q<ex>u</ex><hi rend="superscript"
                                     >a</hi>nto tie<ex>m</ex>po
@@ -5950,7 +5950,7 @@
                                         <sic/>
                                     </choice> delos pleitos.</hi>
                             </head>
-                            <div type="sommaire">
+                            <div type="sommaire" n="index">
                                 <p><lb break="yes"/><hi rend="initiale" n="1"
                                         >Q</hi>ue nengum o<ex>mn</ex>e non se
                                     pueda es<lb break="no"/>cusar q<ex>ue</ex>
@@ -6814,7 +6814,7 @@
                                     mandadores. &amp; delas co<lb break="no"
                                     />sas que mandan.</hi>
                             </head>
-                            <div type="sommaire">
+                            <div type="sommaire" n="index">
                                 <p><lb break="yes"/><hi rend="initiale" n="2"
                                         >Q</hi>ue los obispos &amp; los
                                         p<ex>r</ex><hi rend="superscript"
@@ -7444,7 +7444,7 @@
                                         break="no"/>nias &amp; delo q<ex>ue</ex>
                                         testimonia<ex>n</ex>.</hi>
                             </head>
-                            <div type="sommaire">
+                            <div type="sommaire" n="index">
                                 <p><lb break="yes"/><hi rend="initiale" n="1"
                                         >D</hi>elas p<ex>er</ex>sonas
                                         q<ex>ue</ex> n<ex>on</ex>
@@ -8460,7 +8460,7 @@
                                         ma<ex>n</ex>das d<ex>e</ex>l<ex>os</ex>
                                         mue<supplied>rtos</supplied></hi>
                             </head>
-                            <div type="sommaire">
+                            <div type="sommaire" n="index">
                                 <p><lb break="yes"/><hi rend="initiale" n="1"
                                         >Q</hi>uales esc<ex>r</ex><hi
                                         rend="superscript">i</hi>ptos
@@ -9815,7 +9815,7 @@
                             >T</hi>itulo .i<hi rend="superscript">o</hi>.
                                 Del<ex>os</ex> ordenamie<ex>n</ex>tos
                                 d<ex>e</ex>las uodas.</head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >Q</hi>ue la muger romana. Puede casar <lb
                                     break="yes"/>con om<ex>n</ex>e godo. &amp;
@@ -10559,7 +10559,7 @@
                                     mje<ex>n</ex>t<ex>r</ex><hi
                                     rend="superscript">e</hi>.</hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >S</hi>i la muger se casa depues de muerte <lb
                                     break="yes"/>de su marido ante q<ex>ue</ex>
@@ -11025,7 +11025,7 @@
                                     />q<ex>ue</ex> lieua<ex>n</ex> por fuerça
                             </hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >S</hi>i el o<ex>mn</ex>e libre lieua <lb
                                     break="yes"/>la mugier libre por fuerça.
@@ -11554,7 +11554,7 @@
                                     break="yes"/>los q<ex>ue</ex> faze<ex>n</ex>
                                 adulterio. </hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >S</hi>i la mug<ex>ie</ex>r faz <lb break="yes"
                                 />adulterio con otro seyendo co<ex>n</ex> su
@@ -12367,7 +12367,7 @@
                                 />de religio<ex>n</ex>. &amp;
                                     d<ex>e</ex>l<ex>os</ex> sodomiticos. </hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >D</hi>elos casa-mientos <lb break="yes"
                                     />q<ex>ue</ex> son fechos en
@@ -12912,7 +12912,7 @@
                                     del<ex>os</ex> +<lb break="yes"/>casados.
                                 &amp; del<ex>os</ex> esposados. </hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >S</hi>i la mug<ex>ie</ex>r se <lb break="yes"
                                 />parte del marido c<ex>on</ex> d<ex>er</ex>echo
@@ -13220,7 +13220,7 @@
                                     <lb break="yes"/>.i<ex>us</ex>.</foreign>
                                 Delos ordenamientos.</hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >D</hi>el primer grado. .i<hi rend="superscript"
                                     >o</hi>. <lb break="yes"/><hi
@@ -13446,7 +13446,7 @@
                                         .ij<ex>us</ex>.</foreign> Del<ex>os</ex>
                                     h<ex>er</ex>ed<ex>er</ex>os.</hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >Q</hi>ue las h<ex>er</ex>manas deue<ex>n</ex>
                                 uenir ygual <lb break="yes"/>mientre con
@@ -14690,7 +14690,7 @@
                                     Del<ex>os</ex> huerphanos &amp;
                                     del<ex>os</ex> q<ex>ue</ex> l<ex>os</ex>
                                     de<lb break="no"/>fenden </hi></head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >Q</hi>ue aq<ex>ue</ex>l es dicho huerpha-no.
                                     <lb break="yes"/>q<ex>u</ex><hi
@@ -15034,7 +15034,7 @@
                                     p<ex>er</ex>tenece<ex>n</ex> por +<lb
                                     break="yes"/>nat<ex>ur</ex>a. </hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >Q</hi>ue l<ex>os</ex> fijos nj<ex>n</ex>
                                     l<ex>os</ex> njetos no<ex>n</ex>
@@ -15828,7 +15828,7 @@
                         </div>
                     </div>
                     <div type="sous-section" n="5">
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <head><hi rend="rubrique"><foreign xml:lang="lat"
                                         >Tit<ex>u</ex>l<ex>us</ex>
                                         q<ex>u</ex><hi rend="superscript"
@@ -15955,7 +15955,7 @@
                                     rend="superscript">o</hi>. Delas cosas
                                     d<ex>e</ex>la egl<ex>es</ex>ia.</hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >D</hi>elas cosas q<ex>ue</ex> son dadas ala
                                     egl<ex>es</ex>ia. i<hi rend="superscript"
@@ -16130,7 +16130,7 @@
                                     break="yes"/>las
                                 donac<ex>i</ex>o<ex>n</ex>es. </hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >Q</hi>ue la donacion que <g ref="#calderon1"/>
                                 <lb break="yes"/>es fecha por fuerc<choice>
@@ -16474,7 +16474,7 @@
                                     />l<ex>os</ex> o<ex>mne</ex>s al<ex>os</ex>
                                     q<ex>ue</ex> l<ex>os</ex> aiudan; </hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >S</hi>i aq<ex>ue</ex>l q<ex>ue</ex> aiuda <lb
                                     break="yes"/>a ot<ex>r</ex><hi
@@ -16651,7 +16651,7 @@
                                     break="yes"/>cambias &amp; delas
                                 uendiciones:</hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >Q</hi>ve como ualen las uendiciones <lb
                                     break="yes"/>q<ex>ue</ex> assi ualan las
@@ -17564,7 +17564,7 @@
                                     co<lb break="no"/>sas encom<ex>en</ex>dadas
                                 o enprestadas.</hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >D</hi>elas cosas q<ex>ue</ex> son dadas por
                                 precio <lb break="yes"/><hi rend="initiale"
@@ -18015,7 +18015,7 @@
                                         >T</hi>itul<ex>us</ex>
                                 Sextus.</foreign></hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><cb type="double-column"/><lb break="yes"/><hi
                                     rend="initiale" n="1">D</hi>e non prendar.
                                 .i. <lb break="yes"/><hi rend="initiale" n="1"
@@ -18251,7 +18251,7 @@
                                 <lb break="yes"/>Delas franq<ex>ue</ex>zas &amp;
                                 delos franq<ex>ue</ex>ados.</hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >S</hi>i los sieruos son franq<ex>ue</ex>ados
                                 por tes<lb break="no"/>tigos o por
@@ -19184,7 +19184,7 @@
                                     q<ex>ue</ex> acusa<ex>n</ex> l<ex>os</ex>
                                 malfechores;</hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >Q</hi>ue el sen<ex>n</ex>or d<ex>e</ex>l lugar
                                 deue deman<lb break="no"/>dar el sieruo
@@ -19863,7 +19863,7 @@
                                     gel<ex>os</ex> c<ex>on</ex>seia<ex>n</ex>
                                 &amp; delos q<ex>ue</ex> dan yer<lb break="no"
                                 />uas. </hi></head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >S</hi>i el o<ex>mn</ex>e libre toma <g
                                     ref="#calderon1"/>
@@ -20140,7 +20140,7 @@
                                     q<ex>ue</ex> matan el <lb break="yes"/>parto
                                 dela mugier.</hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >D</hi>elos o<ex>mne</ex>s q<ex>ue</ex> fazen
                                     algu<ex>n</ex> mal al<ex>os</ex>
@@ -20381,7 +20381,7 @@
                                     break="yes"/>lagas delos
                                 om<ex>ne</ex>s.</hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >D</hi>e muerte de o<ex>mn</ex>e libre &amp; del
                                 sieruo .i<hi rend="superscript">o</hi>. <lb
@@ -21109,7 +21109,7 @@
                                 >o</hi>. Delas lagas <lb break="yes"/>&amp;
                                 delas muertes delos o<ex>mne</ex>s.</hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >S</hi>i algun o<ex>mn</ex>e mata a
                                     ot<ex>r</ex><hi rend="superscript">o</hi>
@@ -22230,7 +22230,7 @@
                                     q<ex>ue</ex> demuestran el +<lb break="yes"
                                 />furto. </hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >D</hi>elos q<ex>ue</ex> maniffiestan <lb
                                     break="yes"/>los ladrones. .i<hi
@@ -22482,7 +22482,7 @@
                                     rend="initiale" n="1">D</hi>elos ladrones.
                                 &amp; delos +<lb break="yes"/>furtos. </hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >Q</hi>ve aq<ex>ue</ex>l q<ex>ue</ex> busca la
                                 cosa de fur-to. <g ref="#calderon1"/>
@@ -23302,7 +23302,7 @@
                                 forcia &amp; q<ex>ue</ex> los uenden en +<lb
                                     break="yes"/>otra tierra: </hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >S</hi>i algun o<ex>mn</ex>e <g ref="#calderon1"/>
                                 <lb break="yes"/>p<ex>re</ex>nde por forcia
@@ -23534,7 +23534,7 @@
                                     >o</hi>. <lb break="yes"/>dela guarda. &amp;
                                 del iuyzio delo<hi rend="superscript">s</hi>
                                     iusti<lb break="no"/>ciados. </hi></head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >S</hi>i algu<ex>n</ex> o<ex>mn</ex>e acusa el
                                 ladron <g ref="#calderon1"/>
@@ -23779,7 +23779,7 @@
                                 >o</hi>. Delos q<ex>ue</ex>
                                 <lb break="yes"/>falsan los escriptos.</hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >D</hi>elos q<ex>ue</ex> falsan l<ex>os</ex>
                                     esc<ex>r</ex><hi rend="superscript"
@@ -24356,7 +24356,7 @@
                                     break="yes"/>q<ex>ue</ex> falsan los
                                 metales</hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >Q</hi>ve los sieruos deue<ex>n</ex> seer
                                 tormentados <lb break="yes"/>cont<ex>r</ex><hi
@@ -24536,7 +24536,7 @@
                                     ref="#calderon1"/> &amp; del<ex>os</ex>
                                 forciadores.</hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><pb n="68v"/>
                                 <fw rend="titre-courant"><hi rend="initiale"
                                         n="1">L</hi><ex>ibro</ex> +</fw>
@@ -25084,7 +25084,7 @@
                                     q<ex>ue</ex>mas &amp; d<ex>e</ex>los
                                     q<ex>ue</ex>madores.</hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                     >D</hi>el<ex>os</ex> q<ex>ue</ex>
                                     q<ex>ue</ex>ma<ex>n</ex> casas en cipdade o
@@ -25291,7 +25291,7 @@
                                 &amp; delas ot<ex>r</ex><hi rend="superscript"
                                     >a</hi>s cosas.</hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >S</hi>i algun o<ex>mn</ex>e destruye huerto
                                     agen<ex>n</ex>o. ij<hi rend="superscript"
@@ -25993,7 +25993,7 @@
                                     <lb break="yes"/>del ganado &amp; delas
                                 otras animalias.</hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >S</hi>i algu<ex>n</ex> o<ex>mn</ex>e tuelle
                                 cauallo. o ot<ex>r</ex><hi rend="superscript"
@@ -27207,7 +27207,7 @@
                                     q<ex>ue</ex> andan +<lb break="yes"
                                 />erradas. </hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                     >D</hi>el<ex>os</ex> puercos q<ex>ue</ex>
                                 comen lande. <add hand="#self">i<hi
@@ -27524,7 +27524,7 @@
                                     <sic/>
                                 </choice>.</hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >S</hi>i algun o<ex>mn</ex>e falla abeyas en su
                                 monte. i<hi rend="superscript">o</hi>
@@ -27635,7 +27635,7 @@
                                 ssus sennores et del<ex>os</ex> q<ex>ue</ex> los
                                     asco<ex>n</ex>den.</hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><hi rend="initiale" n="1">D</hi>elos
                                     o<ex>mne</ex>s libres q<ex>ue</ex> encubren
                                 los <choice>
@@ -28823,7 +28823,7 @@
                                 en la hues<lb break="no"/>te. &amp;
                                 d<ex>e</ex>los q<ex>ue</ex> fuyen della.</hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >S</hi>i aq<ex>ue</ex>llos q<ex>ue</ex> son
                                 sinescales d<ex>e</ex>la hueste <lb break="yes"
@@ -29876,7 +29876,7 @@
                                 <lb break="yes"/>Delos q<ex>ue</ex> fuyen ala
                                     egl<ex>es</ex>ia.</hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >Q</hi>ve el q<ex>ue</ex> fuye ala
                                     egl<ex>es</ex>ia q<ex>ue</ex> nol
@@ -30056,7 +30056,7 @@
                                     />so<ex>n</ex> dadas a p<ex>l</ex><hi
                                     rend="superscript">a</hi>zo. </hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >Q</hi>ve el departimje<ex>n</ex>to <g
                                     ref="#calderon1"/>
@@ -30904,7 +30904,7 @@
                                     t<ex>r</ex><hi rend="superscript">i</hi>nta.
                             </hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >Q</hi>ve de L. an<ex>n</ex>os en <g
                                     ref="#calderon1"/>
@@ -31297,7 +31297,7 @@
                                     iij<ex>us</ex>.</foreign> Delos terminos
                                     +<lb break="yes"/>&amp; delos fitos. . </hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >Q</hi>ve los t<ex>er</ex>minos. <g
                                     ref="#calderon1"/>
@@ -31560,7 +31560,7 @@
                                 <lb break="yes"/>Delos fisicos &amp; delos
                                 enfermos.</hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><lb break="yes"/><hi
                                     rend="initiale" n="1">Q</hi>ve el fisico
                                     no<ex>n</ex> deue sa<ex>n</ex>grar
@@ -31802,7 +31802,7 @@
                                     <sic/>
                                 </choice>tan los monimie<ex>n</ex>tos.</hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >D</hi>elos q<ex>ue</ex> fazen dan<ex>n</ex>o en
                                 los monimie<ex>n</ex>tos <lb break="yes"/>delos
@@ -31886,7 +31886,7 @@
                                     ult<ex>r</ex><hi rend="superscript">a</hi>
                                 portos.</hi>
                         </head>
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <p><lb break="yes"/><hi rend="initiale" n="1"
                                 >S</hi>i el mercador q<ex>ue</ex> uiene de
                                     ult<ex>r</ex><hi rend="superscript">a</hi>
@@ -32025,7 +32025,7 @@
                             break="no"/>mo libro. Et co<ex>m</ex>pieça el
                         duodecimo. <lb break="yes"/><lb break="yes"/></head>
                     <div type="sous-section" n="1">
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <head><hi rend="rubrique"><foreign xml:lang="lat"
                                         >Titul<ex>us</ex>
                                         .i<ex>us</ex>.</foreign> De toller las
@@ -32242,7 +32242,7 @@
                         </div>
                     </div>
                     <div type="sous-section" n="2">
-                        <div type="sommaire">
+                        <div type="sommaire" n="index">
                             <head><hi rend="rubrique"><foreign xml:lang="lat"
                                         >Titul<ex>us</ex>
                                         .ij<ex>us</ex>.</foreign> Del<ex>os</ex>

@@ -271,7 +271,7 @@
     </teiHeader>
     <text>
         <body>
-            <div type="prologue">
+            <div type="prologue" n="pr">
                 <pb n="1r"
                     facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0075/pg_0001.pdf"/>
                 <fw rend="titre-courant">GENESIS <lb break="yes"/>L<ex>IBRO</ex>

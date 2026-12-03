@@ -294,7 +294,7 @@
                 trasladado de vna que <lb break="yes"/>fue del dotor Caruajal.
                 Tiene el tit<ex>ul</ex><hi rend="superscript">o</hi>
                     sigui<ex>ent</ex><hi rend="superscript">e</hi></head>
-            <div type="prologue">
+            <div type="prologue" n="pr">
                 <p>
                     <lb break="yes"/><hi rend="initiale" n="2">A</hi>qui
                     comiença el prologo de la Coronica del muy alto <lb
@@ -571,7 +571,7 @@
                     <head><hi rend="rubrique">COMIENÇA LA CORONICA DEL <lb
                                 break="yes"/>REY DON JVAN.</hi>
                     </head>
-                    <div type="prologue">
+                    <div type="prologue" n="pr">
                         <p><lb break="yes"/><hi rend="initiale" n="1">N</hi>acio
                             el Rey don Ju<ex>an</ex> en Toro viernes VI. de
                             Março <lb break="yes"/>dia de Santo Thomas año de la

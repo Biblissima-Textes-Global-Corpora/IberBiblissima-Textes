@@ -2739,7 +2739,7 @@
                             sus calidades, y del <lb break="yes"/>criador, y la
                             pratica como se <lb break="yes"/>a de criar.</hi>
                     </head>
-                    <div type="prologue">
+                    <div type="prologue" n="pr">
                         <head><lb break="yes"/><hi rend="rubrique">PROHEMIO</hi>
                         </head>
                         <p><lb break="yes"/><hi rend="initiale" n="8"
@@ -5771,7 +5771,7 @@
                     <pb n="81r"/>
                     <fw rend="titre-courant">Criar la Seda. \ 72</fw>
                     <cb type="single-column"/>
-                    <div type="prologue">
+                    <div type="prologue" n="pr">
                         <head><lb break="yes"/><hi rend="rubrique"><g
                                     ref="#calderon1"/> PROLOGO DE LA <lb
                                     break="yes"/>tercera parte.</hi>
@@ -7457,7 +7457,7 @@
                     </div>
                 </div>
             </div>
-            <div type="sommaire">
+            <div type="sommaire" n="index">
                 <p><cb type="single-column"/><lb break="yes"/><hi
                         rend="rubrique"><g ref="#calderon1"/> TABLA DELOS
                             CAPITV<lb break="no"/>los contenidos enesta

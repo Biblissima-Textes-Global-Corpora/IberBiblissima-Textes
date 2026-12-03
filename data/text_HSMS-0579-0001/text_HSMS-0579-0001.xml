@@ -269,7 +269,7 @@
     <text>
         <body>
             <div type="main">
-                <div type="prologue">
+                <div type="prologue" n="pr">
                     <p>
                         <pb n="1v"/>
                         <cb type="single-column"/><lb break="yes"/><figure

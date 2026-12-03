@@ -280,7 +280,7 @@
     </teiHeader>
     <text>
         <body>
-            <div type="sommaire">
+            <div type="sommaire" n="index">
                 <p><pb n="1r"/>
                     <pb n="1v"/>
                     <pb n="2r"/>

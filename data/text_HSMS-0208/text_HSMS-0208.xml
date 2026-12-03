@@ -213,20 +213,25 @@
                 <p>Pour plus d'informations, voir l'ODD.</p>
             </editorialDecl>
             <refsDecl n="physical">
-
                 <citeStructure unit="page" match="//body//pb" use="@n">
-                    <citeStructure unit="column" match=".//cb" use="@n"
-                        delim=".">
-                        <citeStructure unit="line" match=".//lb" use="@n"
-                            delim="."/>
+                    <citeStructure unit="column" match="dap:self-closing(cb)"
+                        use="@n" delim=".">
+                        <citeStructure unit="line" match="dap:self-closing(lb)"
+                            use="@n" delim="."/>
                     </citeStructure>
                 </citeStructure>
             </refsDecl>
             <refsDecl n="default">
-                <citeStructure match="/TEI/text/body/div" use="@n"
-                    unit="chapter">
-                    <citeStructure match=".//milestone[@unit='section']"
-                        use="@n" unit="section" delim="."/>
+                <citeStructure match="/TEI/text/body/div" use="@type"
+                    unit="part">
+                    <citeStructure match="./div" use="@n" unit="section"
+                        delim=".">
+                        <citeStructure match="./div" use="@n" unit="subsection"
+                            delim=".">
+                            <citeStructure match="./div" use="@n"
+                                unit="subsubsection" delim="."/>
+                        </citeStructure>
+                    </citeStructure>
                 </citeStructure>
             </refsDecl>
             <classDecl>
@@ -299,7 +304,7 @@
     </teiHeader>
     <text>
         <body>
-            <div type="sommaire">
+            <div type="sommaire" n="index">
                 <p><pb n="1r"/>
                     <lb break="yes"/>
                     <pb n="1v"/>
@@ -381,7 +386,7 @@
                     <cb type="double-column"/><lb break="yes"/>
                 </p>
             </div>
-            <div type="prologue">
+            <div type="prologue" n="pr">
                 <p><hi rend="initiale" n="10">D</hi>Espues q<ex>ue</ex> la suma
                         cle<lb break="no"/>me<ex>n</ex>çia &amp; piedad
                         d<ex>e</ex>l muy <lb break="yes"/>alto dios trino &amp;
@@ -971,7 +976,7 @@
                                 libro partido por titulos. y en <lb break="yes"
                                 />que manera.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="11"
                                     >A</hi> Seruiçio de dios &amp; a <lb
                                     break="yes"/>pro comunal d<ex>e</ex>las
@@ -1800,7 +1805,7 @@
                                 .ij. Del vso &amp; dela costun<lb break="no"
                                 />bre &amp; del fuero.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >D</hi>Os rayzes so<ex>n</ex> aquellas de que
                                     na<lb break="no"/>çe el derecho comunal
@@ -2255,7 +2260,7 @@
                                 .iij. Dela santa trinidad &amp; <lb break="yes"
                                 />dela fe catholica.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >S</hi>In dubda tenemos q<ex>ue</ex> es vn solo
                                     <lb break="yes"/>verdadero dios y creemos
@@ -2641,7 +2646,7 @@
                                     sacrame<ex>n</ex><lb break="no"/>tos dela
                                 santa yglesia.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"/><choice>
                                     <corr>P</corr>
                                     <sic/>
@@ -7392,7 +7397,7 @@
                                 </choice>mostrar la <lb break="yes"/>fe &amp;
                                 dar los sacramentos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >F</hi>Ablado auemos e<ex>n</ex>los dos titulos
                                     <lb break="yes"/>an<ex>te</ex> deste dela fe
@@ -12019,7 +12024,7 @@
                                 />las cosas que les pertenesçe fazer. &amp; <lb
                                     break="yes"/>delas que les son vedadas.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><cb type="double-column"/><lb break="yes"/><hi
                                     rend="initiale" n="6">N</hi>Ueue ordenes de
                                 angeles ord<ex>e</ex>no <lb break="yes"
@@ -16529,7 +16534,7 @@
                         <head><hi rend="rubrique">Titulo .vii. Delos
                                 religiosos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >A</hi>Spera vida ha de fazer &amp; aparta<lb
                                     break="no"/>da delos otros o<ex>n</ex>bres
@@ -18516,7 +18521,7 @@
                                     <sic/>
                                 </choice>dios &amp; alos santos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >P</hi>Romission faziendo vn o<ex>n</ex>bre
                                     ao<lb break="no"/>tro desu volu<ex>n</ex>tad
@@ -19132,7 +19137,7 @@
                                     <lb break="yes"/>&amp; suspensiones &amp;
                                 del entredicho.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >A</hi>Dam fue el primero onbre q<ex>ue</ex>
                                     fi<lb break="no"/>zo nuestro señor dios
@@ -22622,7 +22627,7 @@
                                 </choice> delas yglesias como de<lb break="no"
                                 />uen ser fechas.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >M</hi>Oysen fue onbre a quien amo mu<lb
                                     break="no"/>cho dios: &amp; porende
@@ -24065,7 +24070,7 @@
                                 yglesias &amp; <lb break="yes"/>sus
                                 çementerios.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >P</hi>Reuilejos &amp; grandes franquezas <lb
                                     break="yes"/>han las yglesias delos
@@ -24468,7 +24473,7 @@
                                 delas otras cosas <lb break="yes"/>de
                                 religion.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >A</hi>Rredrandose los onbres delas <lb
                                     break="yes"/>cosas deste<choice>
@@ -24864,7 +24869,7 @@
                         <head><hi rend="rubrique"><g ref="#calderon1"/> Titulo
                                 .xiii. Delas sepulturas.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"/><choice>
                                     <corr>E</corr>
                                     <sic/>
@@ -26041,7 +26046,7 @@
                                 .xiiii. Delas cosas dela y<lb break="no"/>glesia
                                 que no se deuen enaienar.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >A</hi>Cuçiosos &amp; entremetidos deuen <lb
                                     break="yes"/>ser los enperadores &amp; los
@@ -26983,7 +26988,7 @@
                         <head><hi rend="rubrique">Titulo .xv. Del derecho del
                                     pa<lb break="no"/>tronadgo.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >N</hi>Atura &amp; razo<ex>n</ex> mueue alos
                                 onbres <lb break="yes"/>p<ex>ar</ex>a amar las
@@ -28336,7 +28341,7 @@
                         <head><hi rend="rubrique">Titulo .xvi. Delos benefiçios
                                 de <lb break="yes"/>santa yglesia.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                     >D</hi>Esemeia<ex>n</ex>tes &amp; partidos
                                     so<ex>n</ex> los mie<ex>n</ex><lb break="no"
@@ -29599,7 +29604,7 @@
                                 caen los clerigos por razon de <lb break="yes"
                                 />los beneficios.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >P</hi>Ersiguieron: &amp; escodriñaron sien<lb
                                     break="no"/>pre con grande diligençia los
@@ -31072,7 +31077,7 @@
                         <head><hi rend="rubrique">Titulo .xviij. delos
                                 sacrilejos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                     >A</hi>Treuimie<ex>n</ex>to muy
                                     gra<ex>n</ex>de faze todo <lb break="yes"
@@ -31780,7 +31785,7 @@
                         <head><hi rend="rubrique">Titulo .xix. dela primicias
                                 &amp; delas <lb break="yes"/>ofrendas.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"/><choice>
                                     <corr>R</corr>
                                     <sic>R</sic>
@@ -32310,7 +32315,7 @@
                                     <sic/>
                                 </choice>dios.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >A</hi>Brahan fue el primero delos pa<lb
                                     break="no"/>triarcas: &amp; fue maestro:
@@ -34192,7 +34197,7 @@
                         <head><hi rend="rubrique">Titulo .xxi. d<ex>e</ex>l
                                 pergujar d<ex>e</ex>los clerigos</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"/><choice>
                                     <corr>E</corr>
                                     <sic>E</sic>
@@ -34719,7 +34724,7 @@
                                 &amp; delos pechos que dan a <lb break="yes"
                                 />las yglesias.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"/><choice>
                                     <corr>E</corr>
                                     <sic>E</sic>
@@ -36136,7 +36141,7 @@
                                 ayunos &amp; de como se <lb break="yes"/>deuen
                                 fazer las limosnas.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >T</hi>Rabaios &amp; muy gra<ex>n</ex>des
                                 martirios <lb break="yes"/>sufre<ex>n</ex> los
@@ -37275,7 +37280,7 @@
                                 .xxiiii. Delos romeros &amp; <lb break="yes"
                                 />delos pelegrinos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"/><choice>
                                     <corr>R</corr>
                                     <sic/>
@@ -37623,7 +37628,7 @@
                     <lb break="yes"/>
                 </div>
                 <div type="section" subtype="partida" n="2">
-                    <div type="sommaire" n="585">
+                    <div type="sommaire" n="index">
                         <head><hi rend="rubrique">Aqui comiençan los titulos
                                 dela se<lb break="no"/>gunda partida.</hi>
                         </head>
@@ -37817,7 +37822,7 @@
                             ordeno que co<lb break="no"/>miençan enesta guisa.
                                 <cb type="double-column"/><lb break="yes"/></p>
                     </div>
-                    <div type="prologue">
+                    <div type="prologue" n="pr">
                         <head><hi rend="rubrique">Aqui comiença la segunda
                                 partida <lb break="yes"/>deste libro. que fabla
                                 delos enpera<lb break="no"/>dores &amp; delos
@@ -37940,7 +37945,7 @@
                                 />peradores: &amp; delos Reyes: &amp; delos <lb
                                     break="yes"/>otros grandes señores.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >E</hi>Nperadores: &amp; Reyes son los mas <lb
                                     break="yes"/>nobles onbres &amp; personas en
@@ -39261,7 +39266,7 @@
                                     <sic/>
                                 </choice>dios.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                     >C</hi>Onosçimie<ex>n</ex>to verdadero
                                     d<ex>e</ex> dios es la <lb break="yes"
@@ -39796,7 +39801,7 @@
                                     me<ex>n</ex>te en sus
                                     pe<ex>n</ex>samie<ex>n</ex>tos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>O</corr>
                                     <sic>O</sic>
@@ -40144,7 +40149,7 @@
                                 </choice> qual deue el rey ser <lb break="yes"
                                 />ensus palabras.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >P</hi>Alabra es donayre que ha<ex>n</ex> los
                                     on<lb break="no"/>bres ta<ex>n</ex>
@@ -40597,7 +40602,7 @@
                                 </choice> qual deue el rey ser <lb break="yes"
                                 />en sus obras.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="5"/><choice>
                                     <corr>O</corr>
                                     <sic>O</sic>
@@ -42169,7 +42174,7 @@
                                 ser a <lb break="yes"/>su muger. &amp; ella
                                 ael.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"/><choice>
                                     <corr>E</corr>
                                     <sic/>
@@ -42384,7 +42389,7 @@
                                 .vij. Qual deue el rey ser <lb break="yes"/>asus
                                 fijos &amp; ellos ael.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >F</hi>Ijos segund la ley llaman
                                 aq<ex>ue</ex>llos <lb break="yes"/>q<ex>ue</ex>
@@ -43453,7 +43458,7 @@
                                 alos otros sus parientes &amp; ellos <lb
                                     break="yes"/>ael.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="3"/><choice>
                                     <corr>P</corr>
                                     <sic>P</sic>
@@ -43586,7 +43591,7 @@
                                 ofiçiales &amp; alos desu cada &amp; de <lb
                                     break="yes"/>su corte &amp; ellos ael.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="3"/><choice>
                                     <corr>O</corr>
                                     <sic>O</sic>
@@ -46725,7 +46730,7 @@
                                     type="double-column"/><lb break="yes"
                                 />atodos los d<ex>e</ex>su señorio. </hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><lb break="yes"/><hi
                                     rend="initiale" n="6">C</hi>Omunaleza deue
                                 el rey auer ato<lb break="no"/>dos los del su
@@ -47129,7 +47134,7 @@
                                 </choice> qual deue el rey ser a <lb break="yes"
                                 />su tierra.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >A</hi>Prouechandose el onbre delas co<lb
                                     break="no"/>sas q<ex>ue</ex>le auienen
@@ -47337,7 +47342,7 @@
                                 en temer a <lb break="yes"/>dios &amp; asu
                                 rey.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"/><choice>
                                     <corr>A</corr>
                                     <sic>A</sic>
@@ -48558,7 +48563,7 @@
                                 </choice>temer &amp; en on<lb break="no"/>rar
                                 &amp; en guardar al rey.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >S</hi>Entidor llamaron Aristotiles &amp; los
                                     <lb break="yes"/>otros sabios ala
@@ -51229,7 +51234,7 @@
                                     break="yes"/>en las otras mugeres que andan
                                     <lb break="yes"/>con ella. </hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><lb break="yes"/><hi
                                     rend="initiale" n="6">C</hi>Osas ha enlos
                                 onbres q<ex>ue</ex> maguer <lb break="yes"/>no
@@ -51634,7 +51639,7 @@
                                 .xv. Qual deue ser el pue<lb break="no"/>blo
                                     e<ex>n</ex> guardar al rey ensus fijos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >D</hi>Ebdo de ayu<ex>n</ex>tamiento de amar <lb
                                     break="yes"/>han los onbres con sus mugeres
@@ -52417,7 +52422,7 @@
                                     break="yes"/>ensu corte &amp; alos que biuen
                                 enella.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"/><choice>
                                     <corr>G</corr>
                                     <sic>G</sic>
@@ -52962,7 +52967,7 @@
                                 muebles &amp; rayzes que pertenes<lb break="no"
                                 />çen ael para su mantenimiento.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"/><choice>
                                     <corr>B</corr>
                                     <sic>B</sic>
@@ -53250,7 +53255,7 @@
                                 las fortale<lb break="no"/>zas del rey &amp; del
                                 reyno.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"/><choice>
                                     <corr>G</corr>
                                     <sic>G</sic>
@@ -56546,7 +56551,7 @@
                                 pueblo en guardar el rey de <lb break="yes"/>sus
                                 enemigos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >C</hi>Onplida no puede ser la guar<lb
                                     break="no"/>da que el pueblo fiziesse al rey
@@ -57535,7 +57540,7 @@
                                 </choice> qual deue ser el pu<lb break="no"
                                 />eblo ala tierra onde son naturales.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >N</hi>Odresçer &amp; acreçentar &amp; fazer
                                     lina<lb break="no"/>je son tres virtudes que
@@ -58280,7 +58285,7 @@
                                     <corr/>
                                 </choice>nuiene fazer.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >D</hi>Efensores son vno delos tres esta<lb
                                     break="no"/>dos porque dios q<ex>u</ex><hi
@@ -60703,7 +60708,7 @@
                                 .xxij. Delos adalides &amp; al<lb break="no"
                                 />mogauares &amp; delos peones.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >M</hi>Ostramos enel titulo ante deste <lb
                                     break="yes"/>delos caualleros. agora
@@ -61430,7 +61435,7 @@
                                 .xxiij. Dela guerra que de<lb break="no"/>uen
                                 fazer todos los dela tierra.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >G</hi>Uerra es cosa que ha ensi dos co<lb
                                     break="no"/>sas. la vna del mal. &amp; la
@@ -64458,7 +64463,7 @@
                         <head><hi rend="rubrique">Titulo .xxiiij. dela guerra
                                 que se fa<lb break="no"/>ze por la mar.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >M</hi>Ar es logar señalado enque pue<lb
                                     break="no"/>den los onbres guerrear asus
@@ -65343,7 +65348,7 @@
                                     break="no"/>les dizen en españa bien
                                 enchas.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >E</hi>Mendar se las cosas de que reçi<lb
                                     break="no"/>ben dapño como q<ex>u</ex><hi
@@ -65762,7 +65767,7 @@
                                     q<ex>ue</ex> ganare<ex>n</ex> e<ex>n</ex>las
                                 guerras</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >G</hi>Anançia es cosa que natural men<lb
                                     break="no"/>te cobdician fazer todos los
@@ -69253,7 +69258,7 @@
                                 .xxvij. Delos gualardo<lb break="no"/>nes &amp;
                                 de como se deuen fazer.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="5"/><choice>
                                     <corr>B</corr>
                                     <sic/>
@@ -70217,7 +70222,7 @@
                                     break="yes"/>que andan en guerras por los
                                     yer<lb break="no"/>ros que fizieren.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >I</hi>Erran los onbres en muchas ma<lb
                                     break="no"/>neras quando andan en guerra:
@@ -71228,7 +71233,7 @@
                                 catiuo en poder delos enemi<lb break="no"
                                 />gos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >N</hi>Aturalmente se deuen los onbres <lb
                                     break="yes"/>doler delos d<ex>e</ex> su ley
@@ -72217,7 +72222,7 @@
                                     alfaqueq<ex>ue</ex>s &amp; de <lb
                                     break="yes"/>lo que estos han de fazer.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >D</hi>Elos que catiuan &amp; delas sus co<lb
                                     break="no"/>sas dellos fablamos
@@ -72542,7 +72547,7 @@
                                 saberes &amp; delos mae<lb break="no"/>stros
                                 &amp; delos escolares.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >D</hi>E como el rey &amp; el pueblo deuen <lb
                                     break="yes"/>amar &amp; guardar la tierra
@@ -73313,7 +73318,7 @@
                     </div>
                 </div>
                 <div type="section" subtype="partida" n="3">
-                    <div type="sommaire" n="1027">
+                    <div type="sommaire" n="index">
                         <head><hi rend="rubrique">Aqui comiença<ex>n</ex> los
                                 titulos dela ter<lb break="no"/>çera
                                 partida.</hi>
@@ -73440,7 +73445,7 @@
                         </p>
                         <p><cb type="double-column"/><lb break="yes"/></p>
                     </div>
-                    <div type="prologue">
+                    <div type="prologue" n="pr">
                         <head><hi rend="rubrique"><g ref="#calderon1"/> Aqui
                                 comiença el prohemio:</hi>
                         </head>
@@ -73488,7 +73493,7 @@
                             <fw rend="titre-courant">Titulo primero.</fw>
                             <cb type="double-column"/><lb break="yes"/></p>
                     </div>
-                    <div type="prologue">
+                    <div type="prologue" n="pr">
                         <head><hi rend="rubrique">Aqui comiença la terçera
                                 partida <lb break="yes"/>que fabla dela iustiçia
                                 que es orden <lb break="yes"/>de iuyzio para
@@ -73592,7 +73597,7 @@
                                     <sic/>
                                 </choice> dela iustiçia.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="5"
                                 >I</hi>Ustiçia es vna delas cosas porque <lb
                                     break="yes"/>meior &amp; mas
@@ -73782,7 +73787,7 @@
                                     q<ex>ue</ex>
                                 <lb break="yes"/>ponga la demanda.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >M</hi>Ouimiento delos fechos segund <lb
                                     break="yes"/>razon natural es la primera
@@ -76906,7 +76911,7 @@
                                     break="yes"/>&amp; delas cosas que deuen
                                 catar.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >D</hi>Emandado es aquel aq<ex>u</ex><hi
                                     rend="superscript">i</hi>en fazen <lb
@@ -77697,7 +77702,7 @@
                                     break="yes"/>cosas que deue<ex>n</ex> fazer
                                 &amp; guardar.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >A</hi>Saz se entiende por las leyes que <lb
                                     break="yes"/>auemos dicho enlos titulos ante
@@ -80602,7 +80607,7 @@
                                     <sic/>
                                 </choice> delos personeros.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >D</hi>Elas mayorales presonas sin que <lb
                                     break="yes"/>no puede ser ninguno en iuyzio
@@ -82255,7 +82260,7 @@
                                     <sic/>
                                 </choice> delos auogados.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                     >A</hi>Iuda<ex>n</ex> se los señores delos
                                 pleitos <lb break="yes"/>no ta<ex>n</ex> sola
@@ -83299,7 +83304,7 @@
                                 </choice> d<ex>e</ex>los
                                 enplazamie<ex>n</ex>tos</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >M</hi>Ostramos asaz
                                     co<ex>n</ex>plidame<ex>n</ex>te enel <lb
@@ -84503,7 +84508,7 @@
                                 </choice> delos assentamien<lb break="no"
                                 />tos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6">C</hi>On<choice>
                                     <corr> </corr>
                                     <sic/>
@@ -85403,7 +85408,7 @@
                                 />ter la cosa sobre que contienden en <lb
                                     break="yes"/>mano de fiel.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >M</hi>Uchas vegadas conteçe que des<lb
                                     break="no"/>pues quelos demandadores
@@ -85663,7 +85668,7 @@
                                 los pleytos por demanda <lb break="yes"/>&amp;
                                 por respuesta.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><cb type="double-column"/><lb break="yes"/><hi
                                     rend="initiale" n="6"/><choice>
                                     <corr>O</corr>
@@ -86447,7 +86452,7 @@
                                     <lb break="yes"/>sean començados por demanda
                                 &amp; <lb break="yes"/>por respuesta.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >D</hi>Ezimos asaz conplidame<ex>n</ex>te enlos
                                     <lb break="yes"/>titulos ante deste delos
@@ -88828,7 +88833,7 @@
                                 &amp; por re<lb break="no"/>spuesta aque llaman
                                 en latin pose<lb break="no"/>siones.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6">C</hi>Omençamient<choice>
                                     <sic> </sic>
                                     <corr/>
@@ -88928,7 +88933,7 @@
                                     break="no"/>gu<ex>n</ex>tas q<ex>ue</ex> son
                                 fechas en razon dellas</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"/><choice>
                                     <corr>C</corr>
                                     <sic>C</sic>
@@ -89575,7 +89580,7 @@
                                 />zen en iuyzio sobre las cosas nega<lb
                                     break="no"/>das &amp; dubdosas.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                     >P</hi>Regu<ex>n</ex>tas fazen los
                                 iudgadores a <lb break="yes"/>las
@@ -90747,7 +90752,7 @@
                                 partes <lb break="yes"/>en iuyzio para prouar
                                 sus entençio<lb break="no"/>nes.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >D</hi>Elas prueuas que las partes han <lb
                                     break="yes"/>de fazer en iuyzio asaz
@@ -90915,7 +90920,7 @@
                                     <sic/>
                                 </choice> delos testigos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >A</hi>Ueriguamiento de prueua quales <lb
                                     break="yes"/>son: &amp; qua<ex>n</ex>tas
@@ -93417,7 +93422,7 @@
                                     break="yes"/>las partes non gelas aduxiesen
                                     de<lb break="no"/>lante.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="5"
                                 >L</hi>A cosa de que se mas deuen traba<lb
                                     break="no"/>iar los reyes segu<ex>n</ex>d
@@ -94204,7 +94209,7 @@
                                 </choice> delas escriptu<lb break="no"/>ras
                                 porque prueua<ex>n</ex> los pleytos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >E</hi>L antiguedad d<ex>e</ex>los tienpos es
                                     co<lb break="no"/>sa que faze alos
@@ -102614,7 +102619,7 @@
                                 officio quando lo fizie<lb break="no"/>ren
                                 lealmente.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                     >A</hi>Labra<ex>n</ex>ça es vna bondat
                                     q<ex>ue</ex> esta bi<lb break="no"/>en en
@@ -103946,7 +103951,7 @@
                                     break="yes"/>selladores dela
                                 chançelleria.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >S</hi>Elladores son vna manera de o<lb
                                     break="no"/>fiçiales que conuiene mucho que
@@ -104824,7 +104829,7 @@
                                     <sic/>
                                 </choice> delos conse<lb break="no"/>ieros.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >U</hi>Erdadera cosa es: &amp; todos los sa<lb
                                     break="no"/>bios se acuerdan enello que las
@@ -105045,7 +105050,7 @@
                                     da<ex>n</ex> fin &amp; acabamiento alos
                                     pley<lb break="no"/>tos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >D</hi>Elos demandadores &amp; delas co<lb
                                     break="no"/>sas que han de catar en razon de
@@ -107568,7 +107573,7 @@
                                 d<ex>e</ex>los iuyzios q<ex>ue</ex> da<ex>n</ex>
                                     a<ex>n</ex>tellos</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                     >S</hi>Emeia<ex>n</ex>te deue<ex>n</ex>
                                     po<ex>n</ex>er los o<ex>n</ex>bre alas <lb
@@ -110083,7 +110088,7 @@
                                 />na delas partes maguer no se ouie<lb
                                     break="no"/>se alçado enel.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >M</hi>Erced &amp; iusticia son dos cosas <lb
                                     break="yes"/>granadas q<ex>ue</ex>
@@ -110329,7 +110334,7 @@
                                 maguer no <lb break="yes"/>fuese y tomada
                                 alçada.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >G</hi>Rand departimiento fizieron los <lb
                                     break="yes"/>sabios que fallaron los
@@ -110528,7 +110533,7 @@
                                 falsas prueuas o co<ex>n</ex>tra <lb break="yes"
                                 />ley.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >N</hi>On ta<ex>n</ex> solamente enlas tres
                                     mane<lb break="no"/>ras q<ex>ue</ex> diximos
@@ -110776,7 +110781,7 @@
                                 conplidos <lb break="yes"/>&amp; quien los puede
                                 oyr.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >C</hi>Onplidamente se muestra enlos <lb
                                     break="yes"/>otros titulos ante deste de
@@ -111085,7 +111090,7 @@
                                 auer señorio &amp; en como <lb break="yes"/>lo
                                 onbre puede gañar.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >G</hi>Ana onbre o pierde el señorio en <lb
                                     break="yes"/>las cosas no<ex>n</ex>
@@ -113512,7 +113517,7 @@
                                 />porque onbre pierde las sus cosas <lb
                                     break="yes"/>tanbien mueble como rayz.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="5"/><choice>
                                     <corr>T</corr>
                                     <sic>T</sic>
@@ -115108,7 +115113,7 @@
                                     break="yes"/>puede onbre ganar possession de
                                     <lb break="yes"/>las cosas.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >C</hi>Omo ganan o pierde<ex>n</ex> los onbres
                                     <lb break="yes"/>el señorio delas cosas por
@@ -115836,7 +115841,7 @@
                                 />bres que han vnas cosas en otras &amp; <lb
                                     break="yes"/>como se pueden poner.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >S</hi>Eruidunbre han los vnos hedifi<lb
                                     break="no"/>çios sobre los otros: &amp; si
@@ -117186,7 +117191,7 @@
                                 caer como se han de fazer &amp; de <lb
                                     break="yes"/>todas otras labores.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >N</hi>Ueuas labores fazen los onbres <lb
                                     break="yes"/>assi como casas o torres o
@@ -118499,7 +118504,7 @@
                     </div>
                 </div>
                 <div type="section" subtype="partida" n="4">
-                    <div type="sommaire" n="1834">
+                    <div type="sommaire" n="index">
                         <head><cb type="double-column"/>
                             <lb break="yes"/><hi rend="rubrique">Aqui comiençan
                                 los titulos &amp; las <lb break="yes"/>leyes
@@ -119903,7 +119908,7 @@
                             es la espada spiritu<lb break="no"/>al que taia los
                             pecados encubiertos. <lb break="yes"/></p>
                     </div>
-                    <div type="prologue">
+                    <div type="prologue" n="pr">
                         <head><hi rend="rubrique">Com<ex>m</ex>o la primera
                                 partida que ha<lb break="no"/>bla de todas las
                                 cosas que pertene<lb break="no"/>sçen ala fe
@@ -119998,7 +120003,7 @@
                                     <sic/>
                                 </choice> delos desposorios.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >D</hi>Esposorio es la primera postura <lb
                                     break="yes"/>que los onbres acostunbran de
@@ -121003,7 +121008,7 @@
                                     <sic/>
                                 </choice> delos casamie<ex>n</ex>tos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="5"
                                 >C</hi>Asamiento estableçio nuestro señ<lb
                                     break="no"/>or dios de onbre &amp; de muger
@@ -122244,7 +122249,7 @@
                                 />delos casamientos que se hazen en<lb
                                     break="no"/>cubiertos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"/><choice>
                                     <corr>A</corr>
                                     <sic>A</sic>
@@ -122679,7 +122684,7 @@
                                 ponen los onbres enlas despo<lb break="no"
                                 />saias &amp; enlos matrimonios.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                     >C</hi>Ondiçio<ex>n</ex>es son vna manera de
                                     po<lb break="no"/>sturas señaladas que ponen
@@ -123014,7 +123019,7 @@
                                 </choice> delos casamientos <lb break="yes"
                                 />delos sieruos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >S</hi>Eruidunbre es la mas vil &amp; la mas <lb
                                     break="yes"/>despreçiada cosa que entre los
@@ -123363,7 +123368,7 @@
                                     break="yes"/>cu<ex>n</ex>nadia porque se
                                 enbargan los ca<lb break="no"/>samientos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >P</hi>Arentesco de linaie es cosa q<ex>ue</ex>
                                 ata <lb break="yes"/>los o<ex>n</ex>bres en
@@ -123822,7 +123827,7 @@
                                     porfijamie<ex>n</ex>to porque se enbar<lb
                                     break="no"/>gan los casamientos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >C</hi>Onpadradgo es enbargo spiri<lb break="no"
                                 />tal por que se destoruan muchas <lb
@@ -124345,7 +124350,7 @@
                                 />ellas conellos por algunos enbar<lb break="no"
                                 />gos que han en si mismos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >O</hi>Casionados son algu<ex>n</ex>os
                                     o<ex>n</ex>bres: o <lb break="yes"/>mugeres
@@ -124771,7 +124776,7 @@
                                     break="yes"/>que se hazen para enbargar: o
                                 para <lb break="yes"/>partir el matrimonio.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="5"
                                     >A</hi>Cusamie<ex>n</ex>to d<ex>e</ex>ue ser
                                 hecho ante los <lb break="yes"/>iuezes de santa
@@ -126013,7 +126018,7 @@
                                 </choice> del departimiento de <lb break="yes"
                                 />los casamientos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >S</hi>Obre vinie<ex>n</ex>do algu<ex>n</ex>o
                                 delos enbar<lb break="no"/>gos q<ex>ue</ex> son
@@ -126510,7 +126515,7 @@
                                     break="yes"/>donaçiones &amp; delas
                                 arras.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><pb n="265v"/>
                                 <fw rend="titre-courant">Titulo. onze.</fw>
                                 <cb type="double-column"/><lb break="yes"/><hi
@@ -128516,7 +128521,7 @@
                                 otra <lb break="yes"/>vez despues que es partido
                                 el pri<lb break="no"/>mero matrimonio.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >A</hi>Cordaron se los santos padres &amp; <lb
                                     break="yes"/>touieron que era bien de
@@ -128735,7 +128740,7 @@
                                     <sic/>
                                 </choice> delos hijos legitimos</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >E</hi>Ntre todos los bienes que dixi<lb
                                     break="no"/>mos enlos titulos ante deste que
@@ -128882,7 +128887,7 @@
                                 onbres que non <lb break="yes"/>son de
                                 bendiçiones.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"/><choice>
                                     <corr>B</corr>
                                     <sic>B</sic>
@@ -129109,7 +129114,7 @@
                                 </choice> delos hijos que no<ex>n</ex>
                                 <lb break="yes"/>son legitimos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="5"
                                 >F</hi>Ijos han alas vegadas los onbres <lb
                                     break="yes"/>q<ex>ue</ex> no<ex>n</ex> son
@@ -129638,7 +129643,7 @@
                                 </choice> delos hijos porhi<lb break="no"
                                 />jados.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >P</hi>Orhijados son vna manera de hi<lb
                                     break="no"/>jos aque dize<ex>n</ex> en latin
@@ -130226,7 +130231,7 @@
                                 qual <lb break="yes"/>natura quier que
                                 sean.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >P</hi>Oder &amp; señorio ha<ex>n</ex> los
                                 padres so<lb break="no"/>bre los hijos segund
@@ -131018,7 +131023,7 @@
                                 han los <lb break="yes"/>padres sobre los
                                 hijos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >M</hi>Udan se todas las cosas deste
                                     mu<ex>n</ex><lb break="no"/>do en tres
@@ -132005,7 +132010,7 @@
                                     <sic> </sic>
                                     <corr/>
                                 </choice>ando los fuere menester.</hi></head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >P</hi>Iedad &amp; debdo natural deue<ex>n</ex>
                                     mo<lb break="no"/>uer alos padres para criar
@@ -132406,7 +132411,7 @@
                                 o<ex>n</ex>bre <lb break="yes"/>cria en su casa
                                 maguer non sean sus <lb break="yes"/>hijos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >C</hi>Riança es cosa porq<ex>ue</ex>
                                     gana<ex>n</ex> los on<lb break="no"/>bres
@@ -132711,7 +132716,7 @@
                                     <sic/>
                                 </choice> veinte &amp; vno.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >S</hi>Ieruos son otra manera de o<ex>n</ex>bres
                                     <lb break="yes"/>q<ex>ue</ex> ha<ex>n</ex>
@@ -133192,7 +133197,7 @@
                                     <corr/>
                                 </choice>ela libertad</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >A</hi>Man &amp; cobdiçian natural men<lb
                                     break="no"/>te todas las criaturas del
@@ -133889,7 +133894,7 @@
                                 </choice> del estado de <lb break="yes"/>los
                                 onbres.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >E</hi>L estado dellos onbres &amp; la con<lb
                                     break="no"/>diçion dellos se departe en tres
@@ -134139,7 +134144,7 @@
                                 onbres con los se<lb break="no"/>ñores por razon
                                 de naturaleza.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><pb n="280v"/>
                                 <fw rend="titre-courant">Titulo.
                                     uentiquatro.</fw>
@@ -134406,7 +134411,7 @@
                                     <sic/>
                                 </choice> d<ex>e</ex>los vasallos</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >U</hi>Asallaje es otrosi vn grand deb<lb
                                     break="no"/>do &amp; muy fuerte que an
@@ -135210,7 +135215,7 @@
                                     <sic/>
                                 </choice> delos feudos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >F</hi>Eudos es vna manera de bien fe<lb
                                     break="no"/>cho q<ex>ue</ex> dan los señores
@@ -135766,7 +135771,7 @@
                                     razo<ex>n</ex> de <lb break="yes"
                                 />amistad.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >A</hi>Mistad es cosa que ayunta mu<lb
                                     break="no"/>cho la voluntad alos onbres
@@ -136719,7 +136724,7 @@
                     <pb n="286v"/>
                     <cb type="double-column"/>
                     <lb break="yes"/>
-                    <div type="sommaire" n="2208">
+                    <div type="sommaire" n="index">
                         <head><hi rend="rubrique">Aqui comiençan los titulos de
                                     <lb break="yes"/>la quinta Partida.</hi>
                         </head>
@@ -136898,7 +136903,7 @@
                             <fw rend="titre-courant">Titulo. primero.</fw>
                             <cb type="double-column"/><lb break="yes"/></p>
                     </div>
-                    <div type="prologue">
+                    <div type="prologue" n="pr">
                         <head><hi rend="rubrique">Aqui comiença el Prologo.</hi>
                         </head>
                         <p><lb break="yes"/><hi rend="initiale" n="6">C</hi>On
@@ -136958,7 +136963,7 @@
                             titulos. <cb type="double-column"/><lb break="yes"
                             /></p>
                     </div>
-                    <div type="prologue">
+                    <div type="prologue" n="pr">
                         <head><hi rend="rubrique">Aqui comiença la quinta
                                 Partida <lb break="yes"/>deste libro. que fabla
                                 delos enpre<lb break="no"/>stidos &amp; delas
@@ -137030,7 +137035,7 @@
                         <head><hi rend="rubrique">Titulo primero. Delos
                                     enpres<lb break="no"/>tidos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >E</hi>Nprestidos es vna natura de plei<lb
                                     break="no"/>to de graçia que acaesçe mucho
@@ -137536,7 +137541,7 @@
                                 segundo. Del presta<lb break="no"/>mo: aque
                                 dizen en latin comoda<lb break="no"/>tum.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><cb type="double-column"/><lb break="yes"/><hi
                                     rend="initiale" n="6">E</hi>L prestamo
                                     com<ex>m</ex>o se departe en <lb break="yes"
@@ -138024,7 +138029,7 @@
                                 terçero. Delos condesi<lb break="no"/>jos: aque
                                 dizen en latin depositum</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >D</hi>Eposito en latin: tanto quiere de<lb
                                     break="no"/>zir en romançe com<ex>m</ex>o
@@ -138623,7 +138628,7 @@
                         <head><hi rend="rubrique"><g ref="#calderon1"/> Titulo
                                 quarto. Delas donaçio<lb break="no"/>nes.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >D</hi>Ar es vna manera de graçia &amp; de <lb
                                     break="yes"/>amor que vsan los onbres entre
@@ -139268,7 +139273,7 @@
                                 .v. Delas vendidas &amp; de<lb break="no"/>las
                                 conpras.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >U</hi>Endida o conpra es vna natura <lb
                                     break="yes"/>de pleito que vsan mucho a
@@ -142732,7 +142737,7 @@
                                     />o<ex>n</ex>bres faze<ex>n</ex> entresi
                                 &amp; q<ex>ue</ex> cosa es ca<ex>n</ex>bio.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >C</hi>Anbiar vna cosa por otra es vna <lb
                                     break="yes"/>manera de pleito que semeja mas
@@ -143079,7 +143084,7 @@
                                 </choice>dar por <lb break="yes"/>razon
                                 dellos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6">M</hi>E<choice>
                                     <sic>e</sic>
                                     <corr/>
@@ -143763,7 +143768,7 @@
                                 .viij. Delos logueros &amp; de <lb break="yes"
                                 />los arrendamientos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >A</hi>Logar &amp; arrendar son dos mane<lb
                                     break="no"/>ras de pleitos que vsa<ex>n</ex>
@@ -145903,7 +145908,7 @@
                                     <sic/>
                                 </choice>peçio dellos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >N</hi>Auios de<choice>
                                     <corr> </corr>
@@ -146959,7 +146964,7 @@
                                     ayu<ex>n</ex>ta<ex>n</ex>do su auer en
                                 vno.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >C</hi>Onpañia fazie<ex>n</ex>do los mercaderos
                                     <lb break="yes"/>&amp; los otros
@@ -148082,7 +148087,7 @@
                                     guar<lb break="no"/>dar o de conplir algunas
                                 cosas.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >P</hi>Romissiones &amp; pleytos fazen los <lb
                                     break="yes"/>onbres vnos con otros en razon
@@ -150468,7 +150473,7 @@
                                 &amp; las <lb break="yes"/>posturas que fazen
                                 sean meior guar<lb break="no"/>dadas.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >F</hi>Iaduras fazen los onbres entresi <lb
                                     break="yes"/>por q<ex>ue</ex>las
@@ -152867,7 +152872,7 @@
                                     promete<ex>n</ex>
                                 <lb break="yes"/>de fazer o de dar.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >P</hi>Eños toman los onbres muchas <lb
                                     break="yes"/>vegadas por ser mas seguros
@@ -155619,7 +155624,7 @@
                                 se <lb break="yes"/>pagan a aquellos aque las
                                 non de<lb break="no"/>uen.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><pb n="324v"/>
                                 <fw rend="titre-courant">Titulo catorze</fw>
                                 <cb type="double-column"/><lb break="yes"/><hi
@@ -158482,7 +158487,7 @@
                                     fa<lb break="no"/>zen maliçiosa mente de sus
                                 bienes.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                     >D</hi>Esanpara<ex>n</ex> los debdores alas<choice>
                                     <corr> </corr>
@@ -159230,7 +159235,7 @@
                     <pb n="335r"/>
                     <cb type="double-column"/>
                     <lb break="yes"/>
-                    <div type="sommaire" n="2664">
+                    <div type="sommaire" n="index">
                         <head><hi rend="rubrique">Aqui comie<ex>n</ex>çan los
                                 titulos dela se<lb break="no"/>sta partida. que
                                 son .xix.</hi>
@@ -159365,7 +159370,7 @@
                             <pb n="335v"/>
                             <cb type="double-column"/><lb break="yes"/></p>
                     </div>
-                    <div type="prologue">
+                    <div type="prologue" n="pr">
                         <head><hi rend="rubrique">Aqui comiença el prologo.</hi>
                         </head>
                         <p><lb break="yes"/><hi rend="initiale" n="6"
@@ -159417,7 +159422,7 @@
                             />tis segund &amp; por la forma que se sigue. <cb
                                 type="double-column"/><lb break="yes"/></p>
                     </div>
-                    <div type="prologue">
+                    <div type="prologue" n="pr">
                         <head><hi rend="rubrique">Aqui se comiença la sesta
                                     Parti<lb break="no"/>da deste libro. que
                                 fabla delos te<lb break="no"/>stamentos &amp;
@@ -159468,7 +159473,7 @@
                         <head><hi rend="rubrique">Titulo primero. que cosa es
                                     testa<lb break="no"/>mento.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                     >T</hi>Estame<ex>n</ex>to es vna delas cosas
                                 del <lb break="yes"/>mundo en que mas
@@ -161289,7 +161294,7 @@
                                 <lb break="yes"/>son hechos en escripto &amp; en
                                     pori<lb break="no"/>dad.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >E</hi>Scriuen algunos onbres sus te<lb
                                     break="no"/>stamentos en poridad de guisa
@@ -161640,7 +161645,7 @@
                                 />ser estableçidos los herederos en <lb
                                     break="yes"/>los testamentos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >M</hi>Udamiento &amp; rayz de todos los <lb
                                     break="yes"/>testamentos de qual natura
@@ -163018,7 +163023,7 @@
                         <pb n="344r"/>
                         <fw rend="titre-courant">Titulo. quarto.</fw>
                         <cb type="double-column"/>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >C</hi>Ondiçiones ponen los o<ex>n</ex>bres a
                                     <lb break="yes"/>las vegadas en sus
@@ -163744,7 +163749,7 @@
                                 mente a<lb break="no"/>que dizen en latin
                                 sustitutos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >E</hi>Stableçen sus herederos los on<lb
                                     break="no"/>bres enlos testamentos &amp;
@@ -164650,7 +164655,7 @@
                                     rend="superscript">a</hi>ndo dize<ex>n</ex>
                                     q<ex>ue</ex> finco preñada del</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >P</hi>Eligros &amp; trabajos muy
                                 gra<ex>n</ex>des <lb break="yes"/>alas vezes
@@ -166014,7 +166019,7 @@
                                     <corr/>
                                 </choice>redase.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >G</hi>Raue me<ex>n</ex>te yerra<ex>n</ex> los
                                 onbres alas <lb break="yes"/>vegadas
@@ -167227,7 +167232,7 @@
                                 />zen en latin querela &amp; inoficiosi te<lb
                                     break="no"/>stamenti.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >D</hi>Eseredan a tuerto alas vega<lb break="no"
                                 />das los que suben por la liña de<lb break="no"
@@ -167625,7 +167630,7 @@
                                 <lb break="yes"/>los onbres fazen en sus
                                     testame<ex>n</ex>tos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >M</hi>Andas faze<ex>n</ex> los onbres en sus
                                     te<lb break="no"/>stamentos por sus animas o
@@ -170065,7 +170070,7 @@
                                 diez. Delos testamenta<lb break="no"/>rios que
                                 han de conplir las man<lb break="no"/>das.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >T</hi>Estamentarios son llamados a<lb
                                     break="no"/>quellos que han de seguir &amp;
@@ -170468,7 +170473,7 @@
                                 falcidia o debi<lb break="no"/>tum bonorum
                                 subsidium o trebe<lb break="no"/>lianica.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >C</hi>Onuenible cosa es &amp; con razon <lb
                                     break="yes"/>que el heredero de cada vn
@@ -171046,7 +171051,7 @@
                                 finamientos <lb break="yes"/>aque llaman en
                                 latin cobdiçillos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><pb n="363r"/>
                                 <fw rend="titre-courant">Titulo. doze.</fw>
                                 <cb type="double-column"/><lb break="yes"/><hi
@@ -171219,7 +171224,7 @@
                                 señor della muere sin te<lb break="no"
                                 />stamento.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="5"
                                 >S</hi>In testamento &amp; con el ganan los <lb
                                     break="yes"/>onbres alas vegadas las
@@ -171939,7 +171944,7 @@
                                 por ra<lb break="no"/>zon de testamento o de
                                     pare<ex>n</ex>tesco.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >E</hi>Ntregada deue ser la heredad co<ex>n</ex>
                                 <lb break="yes"/>todas sus pertenençias al
@@ -172338,7 +172343,7 @@
                                 acaesçiere sobre ellas <lb break="yes"/>enesta
                                 razon.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >E</hi>Ntregados seye<ex>n</ex>do los herederos
                                     <lb break="yes"/>dela heredad &amp; delos
@@ -172977,7 +172982,7 @@
                                 />&amp; los bienes que heredan despues <lb
                                     break="yes"/>de muerte de sus padres.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"/><choice>
                                     <corr>H</corr>
                                     <sic>H</sic>
@@ -174104,7 +174109,7 @@
                                     puede<ex>n</ex>
                                 <lb break="yes"/>escusar que lo no sean.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >E</hi>Scusan selos onbres que son da<lb
                                     break="no"/>dos por guardadores delos
@@ -174369,7 +174374,7 @@
                                     sos<lb break="no"/>pecha que ayan contra
                                 ellos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >S</hi>Ospechas grandes nasçen co<ex>n</ex>tra
                                     <lb break="yes"/>los onbres q<ex>ue</ex>
@@ -174579,7 +174584,7 @@
                                     break="yes"/>mismos o de aquellos que los
                                     to<lb break="no"/>uieron en guarda.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"/><choice>
                                     <corr>M</corr>
                                     <sic>M</sic>
@@ -175071,7 +175076,7 @@
                     <pb n="374v"/>
                     <cb type="double-column"/>
                     <lb break="yes"/>
-                    <div type="sommaire" n="3008">
+                    <div type="sommaire" n="index">
                         <head><hi rend="rubrique"><g ref="#calderon1"/> Estos
                                 son los titulos dela setena <lb break="yes"
                                 />partida.</hi>
@@ -175302,7 +175307,7 @@
                             </choice> l<ex>eyes</ex>
                             <cb type="double-column"/><lb break="yes"/></p>
                     </div>
-                    <div type="prologue">
+                    <div type="prologue" n="pr">
                         <head><hi rend="rubrique">Aqui comiença el prologo.</hi>
                         </head>
                         <p><lb break="yes"/><hi rend="initiale" n="6"
@@ -175343,7 +175348,7 @@
                             <fw rend="titre-courant">Titulo. primero.</fw>
                             <cb type="double-column"/><lb break="yes"/></p>
                     </div>
-                    <div type="prologue">
+                    <div type="prologue" n="pr">
 
                         <head><hi rend="rubrique">Aqui comiença la Setena
                                 Partida <lb break="yes"/>deste nuestro libro.
@@ -175457,7 +175462,7 @@
                                     pesque<lb break="no"/>rir los malos
                                 fechos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >A</hi>Cusaçion es vna cosa que da car<lb
                                     break="no"/>rera alos que quiere<ex>n</ex>
@@ -177181,7 +177186,7 @@
                                     <sic/>
                                 </choice> Delas trayçio<lb break="no"/>nes.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                     >T</hi>Rayçio<ex>n</ex> es vno
                                 d<ex>e</ex>los mayores yer<lb break="no"/>ros
@@ -177764,7 +177769,7 @@
                         <head><hi rend="rubrique"><g ref="#calderon1"/> Titulo
                                 terçero. Delos rieptos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"/><choice>
                                     <corr>R</corr>
                                     <sic>R</sic>
@@ -178509,7 +178514,7 @@
                         <head><hi rend="rubrique"><g ref="#calderon1"/> Titulo
                                 quarto. Delas lides.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="5"
                                 >L</hi>Id es vna manera de prueua q<ex>ue</ex>
                                     v<lb break="no"/>saron a fazer antigua mente
@@ -178860,7 +178865,7 @@
                                 los onbres porque valen me<lb break="no"
                                 />nos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><fw type="signature">GGj</fw>
                                 <pb n="382v"/>
                                 <fw rend="titre-courant">Titulo quinto &amp;
@@ -178985,7 +178990,7 @@
                         <head><hi rend="rubrique"><g ref="#calderon1"/> Titulo
                                 sesto. Delos difamados.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >D</hi>Ifamados son algunos onbres <lb
                                     break="yes"/>por otros yerros que fazen que
@@ -179403,7 +179408,7 @@
                         <head><hi rend="rubrique"><g ref="#calderon1"/> Titulo
                                 .vij. Delas falsedades.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >U</hi>Na delas falsias &amp; gra<ex>n</ex>des
                                     malda<lb break="no"/>des que ha
@@ -179973,7 +179978,7 @@
                         <head><hi rend="rubrique"><g ref="#calderon1"/> Titulo
                                 .viij. Delos omezillos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"/><choice>
                                     <corr>O</corr>
                                     <sic>O</sic>
@@ -180796,7 +180801,7 @@
                                 />biuos o contra los muertos o de <lb
                                     break="yes"/>famosos libellos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >D</hi>Esonrras &amp; tuertos fazen los on<lb
                                     break="no"/>bres vnos con otros alas vega<lb
@@ -182181,7 +182186,7 @@
                         <head><hi rend="rubrique"><g ref="#calderon1"/> Titulo
                                 .x. Delas fuerças.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >S</hi>Oberuiosa me<ex>n</ex>te &amp;
                                     co<ex>n</ex> maldad se a<lb break="no"
@@ -183266,7 +183271,7 @@
                                 xi. Delos desafiamientos <lb break="yes"/>&amp;
                                 de tornar amistad.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >D</hi>Esafiar &amp; tornar amistad son dos <lb
                                     break="yes"/>cosas que fallaro<ex>n</ex> los
@@ -183439,7 +183444,7 @@
                                 doze. Delas treguas &amp; de <lb break="yes"
                                 />las seguranças &amp; delas pazes.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >T</hi>Reguas o seguranças son cosas <lb
                                     break="yes"/>que nasçe<ex>n</ex> sobre malos
@@ -183749,7 +183754,7 @@
                         <head><hi rend="rubrique"><g ref="#calderon1"/> Titulo
                                 treze. Delos ro<lb break="no"/>bos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><pb n="394v"/>
                                 <fw rend="titre-courant">Titulo. treze.</fw>
                                 <cb type="double-column"/><lb break="yes"/><hi
@@ -183948,7 +183953,7 @@
                                     break="no"/>dadores que faze<ex>n</ex> furto
                                 alos meno<lb break="no"/>res.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >F</hi>Urtar lo ageno es malefetria que <lb
                                     break="yes"/>es defendida alos onbres por
@@ -185573,7 +185578,7 @@
                                 natura quier q<ex>ue</ex>
                                 <lb break="yes"/>sean.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><pb n="399r"/>
                                 <fw rend="titre-courant">Titulo. quinze</fw>
                                 <cb type="double-column"/><lb break="yes"/><hi
@@ -187077,7 +187082,7 @@
                                 .xvi. Delos engaños ma<lb break="no"/>los &amp;
                                 buenos &amp; delos baratadores.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >E</hi>Ngaño: es vna palabra general <lb
                                     break="yes"/>que cae sobre muchos yerros
@@ -187737,7 +187742,7 @@
                         <head><hi rend="rubrique"><g ref="#calderon1"/> Titulo
                                 .xvii. Delos adulterios.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >U</hi>No delos mayores errores q<ex>ue</ex> los
                                     <lb break="yes"/>o<ex>n</ex>bres
@@ -188899,7 +188904,7 @@
                                 <lb break="yes"/>sus parientas o con sus
                                 cuñadas.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >M</hi>Uy grand pecado fazen los on<lb
                                     break="no"/>bres yazie<ex>n</ex>do
@@ -189061,7 +189066,7 @@
                                 engaño <lb break="yes"/>no le faziendo
                                 fuerça.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >C</hi>Astidad es vna virtud que ama <lb
                                     break="yes"/>dios &amp; deue<ex>n</ex> amar
@@ -189203,7 +189208,7 @@
                                 las mugeres de orde<ex>n</ex> o las biudas <lb
                                     break="yes"/>que biuen honesta mente.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                     >A</hi>Treuimie<ex>n</ex>to muy
                                     gra<ex>n</ex>de faze<ex>n</ex> los
@@ -189377,7 +189382,7 @@
                                 .xxi. Delos que fazen pe<lb break="no"/>cado de
                                 luxuria contra natura.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><cb type="double-column"/><lb break="yes"/><hi
                                     rend="initiale" n="6">S</hi>Odomitico
                                     dize<ex>n</ex> al pecado e<ex>n</ex> que <lb
@@ -189510,7 +189515,7 @@
                                     <corr/>
                                 </choice>ij. Delos alcahuetes.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >A</hi>Lcahuetes son vna manera de
                                     ge<ex>n</ex><lb break="no"/>tes d<ex>e</ex>
@@ -189685,7 +189690,7 @@
                                     break="no"/>nos &amp; delos fechizeros &amp;
                                 delos tru<lb break="no"/>hanes.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"/><choice>
                                     <corr>A</corr>
                                     <sic>A</sic>
@@ -189884,7 +189889,7 @@
                         <head><hi rend="rubrique"><g ref="#calderon1"/> Titulo
                                 .xxiiij. Delos iudios.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"/><choice>
                                     <corr>J</corr>
                                     <sic>J</sic>
@@ -190581,7 +190586,7 @@
                         <head><hi rend="rubrique"><g ref="#calderon1"/> Titulo
                                 .xxv. Delos moros.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >M</hi>Oros son vna manera de ge<ex>n</ex>te
                                     q<ex>ue</ex>
@@ -191125,7 +191130,7 @@
                         <head><hi rend="rubrique"><g ref="#calderon1"/> Titulo
                                 .xxvi. Delos hereges:</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="5"/><choice>
                                     <corr>H</corr>
                                     <sic>H</sic>
@@ -191486,7 +191491,7 @@
                                 />por algo queles da<ex>n</ex>: &amp; delos
                                 bienes <lb break="yes"/>dellos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                     >D</hi>Esesperaçio<ex>n</ex> es pecado que
                                     nu<ex>n</ex>ca <lb break="yes"/>dios
@@ -191675,7 +191680,7 @@
                                 </choice>dios &amp; a santa maria &amp; <lb
                                     break="yes"/>alos otros santos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >D</hi>Enuesto segu<ex>n</ex>d mostramos en
                                     co<lb break="no"/>sa que dizen los onbres
@@ -192020,7 +192025,7 @@
                                 .xxix. De como deuen ser <lb break="yes"
                                 />recabdados los presos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><cb type="double-column"/><lb break="yes"/><hi
                                     rend="initiale" n="6"/><choice>
                                     <corr>R</corr>
@@ -192962,7 +192967,7 @@
                         <head><hi rend="rubrique"><g ref="#calderon1"/> Titulo
                                 treynta. Delos tormen<lb break="no"/>tos.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >C</hi>Ometen los onbres a<choice>
                                     <corr> </corr>
@@ -193508,7 +193513,7 @@
                         <head><hi rend="rubrique"><g ref="#calderon1"/> Titulo
                                 .xxxj. Delas penas.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >E</hi>Scarmentados deuen ser los on<lb
                                     break="no"/>bres por los yerros que fazen
@@ -194216,7 +194221,7 @@
                         <head><hi rend="rubrique"><g ref="#calderon1"/> Titulo
                                 .xxxii. Delos perdones.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >M</hi>Jsericordia es merçed &amp; graçia
                                     q<ex>ue</ex>
@@ -194422,7 +194427,7 @@
                                 delas palabras &amp; delas cosa dub<lb
                                     break="no"/>dosas &amp; delas derechas.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="6"
                                 >E</hi>N todas las siete p<ex>ar</ex>tidas deste
                                     nu<lb break="no"/>estro libro fablamos delas

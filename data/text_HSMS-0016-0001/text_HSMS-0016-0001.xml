@@ -299,7 +299,7 @@
     </teiHeader>
     <text>
         <body>
-            <div type="prologue">
+            <div type="prologue" n="pr">
                 <p><pb n="1r"
                         facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0016/pg_0001.pdf"/>
                     <cb type="single-column"/><lb break="yes"/>
@@ -647,7 +647,7 @@
                     espeçial mas e<ex>n</ex>
                     <lb break="yes"/>general entendemos.</p>
             </div>
-            <div type="sommaire">
+            <div type="sommaire" n="index">
                 <p><g ref="#calderon1"/> E q<ex>ue</ex>remos tratar avn son
                         aq<ex>ue</ex>stas las Rubricas <lb break="yes"/>delos
                     capitulos del primero libro. <g ref="#calderon1"/> Capitulo

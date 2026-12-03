@@ -281,7 +281,7 @@
             <pb n="1r"
                 facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0379/pg_0012.pdf"/>
             <cb type="double-column"/>
-            <div type="prologue">
+            <div type="prologue" n="pr">
                 <p><div type="prologue" n="1">
                         <head><hi rend="rubrique"><hi rend="initiale" n="3"
                                     >A</hi>Qui comiença el <lb break="yes"

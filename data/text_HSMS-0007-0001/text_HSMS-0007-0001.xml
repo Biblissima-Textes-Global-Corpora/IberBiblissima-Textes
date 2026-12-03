@@ -287,7 +287,7 @@
     </teiHeader>
     <text>
         <body n="1">
-            <div type="prologue">
+            <div type="prologue" n="pr">
                 <p><pb n="1r"/>
                     <lb break="yes"/>
                     <pb n="1v"/>

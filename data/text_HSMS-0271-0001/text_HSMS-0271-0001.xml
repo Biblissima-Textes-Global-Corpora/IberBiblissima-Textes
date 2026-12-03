@@ -283,7 +283,7 @@
             <pb n="91r"
                 facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0271/page_193.pdf"/>
             <cb type="double-column"/>
-            <div type="sommaire">
+            <div type="sommaire" n="index">
                 <p><list>
                         <item>Ley p<ex>ri</ex>m<ex>e</ex><hi rend="superscript"
                                 >r</hi>a delas razon<ex>e</ex>s q<ex>ue</ex> non
@@ -2006,7 +2006,7 @@
                             <fw type="réclame">en razo<ex>n</ex>.</fw></item>
                     </list></p>
             </div>
-            <div type="prologue">
+            <div type="prologue" n="pr">
                 <p><pb n="97r"
                         facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0271/page_205.pdf"/>
                     <cb type="double-column"/><lb break="yes"/><hi

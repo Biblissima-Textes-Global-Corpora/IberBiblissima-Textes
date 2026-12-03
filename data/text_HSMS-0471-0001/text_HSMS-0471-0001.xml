@@ -294,7 +294,7 @@
     </teiHeader>
     <text>
         <front>
-            <div type="prologue">
+            <div type="prologue" n="pr">
                 <pb n="1r"/>
                 <pb n="1v"/>
                 <cb type="single-column"/>

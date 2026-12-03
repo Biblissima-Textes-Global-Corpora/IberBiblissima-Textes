@@ -292,7 +292,7 @@
     </teiHeader>
     <text>
         <front>
-            <div type="prologue">
+            <div type="prologue" n="pr">
                 <p><pb n="1r"/>
                     <cb type="single-column"/><lb break="yes"/><hi
                         rend="initiale" n="12">C</hi>Ostunbre fue en los tienpos
@@ -1947,7 +1947,7 @@
                             break="no"/>myença el <del hand="#self">p</del>
                         segundo libro de vegecio</hi>
                 </head>
-                <div type="sommaire">
+                <div type="sommaire" n="index">
                     <p><lb break="yes"/><hi rend="initiale" n="2"/><choice>
                             <corr>A</corr>
                             <sic/>
@@ -2044,7 +2044,7 @@
                             />instrume<ex>n</ex>tos de la legio<ex>n</ex>
                     </p>
                 </div>
-                <div type="prologue">
+                <div type="prologue" n="pr">
                     <head><hi rend="rubrique">Prologo del segu<ex>n</ex>do
                             libro</hi>
                     </head>
@@ -3774,7 +3774,7 @@
                 </div>
             </div>
             <div type="livre" n="3">
-                <div type="sommaire">
+                <div type="sommaire" n="index">
                     <p>
                         <lb break="yes"/><choice>
                             <sic><add hand="#other">E</add></sic>
@@ -7120,7 +7120,7 @@
                             rend="superscript">a</hi>rto libro <lb break="yes"
                         />de vejeçio</hi>
                 </head>
-                <div type="sommaire">
+                <div type="sommaire" n="index">
                     <p><lb break="yes"/>Capitulo p<ex>r</ex>imero q<ex>ue</ex>
                         fabla como las çibdades se de<lb break="no"
                             />ve<ex>n</ex> basteçer &amp; fortaleçer. <lb
@@ -7279,7 +7279,7 @@
                             rend="superscript">a</hi>rto libro de vegeçio <lb
                             break="yes"/></p>
                 </div>
-                <div type="prologue">
+                <div type="prologue" n="pr">
                     <head><hi rend="rubrique">Aquj comjença el prologo del
                                 d<ex>ic</ex>ho q<ex>u</ex><hi rend="superscript"
                                 >a</hi>rto libro de vegeçio</hi>

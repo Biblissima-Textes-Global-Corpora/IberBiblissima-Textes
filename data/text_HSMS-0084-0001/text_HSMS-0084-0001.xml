@@ -288,7 +288,7 @@
     </teiHeader>
     <text>
         <body>
-            <div type="sommaire">
+            <div type="sommaire" n="index">
                 <div type="section">
                     <p><cb type="single-column"/>
                         <g ref="#calderon1"/> Estos son los
@@ -2074,7 +2074,7 @@
                             h<ex>er</ex>edat. </p>
                 </div>
             </div>
-            <div type="prologue">
+            <div type="prologue" n="pr">
                 <p><pb n="10v"/>
                     <pb n="11r"/>
                     <cb type="single-column"/><lb break="yes"/><hi

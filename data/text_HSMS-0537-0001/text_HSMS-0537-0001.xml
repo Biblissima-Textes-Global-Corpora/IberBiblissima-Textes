@@ -309,7 +309,7 @@
          <pb n="4r"
             facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0537/3.jpg"/>
          <lb break="yes"/>
-         <div type="prologue">
+         <div type="prologue" n="pr">
             <head>proemio</head>
             <p>
                <cb type="single-column"/>
@@ -4300,7 +4300,7 @@
                   </hi></hi>
             </head>
             <lb break="yes"/>
-            <div type="prologue">
+            <div type="prologue" n="pr">
                <p>
                   <pb n="98v"
                      facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0537/192.jpg"/>

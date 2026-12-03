@@ -280,7 +280,7 @@
     </teiHeader>
     <text>
         <front>
-            <div type="sommaire">
+            <div type="sommaire" n="index">
                 <pb n="62r"/>
                 <cb type="double-column"/>
                 <lb break="yes"/>

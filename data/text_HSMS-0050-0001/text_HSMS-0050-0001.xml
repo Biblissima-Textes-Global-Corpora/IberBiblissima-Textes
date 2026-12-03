@@ -284,7 +284,7 @@
             <pb n="1r"/>
             <cb type="double-column"/>
             <lb break="yes"/>
-            <div type="prologue">
+            <div type="prologue" n="pr">
                 <p><hi rend="initiale" n="20">N<figure type="miniature"/></hi>OS
                     DON IAVMES <lb break="yes"/>por la gr<ex>aci</ex>a de dius
                     rey daragon. &amp; <lb break="yes"/>de maillorgas et de
@@ -620,7 +620,7 @@
                     notarios <lb break="yes"/>lo y fizo poner &amp; escriuir.
                 </p>
             </div>
-            <div type="sommaire">
+            <div type="sommaire" n="index">
                 <head><lb break="yes"/><hi rend="initiale" n="2">A</hi>qui
                     comiençan los titu<lb break="no"/>los del libro delos fueros
                         q<ex>ue</ex>
@@ -19364,7 +19364,7 @@
                                 break="yes"/>cosa por tiempos possedien<lb
                                 break="no"/>do aqueilla.</hi>
                     </head>
-                    <div type="sommaire">
+                    <div type="sommaire" n="index">
                         <p><lb break="yes"/><foreign xml:lang="lat"><hi
                                     rend="initiale" n="1">D</hi>E reo
                                 possessore</foreign>
@@ -27402,7 +27402,7 @@
                                 break="no"/>ber delos qui mueuen plei<lb
                                 break="no"/>tos sin dreito et sin razon.</hi>
                     </head>
-                    <div type="sommaire">
+                    <div type="sommaire" n="index">
                         <p><lb break="yes"/><foreign xml:lang="lat"><hi
                                     rend="initiale" n="1">D</hi>E pena temere
                                     litiga<ex>n</ex>tiu<ex>m</ex>.</foreign>
@@ -34280,7 +34280,7 @@
                                 assab<ex>e</ex>r. De las <lb break="yes"/>cosas
                             que acreden el uno +<lb break="yes"/>al otro. </hi>
                     </head>
-                    <div type="sommaire">
+                    <div type="sommaire" n="index">
                         <p><lb break="yes"/><foreign xml:lang="lat"><hi
                                     rend="initiale" n="1">D</hi>E reb<ex>us</ex>
                                 creditis.</foreign>
@@ -39861,7 +39861,7 @@
                             Delos <ex>con</ex>tractos. que <lb break="yes"
                             />fazen marido et muilleR.</hi>
                     </head>
-                    <div type="sommaire">
+                    <div type="sommaire" n="index">
                         <p><lb break="yes"/><foreign xml:lang="lat"><hi
                                     rend="initiale" n="1">D</hi>E iure
                                 docium.</foreign>
@@ -45255,7 +45255,7 @@
                             <ex>con</ex>dition. &amp; <lb break="yes"/>de la
                             natura dela infanço<lb break="no"/>nia.</hi>
                     </head>
-                    <div type="sommaire">
+                    <div type="sommaire" n="index">
                         <p><lb break="yes"/><foreign xml:lang="lat"><hi
                                     rend="initiale" n="1">D</hi>E conditione
                                     infançon<hi rend="superscript">a</hi><lb
@@ -48111,7 +48111,7 @@
                             </choice>tregoa &amp; de +<lb break="yes"/>paz.
                         </hi>
                     </head>
-                    <div type="sommaire">
+                    <div type="sommaire" n="index">
                         <p><lb break="yes"/><foreign xml:lang="lat"><hi
                                     rend="initiale" n="1">D</hi>E confirmatione
                                 pacis</foreign>
@@ -51768,7 +51768,7 @@
                                     />cusatorib<ex>us</ex>.</foreign> ES
                             assaber. De <lb break="yes"/>los accusadores.</hi>
                     </head>
-                    <div type="sommaire">
+                    <div type="sommaire" n="index">
                         <p><lb break="yes"/><foreign xml:lang="lat"><hi
                                     rend="initiale" n="1">D</hi>E
                                     custodib<ex>us</ex> carcerum.</foreign>

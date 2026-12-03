@@ -287,7 +287,7 @@
     </teiHeader>
     <text>
         <body>
-            <div type="sommaire">
+            <div type="sommaire" n="index">
                 <p><pb n="1r"
                         facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0275/0001.pdf"/>
                     <fw rend="titre-courant">L<ex>ibro</ex></fw>
@@ -356,7 +356,7 @@
                         </choice> q<ex>ue</ex> fue fe<lb break="no"/>cho todo
                         este libro.</hi>
                 </head>
-                <div type="prologue">
+                <div type="prologue" n="pr">
                     <p><lb break="yes"/><add hand="#other">Fuero de leyes <lb
                                 break="yes"/>Leyes del fuero</add>
                         <lb break="yes"/></p>
@@ -7503,7 +7503,7 @@
 
                 </div>
                 <div type="section" n="3">
-                    <div type="sommaire">
+                    <div type="sommaire" n="index">
                         <p><hi rend="initiale" n="3">T</hi>itulo delos casa<lb
                                 break="no"/>mie<ex>n</ex>tos. <lb break="yes"
                                 /><add hand="#self">ij</add> Titulo delas

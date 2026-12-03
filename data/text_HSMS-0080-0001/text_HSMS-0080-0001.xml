@@ -296,7 +296,7 @@
                 </head>
                 <p><lb break="yes"/></p>
             </div>
-            <div type="sommaire">
+            <div type="sommaire" n="index">
                 <div type="section" n="1">
                     <head><hi rend="rubrique"><g ref="#calderon1"/>
                                 aq<ex>u</ex><hi rend="superscript">i</hi> comje<choice>
@@ -1178,7 +1178,7 @@
 
             <div type="texte">
                 <div type="section" n="1">
-                    <div type="prologue">
+                    <div type="prologue" n="pr">
                         <head><hi rend="rubrique">Este es el libro del ffuero
                                     q<ex>ue</ex> ffizo el <lb break="yes"/>rrey
                                 don alffon<ex>sso</ex> ffijo del muy noble <lb
@@ -1499,7 +1499,7 @@
                                     rend="superscript">i</hi>m<ex>er</ex>o <lb
                                     break="yes"/>delas leys</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>N</corr>
                                     <sic>N</sic>
@@ -2440,7 +2440,7 @@
                                     rend="superscript">i</hi>njdat <lb
                                     break="yes"/>&amp; dela ffe catolica</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>L</corr>
                                     <sic>L</sic>
@@ -2944,7 +2944,7 @@
                                     rend="superscript">o</hi> . de los Articolos
                                 dela ffe</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>P</corr>
                                     <sic>P</sic>
@@ -3368,7 +3368,7 @@
                                 dela guarda dela p<ex>er</ex>ssona del <lb
                                     break="yes"/>Rey .</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="5"/><choice>
                                     <corr>D</corr>
                                     <sic>D</sic>
@@ -4776,7 +4776,7 @@
                                     rend="superscript">o</hi> . dela onrra del
                                     <lb break="yes"/>Rey /.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>P</corr>
                                     <sic>P</sic>
@@ -5571,7 +5571,7 @@
                                     rend="superscript">o</hi> . dela <lb
                                     break="yes"/>guarda dela rreyna</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>Y</corr>
                                     <sic/>
@@ -5994,7 +5994,7 @@
                                     rend="superscript">o</hi> . dela guarda
                                 delos ffijos del rrey</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>C</corr>
                                     <sic/>
@@ -6725,7 +6725,7 @@
                                     rend="superscript">o</hi> . dela onrra <lb
                                     break="yes"/>delos ffijos del rrey</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>D</corr>
                                     <sic>D</sic>
@@ -6863,7 +6863,7 @@
                                 <lb break="yes"/>ffazer al rrey en ssus
                                 cosas</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>F</corr>
                                     <sic>F</sic>
@@ -7251,7 +7251,7 @@
                                 &amp; de las villas <lb break="yes"/>&amp; delas
                                 otras ffortalezas</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>D</corr>
                                     <sic/>
@@ -8231,7 +8231,7 @@
                                 dar al <lb break="yes"/>rrey . las
                                 ffortalezas</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <sic>l</sic>
                                     <corr/>
@@ -8780,7 +8780,7 @@
                                     >i</hi>ssi<lb break="no"/>ere<ex>n</ex>
                                 dexar</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>A</corr>
                                     <sic>A</sic>
@@ -9103,7 +9103,7 @@
                                 <lb break="yes"/>çilleros &amp; ssus
                                     h<ex>er</ex>edades</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>E</corr>
                                     <sic/>
@@ -9192,7 +9192,7 @@
                                 cosas muebles <lb break="yes"/>del rrey
                                 biuas</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>D</corr>
                                     <sic>D</sic>
@@ -9473,7 +9473,7 @@
                                     break="yes"/>alos om<ex>ne</ex>s de casa del
                                 rrey</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>E</corr>
                                     <sic/>
@@ -10455,7 +10455,7 @@
                                     break="yes"/>ssus ffech<ex>o</ex>s en las
                                 cosas te<ex>n</ex>porales /:.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>M</corr>
                                     <sic/>
@@ -11889,7 +11889,7 @@
                                     ot<ex>r</ex><hi rend="superscript">o</hi>
                                 <lb break="yes"/>lugar</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>D</corr>
                                     <sic/>
@@ -13251,7 +13251,7 @@
                                     <sic/>
                                 </choice>ha</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><cb type="double-column"/><lb break="yes"/><hi
                                     rend="initiale" n="4"/><choice>
                                     <corr>D</corr>
@@ -14767,7 +14767,7 @@
                                 <lb break="yes"/>ffazer alos ffijos del rrey en
                                 ssus cosas</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <sic>a</sic>
                                     <corr/>
@@ -16191,7 +16191,7 @@
                                     rend="superscript">o</hi> . delos
                                     q<ex>ue</ex> llama el Rey</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="5"/><choice>
                                     <corr>C</corr>
                                     <sic>C</sic>
@@ -16656,7 +16656,7 @@
                                     rend="superscript">i</hi>ssiere<ex>n</ex>
                                 yr</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>P</corr>
                                     <sic/>
@@ -16904,7 +16904,7 @@
                                 estar o les el rrey <lb break="yes"
                                     />ma<ex>n</ex>dare</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>M</corr>
                                     <sic/>
@@ -17338,7 +17338,7 @@
                                     deue<ex>n</ex> Acorrer los <lb break="yes"
                                 />vassallos o ffuere mester</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="3"/><choice>
                                     <corr>L</corr>
                                     <sic>L</sic>
@@ -17520,7 +17520,7 @@
                                     rend="superscript">o</hi> . de las
                                 huestes</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>D</corr>
                                     <sic/>
@@ -20926,7 +20926,7 @@
                                     <corr/>
                                 </choice>rranjare<ex>n</ex></hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <sic>n</sic>
                                     <corr/>
@@ -22579,7 +22579,7 @@
                                     <lb break="yes"/>caualgadas com<ex>m</ex>o
                                 lo deue<ex>n</ex> partir</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>V</corr>
                                     <sic>V</sic>
@@ -25321,7 +25321,7 @@
                                 otras man<ex>er</ex>as <lb break="yes"/>de
                                     g<ex>ue</ex>rra /.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>D</corr>
                                     <sic>D</sic>
@@ -26767,7 +26767,7 @@
                                     com<ex>m</ex>o sse deue <lb break="yes"
                                 />ffazer en cada logar</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>E</corr>
                                     <sic/>
@@ -27122,7 +27122,7 @@
                                     q<ex>ue</ex> an <lb break="yes"/>de ffazer
                                 &amp; de guardar</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>A</corr>
                                     <sic/>
@@ -30813,7 +30813,7 @@
                                 &amp; las justiçias &amp; los <lb break="yes"
                                 />juezes</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>L</corr>
                                     <sic>L</sic>
@@ -34347,7 +34347,7 @@
                                     q<ex>ue</ex> deue<ex>n</ex>
                                 <lb break="yes"/>guardar &amp; ffazer</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>Q</corr>
                                     <sic>Q</sic>
@@ -36207,7 +36207,7 @@
                                 delas cosas q<ex>ue</ex> deue<ex>n</ex>
                                 catar</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>D</corr>
                                     <sic>D</sic>
@@ -37035,7 +37035,7 @@
                                     break="yes"/>q<ex>ue</ex>rellas &amp; de las
                                 cartas .</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>D</corr>
                                     <sic/>
@@ -40868,7 +40868,7 @@
                                     rend="superscript">o</hi> . delos
                                 testigos</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>D</corr>
                                     <sic/>
@@ -47470,7 +47470,7 @@
                                     rend="superscript">o</hi> . delos <lb
                                     break="yes"/>persson<ex>er</ex>os /.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="3"/><choice>
                                     <corr>D</corr>
                                     <sic/>
@@ -50361,7 +50361,7 @@
                                     rend="superscript">o</hi> . delos bozeros
                                 /</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>D</corr>
                                     <sic/>
@@ -51488,7 +51488,7 @@
                                     rend="superscript">o</hi> . de los
                                     co<ex>n</ex>sseieros</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>V</corr>
                                     <sic>V</sic>
@@ -51808,7 +51808,7 @@
                                     break="yes"/>pesq<ex>u</ex><hi
                                     rend="superscript">i</hi>ridores /</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>V</corr>
                                     <sic>V</sic>
@@ -53568,7 +53568,7 @@
                                     esc<ex>r</ex><hi rend="superscript"
                                 >i</hi>uanos /</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <sic>e</sic>
                                     <corr/>
@@ -61978,7 +61978,7 @@
                                     deue<ex>n</ex> ffaz<ex>er</ex> &amp;
                                 guardar</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>F</corr>
                                     <sic/>
@@ -62600,7 +62600,7 @@
                                     <sic/>
                                 </choice> . delos . enplazos .</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="5"/><choice>
                                     <corr>S</corr>
                                     <sic>S</sic>
@@ -65072,7 +65072,7 @@
                                     ot<ex>r</ex><ex>a</ex> rrazo<ex>n</ex>
                                 <lb break="yes"/>nj<ex>n</ex>guna</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="5"/><choice>
                                     <corr>V</corr>
                                     <sic>V</sic>
@@ -65722,7 +65722,7 @@
                                     rend="superscript">i</hi>ere<ex>n</ex>
                                 venjr</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="5"/><choice>
                                     <corr>C</corr>
                                     <sic>C</sic>
@@ -66921,7 +66921,7 @@
                                     <sic/>
                                 </choice>s /</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>N</corr>
                                     <sic>N</sic>
@@ -68580,7 +68580,7 @@
                                     />q<ex>ue</ex> sse gana<ex>n</ex> osse
                                 pierden las cosas .</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>A</corr>
                                     <sic>A</sic>
@@ -72172,7 +72172,7 @@
                                 &amp; <lb break="yes"/>de los plazos
                                 fforeros</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>E</corr>
                                     <sic>E</sic>
@@ -73718,7 +73718,7 @@
                                 </choice> los <lb break="yes"/>pl<ex>e</ex>itos
                                 /</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>O</corr>
                                     <sic>O</sic>
@@ -78009,7 +78009,7 @@
                                     ssen<ex>n</ex>o<lb break="no"/>rio &amp;
                                     tene<ex>n</ex>çia delas cosas</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>D</corr>
                                     <sic>D</sic>
@@ -84812,7 +84812,7 @@
                                 cosas ssobr<ex>e</ex> q<ex>ue</ex> An los
                                     om<ex>ne</ex>s co<ex>n</ex>tienda /</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="5"/><choice>
                                     <corr>P</corr>
                                     <sic>P</sic>
@@ -85634,7 +85634,7 @@
                                     rend="superscript">o</hi> . delas
                                     p<ex>ro</ex>euas .</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><pb n="170r"/>
                                 <fw rend="titre-courant">t<ex>itul</ex><hi
                                         rend="superscript">o</hi> x<hi
@@ -87723,7 +87723,7 @@
                                     rend="superscript">o</hi> . delas juras
                                 /</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="5"/><choice>
                                     <corr>A</corr>
                                     <sic>A</sic>
@@ -92901,7 +92901,7 @@
                                     <sic/>
                                 </choice>çias /.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="5"/><choice>
                                     <corr>M</corr>
                                     <sic>M</sic>
@@ -94616,7 +94616,7 @@
                                     ma<ex>n</ex>damje<ex>n</ex>tos delos
                                     alcall<ex>e</ex>s /.</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="5"/><choice>
                                     <corr>E</corr>
                                     <sic>E</sic>
@@ -99463,7 +99463,7 @@
                                     rend="superscript">o</hi> . delas
                                 alçadas</hi>
                         </head>
-                        <div type="prologue">
+                        <div type="prologue" n="pr">
                             <p><lb break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <corr>S</corr>
                                     <sic>S</sic>
