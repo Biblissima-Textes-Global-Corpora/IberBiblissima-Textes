@@ -228,33 +228,7 @@
                         <catDesc>Item</catDesc>
                     </category>
                 </taxonomy>
-                <taxonomy xml:id="categorisation_formelle">
-                    <bibl>
-                        <title>Catégorisation formelle</title>
-                    </bibl>
-                    <category xml:id="prose">
-                        <catDesc xml:lang="es">prosa</catDesc>
-                        <catDesc xml:lang="fr">prose</catDesc>
-                    </category>
-                    <category xml:id="vers">
-                        <catDesc xml:lang="es">verso</catDesc>
-                        <catDesc xml:lang="fr">vers</catDesc>
-                    </category>
-                </taxonomy>
-                <taxonomy xml:id="matiere_textuelle">
-                    <bibl>
-                        <title>Matière textuelle</title>
-                    </bibl>
-                    <category xml:id="didactica">
-                        <catDesc xml:lang="es">Didáctica</catDesc>
-                        <catDesc xml:lang="fr">Didactique</catDesc>
-                    </category>
-                    <category xml:id="juridica">
-                        <catDesc xml:lang="es">Jurídica</catDesc>
-                        <catDesc xml:lang="fr">Juridique</catDesc>
-                    </category>
-                </taxonomy>
-            </classDecl>
+                </classDecl>
         </encodingDesc>
     </teiHeader>
     <text>
