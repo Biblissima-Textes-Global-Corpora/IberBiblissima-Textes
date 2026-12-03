@@ -199,13 +199,19 @@
                 <p>Pour plus d'informations, voir l'ODD.</p>
             </editorialDecl>
             <refsDecl n="physical">
-                <citeStructure match="/text/body/pb" use="@n"/>
                 <citeStructure unit="page" match="//body//pb" use="@n">
-                    <citeStructure unit="column" match=".//cb" use="@n"
-                        delim=".">
-                        <citeStructure unit="line" match=".//lb" use="@n"
-                            delim="."/>
+                    <citeStructure unit="column" match="dap:self-closing(cb)"
+                        use="@n" delim=".">
+                        <citeStructure unit="line" match="dap:self-closing(lb)"
+                            use="@n" delim="."/>
                     </citeStructure>
+                </citeStructure>
+            </refsDecl>
+            <refsDecl n="default">
+                <citeStructure match="/TEI/text/body/div" use="@type"
+                    unit="part">
+                    <citeStructure match="./div" use="@n" unit="section"
+                        delim="."/>
                 </citeStructure>
             </refsDecl>
             <classDecl>
@@ -273,49 +279,49 @@
                             break="yes"/>Berengaria damus &amp; concedimus istos
                         foros ad concilium de Alba de <lb break="yes"/>Tormes
                         qui sunt p<ex>re</ex>dicti coram nost<ex>ra</ex>
-                        p<ex>re</ex>sencia de u<ex>er</ex>bo ad uerbum
-                        p<ex>re</ex>sentib<ex>us</ex><lb break="yes"
+                            p<ex>re</ex>sencia de u<ex>er</ex>bo ad uerbum
+                            p<ex>re</ex>sentib<ex>us</ex><lb break="yes"
                         />annotati. Si u<ex>ero</ex> aliquis hoc
-                        n<ex>ost</ex>r<ex>u</ex>m factum &amp; hanc
-                        n<ex>ost</ex>ram donacionem &amp; con<lb break="no"
+                            n<ex>ost</ex>r<ex>u</ex>m factum &amp; hanc
+                            n<ex>ost</ex>ram donacionem &amp; con<lb break="no"
                         />cessionem dirup<ex>er</ex>it iram n<ex>ost</ex>ram
                         habeat &amp; regie potestati bis mille pectet <lb
                             break="yes"/>morabitinos &amp; qui hoc
-                        n<ex>ost</ex>r<ex>u</ex>m factum dirup<ex>er</ex>it
+                            n<ex>ost</ex>r<ex>u</ex>m factum dirup<ex>er</ex>it
                         anathemate p<ex>er</ex>cuss<ex>us</ex> aput <lb
                             break="yes"/>inferos cum Iudas p<ex>ro</ex>ditore
                         &amp; Datan &amp; Abiron nisi resipuerit
-                        torme<ex>n</ex>tu<ex>m</ex><lb break="yes"/>&amp;
-                        g<ex>ra</ex>ues penas sustineat. Facta carta
+                            torme<ex>n</ex>tu<ex>m</ex><lb break="yes"/>&amp;
+                            g<ex>ra</ex>ues penas sustineat. Facta carta
                         Salamantice .iiij. nonas julij. Era <lb break="yes"
-                        />.m<hi rend="superscript">a</hi>. .c<hi
+                            />.m<hi rend="superscript">a</hi>. .c<hi
                             rend="superscript">a</hi>. .lxx<hi
-                                rend="superscript">a</hi>. .viij. p<ex>re</ex>dicto
-                        imp<ex>er</ex>atore Adefonso imp<ex>er</ex>ante in
+                            rend="superscript">a</hi>. .viij. p<ex>re</ex>dicto
+                            imp<ex>er</ex>atore Adefonso imp<ex>er</ex>ante in
                         Toleto Legione <lb break="yes"/>Saragozia Naiara
                         Castella Gallecia. <g ref="#calderon1"/> Ego Adefonsus
-                        imp<ex>er</ex>ator hanc <lb break="yes"/>kartam quam
+                            imp<ex>er</ex>ator hanc <lb break="yes"/>kartam quam
                         iussi fieri anno .vi.<hi rend="superscript">o</hi> mei
-                        imp<ex>er</ex>ij confirmo &amp; manu mea <lb
+                            imp<ex>er</ex>ij confirmo &amp; manu mea <lb
                             break="yes"/>roboro. <lb break="yes"/>Berengarius
-                        salamantin<ex>us</ex> ep<ex>is</ex>c<ex>opus</ex>
-                        co<ex>n</ex>firma. Bernaldus
-                        ep<ex>is</ex>c<ex>opus</ex> zemorensis
-                        co<ex>n</ex><lb break="no"/>firma. Enego abulensis
-                        ep<ex>is</ex>c<ex>opus</ex>. Osorius Martinez comes.
+                            salamantin<ex>us</ex> ep<ex>is</ex>c<ex>opus</ex>
+                            co<ex>n</ex>firma. Bernaldus
+                            ep<ex>is</ex>c<ex>opus</ex> zemorensis
+                            co<ex>n</ex><lb break="no"/>firma. Enego abulensis
+                            ep<ex>is</ex>c<ex>opus</ex>. Osorius Martinez comes.
                         Rodericus Go<lb break="no"/>mez comes. Ramiro Frolez
                         comes confirma. Diacus Munioz maior<lb break="no"/>dome
-                        imp<ex>er</ex>atoris. Diac<ex>us</ex> Frolez alferiz
+                            imp<ex>er</ex>atoris. Diac<ex>us</ex> Frolez alferiz
                         confirma. Rod<ex>er</ex>ic<ex>us</ex> Fernandez con<lb
                             break="no"/>firma. Guterr<ex>us</ex> Fernandez
                         confirma. Poncius de Cabrera confirma. Guil<lb
                             break="no"/>lelmus Raimundi tenens
                         Salama<ex>n</ex>ticam. Lop Lopez
-                        c<ex>on</ex>f<ex>irma</ex>. Melendus Bofi<lb
+                            c<ex>on</ex>f<ex>irma</ex>. Melendus Bofi<lb
                             break="no"/>ni c<ex>on</ex>f<ex>irma</ex>. Fernandus
-                        Ioh<ex>an</ex>is c<ex>on</ex>f<ex>irma</ex>.
+                            Ioh<ex>an</ex>is c<ex>on</ex>f<ex>irma</ex>.
                         Vermundus Pedrez c<ex>on</ex>f<ex>irma</ex>. Cidi Belidi
-                        c<ex>on</ex>f<ex>irma</ex>. <lb break="yes"/>Anaya
+                            c<ex>on</ex>f<ex>irma</ex>. <lb break="yes"/>Anaya
                         Giraldus scripsit iussu magistri Hugonis
                         ca<ex>n</ex>cellarij imp<ex>er</ex>atoris.</foreign>
                     <lb break="yes"/>

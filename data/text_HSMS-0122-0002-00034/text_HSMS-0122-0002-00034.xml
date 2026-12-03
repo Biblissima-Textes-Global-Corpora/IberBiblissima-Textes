@@ -781,8 +781,7 @@
     </teiHeader>
     <text>
         <body>
-
-            <div type="livre">
+            <div type="texte">
                 <div xml:id="HSMS-0122-0002" type="section" n="2">
                     <note resp="#transcriber">HSMS-0122-0002: Letra contra los
                         males de la vejez.</note>
