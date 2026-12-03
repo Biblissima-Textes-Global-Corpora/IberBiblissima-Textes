@@ -3317,7 +3317,7 @@
                             <lb break="yes"/>respo<ex>n</ex>der el
                                 dema<ex>n</ex>dado.</hi>
                     </head>
-                    <div type="sommaire" n="1">
+                    <div type="sommaire" n="index">
                         <p><lb break="yes"/><add hand="#self">i</add><hi
                                 rend="initiale" n="2">T</hi>itulo de los
                             iudizios <lb break="yes"/>&amp; ante quie<ex>n</ex>
@@ -14402,7 +14402,7 @@
 
                 </div>
                 <div type="section" n="4">
-                    <div type="sommaire" n="1">
+                    <div type="sommaire" n="index">
                         <head><hi rend="rubrique">aq<ex>u</ex><hi
                                     rend="superscript">i</hi> as .xxv. titulos
                                 del q<ex>u</ex><hi rend="superscript">a</hi>r<lb

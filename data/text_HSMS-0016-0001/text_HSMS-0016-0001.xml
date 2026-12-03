@@ -10092,7 +10092,7 @@
                         facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/facsimiles/HSMS-0016/pg_0064.pdf"/>
                     <cb type="single-column"/>
                     <lb break="yes"/>
-                    <div type="prologue" n="1">
+                    <div type="prologue" n="pr">
                         <head><hi rend="rubrique">Capitulo de plogo de loores al
                                 nuestro Señor +<lb break="yes"/>todopoderoso./
                             </hi>

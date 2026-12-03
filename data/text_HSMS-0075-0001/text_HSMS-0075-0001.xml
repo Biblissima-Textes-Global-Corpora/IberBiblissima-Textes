@@ -49784,7 +49784,7 @@
                         </figure>
                     </head>
                     <p><lb break="yes"/></p>
-                    <div type="prologue" n="1">
+                    <div type="prologue" n="pr">
                         <head>
                             <hi rend="rubrique">Prologo.</hi>
                         </head>
@@ -53871,7 +53871,7 @@
                                         esto<lb break="no"/>ria:</hi></ab>
                         </figure>
                     </head>
-                    <div type="prologue" n="1">
+                    <div type="prologue" n="pr">
                         <head>
                             <hi rend="rubrique">PROLOGO:</hi>
                         </head>
@@ -61160,7 +61160,7 @@
                         </figure>
                     </head>
                     <p><lb break="yes"/></p>
-                    <div type="prologue" n="1">
+                    <div type="prologue" n="pr">
                         <head>
                             <hi rend="rubrique">PROLOGO:</hi>
                         </head>

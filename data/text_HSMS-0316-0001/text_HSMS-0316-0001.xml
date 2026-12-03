@@ -304,7 +304,7 @@
             <pb n="1r"/>
             <cb type="double-column"/>
             <lb break="yes"/>
-            <div type="prologue" n="1">
+            <div type="prologue" n="pr">
                 <p><hi rend="initiale" n="8"/><choice>
                         <corr>A</corr>
                         <sic/>
@@ -563,7 +563,7 @@
                     seruiçio &amp; mandamj<ex>ento</ex> pre<ex>s</ex><lb
                         break="no"/>to Çorita. <lb break="yes"/></p>
             </div>
-            <div type="sommaire" n="2">
+            <div type="sommaire" n="index">
                 <p><hi rend="initiale" n="2"/><choice>
                         <corr>E</corr>
                         <sic/>
@@ -1013,7 +1013,7 @@
                         break="yes"/>a todo buen rrey &amp; a todo buen <lb
                         break="yes"/>prinçipe. <lb break="yes"/></p>
             </div>
-            <div type="prologue" n="3">
+            <div type="prologue" n="pr">
                 <p><hi rend="initiale" n="5"/><choice>
                         <corr>A</corr>
                         <sic/>

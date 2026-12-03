@@ -8419,7 +8419,7 @@
                     </div>
                 </div>
                 <div type="livre" n="4">
-                    <div type="prologue" n="1">
+                    <div type="prologue" n="pr">
                         <p><hi rend="initiale" n="3"/><choice>
                                 <corr>C</corr>
                                 <sic/>
