@@ -243,7 +243,7 @@
             <pb n="1r"/>
             <cb type="double-column"/>
             <lb break="yes"/>
-            <div type="prologue" n="pr">
+            <div type="prologue" n="pr1">
                 <p><hi rend="initiale" n="8"/><choice>
                         <corr>A</corr>
                         <sic/>
@@ -720,7 +720,7 @@
                     <lb break="yes"/>de canpo çerrado las quales son <lb break="yes"/>seys cap<ex>i</ex>t<ex>u</ex>l<ex>o</ex>s.
                         <lb break="yes"/>Aqui rrecuenta quales cosas de<lb break="no"/>uen sser en todo bue<ex>n</ex> enperador <lb break="yes"/>quales cosas pertenesçen fazer <lb break="yes"/>a todo buen rrey &amp; a todo buen <lb break="yes"/>prinçipe. <lb break="yes"/></p>
             </div>
-            <div type="prologue" n="pr">
+            <div type="prologue" n="pr2">
                 <p><hi rend="initiale" n="5"/><choice>
                         <corr>A</corr>
                         <sic/>
