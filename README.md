@@ -10,24 +10,24 @@ Analysed folder: `data`
 | Folios (`pb`) | 14437 |
 | Columns (`cb`) | 19974 |
 | Lines (`lb`) | 663160 |
-| Divisions (`div`) | 17372 |
-| Tokens | 6 765 594 |
+| Divisions (`div`) | 17380 |
+| Tokens | 6 765 591 |
 
 ## Translations / original works
 
 | Category | Texts | Folios | Tokens |
 |---|---:|---:|---:|
 | Translations | 8 | 2224 | 927 804 |
-| Original works | 55 | 12213 | 5 837 790 |
-| **Total** | **63** | **14437** | **6 765 594** |
+| Original works | 55 | 12213 | 5 837 787 |
+| **Total** | **63** | **14437** | **6 765 591** |
 
 ## Manuscripts / print
 
 | Category | Texts | Folios | Tokens |
 |---|---:|---:|---:|
 | Print | 10 | 1769 | 1 230 157 |
-| Manuscripts | 53 | 12668 | 5 535 437 |
-| **Total** | **63** | **14437** | **6 765 594** |
+| Manuscripts | 53 | 12668 | 5 535 434 |
+| **Total** | **63** | **14437** | **6 765 591** |
 
 ## Formal categorisation (catRef)
 
@@ -36,16 +36,16 @@ Analysed folder: `data`
 | Category | Texts | Folios | Tokens |
 |---|---:|---:|---:|
 | vers | 7 | 353 | 105 673 |
-| prose | 56 | 14084 | 6 659 921 |
-| **Total** | **63** | **14437** | **6 765 594** |
+| prose | 56 | 14084 | 6 659 918 |
+| **Total** | **63** | **14437** | **6 765 591** |
 
 ### Breakdown by class (all classes, no merging)
 
 | Category | Texts | Folios | Tokens |
 |---|---:|---:|---:|
 | vers | 7 | 353 | 105 673 |
-| prose | 56 | 14084 | 6 659 921 |
-| **Total** | **63** | **14437** | **6 765 594** |
+| prose | 56 | 14084 | 6 659 918 |
+| **Total** | **63** | **14437** | **6 765 591** |
 
 ## Genre (catRef)
 
@@ -57,9 +57,9 @@ Analysed folder: `data`
 | other | 5 | 712 | 236 516 |
 | ficcion | 5 | 1215 | 410 536 |
 | cientifica | 10 | 1822 | 865 600 |
-| historica | 16 | 4561 | 2 353 543 |
+| historica | 16 | 4561 | 2 353 540 |
 | juridica | 22 | 6094 | 2 895 878 |
-| **Total** | **63** | **14437** | **6 765 594** |
+| **Total** | **63** | **14437** | **6 765 591** |
 
 ### Breakdown by class (all classes, no merging)
 
@@ -72,9 +72,9 @@ Analysed folder: `data`
 | clerecia | 1 | 308 | 97 445 |
 | ficcion | 5 | 1215 | 410 536 |
 | cientifica | 10 | 1822 | 865 600 |
-| historica | 16 | 4561 | 2 353 543 |
+| historica | 16 | 4561 | 2 353 540 |
 | juridica | 22 | 6094 | 2 895 878 |
-| **Total** | **63** | **14437** | **6 765 594** |
+| **Total** | **63** | **14437** | **6 765 591** |
 
 ## Classification of works by formal categorisation
 
