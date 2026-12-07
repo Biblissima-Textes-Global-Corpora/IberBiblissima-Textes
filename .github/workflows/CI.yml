@@ -28,7 +28,7 @@ jobs:
           python-version: "3.12"
 
       - name: Install HookTest
-        run: pip install git+https://github.com/cllg-project/hooktest.git
+        run: pip install hooktest
 
       - name: Run HookTest
         run: hooktest collection.xml -v verbose
