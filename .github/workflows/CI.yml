@@ -28,7 +28,7 @@ jobs:
           python-version: "3.12"
 
       - name: Install HookTest
-        run: pip install hooktest
+        run: pip3 install hooktest
 
       - name: Run HookTest
         run: hooktest collection.xml -v verbose
