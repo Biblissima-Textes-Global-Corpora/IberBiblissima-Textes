@@ -31,7 +31,7 @@ jobs:
         run: pip install git+https://github.com/cllg-project/hooktest.git
 
       - name: Run HookTest
-        run: hooktest collection.xml -v normal
+        run: hooktest collection.xml -v verbose
 
   # ------------------------------------------------------------------
   # Job 2 : validation (stats, RelaxNG/Schematron)
