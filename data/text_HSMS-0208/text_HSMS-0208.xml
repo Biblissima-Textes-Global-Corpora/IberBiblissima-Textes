@@ -73419,7 +73419,7 @@
                         </p>
                         <p><cb type="double-column"/><lb break="yes"/></p>
                     </div>
-                    <div type="prologue" n="pr">
+                    <div type="prologue" n="pr1">
                         <head><hi rend="rubrique"><g ref="#calderon1"/> Aqui
                                 comiença el prohemio:</hi>
                         </head>
@@ -73467,7 +73467,7 @@
                             <fw rend="titre-courant">Titulo primero.</fw>
                             <cb type="double-column"/><lb break="yes"/></p>
                     </div>
-                    <div type="prologue" n="pr">
+                    <div type="prologue" n="pr2">
                         <head><hi rend="rubrique">Aqui comiença la terçera
                                 partida <lb break="yes"/>que fabla dela iustiçia
                                 que es orden <lb break="yes"/>de iuyzio para
@@ -136877,7 +136877,7 @@
                             <fw rend="titre-courant">Titulo. primero.</fw>
                             <cb type="double-column"/><lb break="yes"/></p>
                     </div>
-                    <div type="prologue" n="pr">
+                    <div type="prologue" n="pr1">
                         <head><hi rend="rubrique">Aqui comiença el Prologo.</hi>
                         </head>
                         <p><lb break="yes"/><hi rend="initiale" n="6">C</hi>On
@@ -136937,7 +136937,7 @@
                             titulos. <cb type="double-column"/><lb break="yes"
                             /></p>
                     </div>
-                    <div type="prologue" n="pr">
+                    <div type="prologue" n="pr2">
                         <head><hi rend="rubrique">Aqui comiença la quinta
                                 Partida <lb break="yes"/>deste libro. que fabla
                                 delos enpre<lb break="no"/>stidos &amp; delas
@@ -159344,7 +159344,7 @@
                             <pb n="335v"/>
                             <cb type="double-column"/><lb break="yes"/></p>
                     </div>
-                    <div type="prologue" n="pr">
+                    <div type="prologue" n="pr1">
                         <head><hi rend="rubrique">Aqui comiença el prologo.</hi>
                         </head>
                         <p><lb break="yes"/><hi rend="initiale" n="6"
@@ -159396,7 +159396,7 @@
                             />tis segund &amp; por la forma que se sigue. <cb
                                 type="double-column"/><lb break="yes"/></p>
                     </div>
-                    <div type="prologue" n="pr">
+                    <div type="prologue" n="pr2">
                         <head><hi rend="rubrique">Aqui se comiença la sesta
                                     Parti<lb break="no"/>da deste libro. que
                                 fabla delos te<lb break="no"/>stamentos &amp;
@@ -175281,7 +175281,7 @@
                             </choice> l<ex>eyes</ex>
                             <cb type="double-column"/><lb break="yes"/></p>
                     </div>
-                    <div type="prologue" n="pr">
+                    <div type="prologue" n="pr1">
                         <head><hi rend="rubrique">Aqui comiença el prologo.</hi>
                         </head>
                         <p><lb break="yes"/><hi rend="initiale" n="6"
@@ -175322,7 +175322,7 @@
                             <fw rend="titre-courant">Titulo. primero.</fw>
                             <cb type="double-column"/><lb break="yes"/></p>
                     </div>
-                    <div type="prologue" n="pr">
+                    <div type="prologue" n="pr2">
 
                         <head><hi rend="rubrique">Aqui comiença la Setena
                                 Partida <lb break="yes"/>deste nuestro libro.

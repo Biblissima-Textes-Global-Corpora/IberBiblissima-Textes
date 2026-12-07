@@ -293,7 +293,7 @@
                         <lb break="yes"/>fo<ex>lio</ex> 95. pa<ex>gina</ex> 1.
                         li<ex>nea</ex> 12. no lo. di. nos lo </p>
             </div>
-            <div type="prologue" n="1">
+            <div type="prologue" n="pr1">
                 <p><pb n="2r"/>
                     <cb type="single-column"/><lb break="yes"/><hi rend="initiale" n="11">D</hi>ON PHE<choice>
                         <sic>F</sic>
@@ -366,7 +366,7 @@
                         Alon<lb break="no"/>so de Vargas Pecellin. Canciller
                     Alonso de var<lb break="no"/>gas Pecellin. <lb break="yes"/><fw type="signature"><g ref="#calderon1"/> 3</fw></p>
             </div>
-            <div type="prologue" n="2">
+            <div type="prologue" n="pr2">
                 <p><pb n="3v"/>
                     <pb n="4r"/>
                     <fw rend="titre-courant"><g ref="#calderon1"/>
@@ -407,7 +407,7 @@
                         M<ex>erced</ex> merece y yo su seruidor <lb break="yes"/>desseo. <lb break="yes"/>Muy Illustre señora. <lb break="yes"/>de. V<ex>uestra</ex> M<ex>erced</ex>
                     seruidor q<ex>ue</ex> sus manos besa. <lb break="yes"/>Gonçalo delas casas. <lb break="yes"/><fw type="signature"><g ref="#calderon1"/> 5</fw></p>
             </div>
-            <div type="prologue" n="3">
+            <div type="prologue" n="pr3">
                 <p><pb n="5v"/>
                     <pb n="6r"/>
                     <cb type="single-column"/><lb break="yes"/><hi rend="rubrique"><g ref="#calderon1"/> PROLOGO DEL LIBRO
