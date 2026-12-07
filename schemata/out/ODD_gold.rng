@@ -5,7 +5,7 @@
          xmlns:xlink="http://www.w3.org/1999/xlink"
          datatypeLibrary="http://www.w3.org/2001/XMLSchema-datatypes"
          ns="http://www.tei-c.org/ns/1.0"><!--
-Schema generated from ODD source 2026-12-03T10:21:34Z. . 
+Schema generated from ODD source 2026-12-07T15:54:12Z. . 
 TEI Edition: P5 Version 4.9.0. Last updated on 24th January 2025, revision f73186978 
 TEI Edition Location: https://www.tei-c.org/Vault/P5/4.9.0/ 
   
@@ -5704,8 +5704,18 @@ Sample values include: 1] book; 2] chapter; 3] entry; 4] poem; 5] letter; 6] lin
                       xmlns:rng="http://relaxng.org/ns/structure/1.0"
                       xmlns:sch="http://purl.oclc.org/dsdl/schematron">
             <sch:rule context="tei:div[@type='prologue']">
-               <sch:assert test="@n = 'pr'" role="error">Le div
-                                 doit avoir un @n='pr'.</sch:assert>
+               <sch:assert test="contains(@n, 'pr')" role="error">Le div doit avoir un @n='pr' éventuellement
+                                 numéroté.</sch:assert>
+            </sch:rule>
+         </sch:pattern>
+         <sch:pattern xmlns="http://www.tei-c.org/ns/1.0"
+                      xmlns:rng="http://relaxng.org/ns/structure/1.0"
+                      xmlns:sch="http://purl.oclc.org/dsdl/schematron">
+            <sch:rule context="tei:div[@type='prologue']">
+               <sch:let name="prolog_value" value="@n"/>
+               <sch:assert test="not(following-sibling::tei:div[@type='prologue']/@n = $prolog_value or following-sibling::tei:div[@type='prologue']/@n = $prolog_value)"
+                           role="error">Deux prologues ont la même
+                                 numérotation.</sch:assert>
             </sch:rule>
          </sch:pattern>
          <sch:pattern xmlns="http://www.tei-c.org/ns/1.0"
@@ -5718,7 +5728,7 @@ Sample values include: 1] book; 2] chapter; 3] entry; 4] poem; 5] letter; 6] lin
          </sch:pattern>
          <pattern xmlns="http://purl.oclc.org/dsdl/schematron"
                   xmlns:rng="http://relaxng.org/ns/structure/1.0"
-                  id="oddbyexample-div-abstractModel-structure-div-in-l-constraint-rule-31">
+                  id="oddbyexample-div-abstractModel-structure-div-in-l-constraint-rule-32">
             <sch:rule xmlns="http://www.tei-c.org/ns/1.0"
                       xmlns:sch="http://purl.oclc.org/dsdl/schematron"
                       context="tei:l//tei:div">
@@ -5729,7 +5739,7 @@ Sample values include: 1] book; 2] chapter; 3] entry; 4] poem; 5] letter; 6] lin
          </pattern>
          <pattern xmlns="http://purl.oclc.org/dsdl/schematron"
                   xmlns:rng="http://relaxng.org/ns/structure/1.0"
-                  id="oddbyexample-div-abstractModel-structure-div-in-ab-or-p-constraint-rule-32">
+                  id="oddbyexample-div-abstractModel-structure-div-in-ab-or-p-constraint-rule-33">
             <sch:rule xmlns="http://www.tei-c.org/ns/1.0"
                       xmlns:sch="http://purl.oclc.org/dsdl/schematron"
                       context="tei:div">

@@ -2305,14 +2305,31 @@
                         <sch:pattern
                            xmlns:sch="http://purl.oclc.org/dsdl/schematron">
                            <sch:rule context="tei:div[@type='prologue']">
-                              <sch:assert test="@n = 'pr'" role="error">Le div
-                                 doit avoir un @n='pr'.</sch:assert>
+                              <sch:assert test="contains(@n, 'pr')" role="error"
+                                 >Le div doit avoir un @n='pr' éventuellement
+                                 numéroté.</sch:assert>
                            </sch:rule>
                         </sch:pattern>
                      </constraint>
                   </constraintSpec>
-                  <constraintSpec ident="idx" scheme="schematron"
+                  <constraintSpec ident="idx-prlg" scheme="schematron"
                      mode="add">
+                     <desc>Avertit si les prologues et les index ont les bons
+                        @n.</desc>
+                     <constraint>
+                        <sch:pattern
+                           xmlns:sch="http://purl.oclc.org/dsdl/schematron">
+                           <sch:rule context="tei:div[@type='prologue']">
+                              <sch:let name="prolog_value" value="@n"/>
+                              <sch:assert
+                                 test="not(following-sibling::tei:div[@type='prologue']/@n = $prolog_value or following-sibling::tei:div[@type='prologue']/@n = $prolog_value)"
+                                 role="error">Deux prologues ont la même
+                                 numérotation.</sch:assert>
+                           </sch:rule>
+                        </sch:pattern>
+                     </constraint>
+                  </constraintSpec>
+                  <constraintSpec ident="idx" scheme="schematron" mode="add">
                      <constraint>
                         <sch:pattern
                            xmlns:sch="http://purl.oclc.org/dsdl/schematron">
