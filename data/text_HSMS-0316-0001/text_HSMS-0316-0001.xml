@@ -225,7 +225,7 @@
                 </citeStructure>
             </refsDecl>
             <refsDecl n="default">
-                <citeStructure match="/TEI/text/body/div" use="@type"
+                <citeStructure match="/TEI/text/body/div" use="@n"
                     unit="bookpart">
                     <citeStructure match="./div" use="@n" unit="part" delim=".">
                         <citeStructure match="./div" use="@n" unit="chapter"
@@ -1110,7 +1110,7 @@
                     />nen apres. <lb break="yes"/></p>
             </div>
 
-            <div type="texte">
+            <div type="texte" n="text">
                 <div type="partie" n="1">
                     <div type="chapitre" n="1">
                         <p><hi rend="initiale" n="3"/><choice>
@@ -21306,7 +21306,7 @@
                 </div>
             </div>
 
-            <div type="epilogue">
+            <div type="epilogue" n="epilog">
                 <p><lb break="yes"/><foreign xml:lang="lat">Deo
                         gr<ex>ati</ex>as.</foreign></p>
             </div>
