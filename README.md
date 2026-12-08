@@ -10,7 +10,7 @@ Analysed folder: `data`
 | Folios (`pb`) | 15019 |
 | Columns (`cb`) | 20555 |
 | Lines (`lb`) | 677716 |
-| Divisions (`div`) | 17463 |
+| Divisions (`div`) | 17464 |
 | Tokens | 6 879 306 |
 
 ## Translations / original works
