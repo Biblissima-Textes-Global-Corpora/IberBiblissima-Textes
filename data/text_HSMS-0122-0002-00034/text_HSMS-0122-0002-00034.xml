@@ -577,7 +577,7 @@
                 <p>Pour plus d'informations, voir l'ODD.</p>
             </editorialDecl>
             <refsDecl n="physical">
-                <citeStructure unit="page" match="dap:self-closing(//body//pb)" use="@n">
+                <citeStructure unit="page" match="//body/dap:self-closing(descendant::pb)" use="@n">
                     <citeStructure unit="column" match="dap:self-closing(cb)" use="@n" delim=".">
                         <citeStructure unit="line" match="dap:self-closing(lb)" use="@n" delim="."/>
                     </citeStructure>

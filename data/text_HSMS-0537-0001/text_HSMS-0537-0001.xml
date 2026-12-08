@@ -189,7 +189,7 @@
          <refsDecl>
 
             <citeStructure match="/text/body/pb" use="@n"/>
-            <citeStructure unit="page" match="dap:self-closing(//body//pb)" use="@n">
+            <citeStructure unit="page" match="//body/dap:self-closing(descendant::pb)" use="@n">
                <citeStructure unit="column" match=".//cb" use="@n" delim=".">
                   <citeStructure unit="line" match=".//lb" use="@n" delim="."/>
                </citeStructure>

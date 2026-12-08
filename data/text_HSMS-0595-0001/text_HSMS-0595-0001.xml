@@ -183,7 +183,8 @@
                 <p>Pour plus d'informations, voir l'ODD.</p>
             </editorialDecl>
             <refsDecl n="physical">
-                <citeStructure unit="page" match="dap:self-closing(//body//pb)" use="@n">
+                <citeStructure unit="page"
+                    match="//body/dap:self-closing(descendant::pb)" use="@n">
                     <citeStructure unit="column" match="dap:self-closing(cb)"
                         use="@n" delim=".">
                         <citeStructure unit="line" match="dap:self-closing(lb)"
@@ -191,7 +192,6 @@
                     </citeStructure>
                 </citeStructure>
             </refsDecl>
-
             <refsDecl n="default">
                 <citeStructure match="/TEI/text/body/div" use="@type"
                     unit="bookpart">
@@ -254,7 +254,7 @@
 
             <!--Type: carta ejecutoria-->
             <div type="texte">
-                <div type="chapitre">
+                <div type="chapitre" n="1">
                     <p>
                         <lb break="yes"/><cb type="single-column"/><lb
                             break="yes"/><hi rend="initiale" n="10">D</hi>E LEON
@@ -721,7 +721,7 @@
                             d<ex>ic</ex>ha n<ex>uest</ex>ra audiencia es <lb
                             break="yes"/>esto que se sigue:</p>
                 </div>
-                <div type="chapitre">
+                <div type="chapitre" n="2">
                     <p><lb break="yes"/><hi rend="initiale" n="9">F</hi>Rancisco
                             herna<ex>n</ex>dez <lb break="yes"/>de guardo vezino
                         dela ciu<lb break="no"/>dad de Seuilla enla colla<lb
@@ -1151,7 +1151,7 @@
                         largamente lo dixo e<ex>n</ex>
                         <lb break="yes"/>su d<ex>ic</ex>ho y dipusicion</p>
                 </div>
-                <div type="chapitre">
+                <div type="chapitre" n="3">
                     <p>
                         <pb n="11v"/>
                         <lb break="yes"/><cb type="single-column"/><lb
@@ -1629,7 +1629,7 @@
                             largame<ex>n</ex>te <lb break="yes"/>lo dixo en su
                             d<ex>ic</ex>ho y dipusicion </p>
                 </div>
-                <div type="chapitre">
+                <div type="chapitre" n="4">
                     <p><lb break="yes"/><hi rend="initiale" n="8">E</hi>l doctor
                         Christoual de la <lb break="yes"/>quadra. medico vezino
                         dela <lb break="yes"/>d<ex>ic</ex>ha ciudad de Seuilla
@@ -2058,7 +2058,7 @@
                         <lb break="yes"/>cosas mas largamente lo dixo ensu
                             d<ex>ic</ex>ho: </p>
                 </div>
-                <div type="chapitre">
+                <div type="chapitre" n="5">
                     <p><lb break="yes"/><hi rend="initiale" n="9">B</hi>ALTASAR
                             D<ex>E</ex> GOdoi, <lb break="yes"/>Escriuano
                             pu<ex>bli</ex><hi rend="superscript">co</hi> dela
@@ -2272,7 +2272,7 @@
                             break="no"/>xo en su d<ex>ic</ex>ho y
                         dipusicion:</p>
                 </div>
-                <div type="chapitre">
+                <div type="chapitre" n="6">
                     <p><lb break="yes"/><hi rend="initiale" n="9">F</hi>RANCISCO
                         DE <lb break="yes"/>pedraça vezino dela villa <lb
                             break="yes"/>de madrid hombre llano <lb break="yes"
@@ -2579,7 +2579,7 @@
                         <lb break="yes"/>cosas mas largamente lo dixo en su
                             d<ex>ic</ex>ho:</p>
                 </div>
-                <div type="chapitre">
+                <div type="chapitre" n="7">
                     <p><lb break="yes"/><hi rend="initiale" n="2">A</hi>LONSO
                         HVRTADO <lb break="yes"/>de montaluan vezino dela dicha
                             <pb n="23v"/>
@@ -2718,7 +2718,7 @@
                             largam<ex>ente</ex> e<ex>n</ex> su
                         d<ex>ic</ex>ho.</p>
                 </div>
-                <div type="chapitre">
+                <div type="chapitre" n="8">
                     <p><lb break="yes"/><hi rend="initiale" n="3">D</hi>iego
                         delas palomas Vezi<lb break="no"/>no dela villa de
                         madrid enla colla<lb break="no"/>cion de Sant Martin
@@ -3015,7 +3015,7 @@
                         cosas mas larga <lb break="yes"/>mente lo dixo ensu
                             d<ex>ic</ex>ho y dipusicion:</p>
                 </div>
-                <div type="chapitre">
+                <div type="chapitre" n="9">
                     <p><lb break="yes"/><hi rend="initiale" n="6">P</hi>asqual
                         Domingo Ve<lb break="no"/>zino dela villa de ma<choice>
                             <sic> </sic>
@@ -3356,7 +3356,7 @@
                             lar<lb break="no"/>gamente lo dixo ensu
                         d<ex>ic</ex>ho: </p>
                 </div>
-                <div type="chapitre">
+                <div type="chapitre" n="10">
                     <p><lb break="yes"/><hi rend="initiale" n="3">G</hi>abriel
                         brauo vezino dela d<ex>ic</ex>ha <lb break="yes"/>villa
                         de madrid enla collacion <lb break="yes"/>de sancta cruz
@@ -3630,7 +3630,7 @@
                         esto y o<lb break="no"/>tras cosas mas largamente lo
                         dixo e<ex>n</ex> su d<ex>ic</ex>ho. </p>
                 </div>
-                <div type="chapitre">
+                <div type="chapitre" n="11">
                     <p><lb break="yes"/><hi rend="initiale" n="9">F</hi>RANCISCO
                         DE <lb break="yes"/>Salamanca vezino dela di<lb
                             break="no"/>cha villa de madrid hombre <lb
@@ -3923,7 +3923,7 @@
                             rend="superscript">on</hi>
                     </p>
                 </div>
-                <div type="chapitre">
+                <div type="chapitre" n="12">
                     <p><lb break="yes"/><hi rend="initiale" n="9">P</hi>edro
                         lopez de horoz<lb break="no"/>co vezino dela
                             d<ex>ic</ex>ha villa de <lb break="yes"/>madrid enla
@@ -4188,7 +4188,7 @@
                         otras cosas mas largamen<lb break="no"/>te lo dixo en su
                             d<ex>ic</ex>ho y dipusicion: </p>
                 </div>
-                <div type="chapitre">
+                <div type="chapitre" n="13">
                     <p><lb break="yes"/><hi rend="initiale" n="6">D</hi>E los
                         quales d<ex>ic</ex>hos testigos y pro<lb break="no"
                         />bança parece que por el d<ex>ic</ex>ho
@@ -5385,7 +5385,7 @@
                             break="yes"/>difinitiua que su tenor dela qual es lo
                         que <lb break="yes"/>se sigue</p>
                 </div>
-                <div type="chapitre">
+                <div type="chapitre" n="14">
                     <p><lb break="yes"/><hi rend="initiale" n="9">E</hi>nel
                         pleito ques Entre <lb break="yes"/>Alonso de montaluan
                         vezino <lb break="yes"/>dela ciudad de Seuilla y An<lb
@@ -5398,7 +5398,7 @@
                             break="yes"/>de Seuilla y Juan de horozco su
                         procurador <lb break="yes"/>en su nombre de la otra</p>
                 </div>
-                <div type="chapitre">
+                <div type="chapitre" n="15">
                     <p><pb n="45v"/>
                         <lb break="yes"/><cb type="single-column"/><lb
                             break="yes"/><hi rend="initiale" n="9">F</hi>allamos
@@ -5848,7 +5848,7 @@
                             n<ex>uest</ex>ro escriuano Receptor es lo
                             q<ex>ue</ex> se sigue.</p>
                 </div>
-                <div type="chapitre">
+                <div type="chapitre" n="16">
                     <p><lb break="yes"/><hi rend="initiale" n="6">A</hi>Lonso
                         fernandez clerigo vezino d<ex>e</ex>
                         <lb break="yes"/>la ciudad de Seuilla enla
@@ -5918,7 +5918,7 @@
                         dixo e depuso este t<ex>estig</ex><hi rend="superscript"
                             >o</hi> en su <lb break="yes"/>dicho:</p>
                 </div>
-                <div type="chapitre">
+                <div type="chapitre" n="17">
                     <p><lb break="yes"/><hi rend="initiale" n="6">E</hi>L Doctor
                             p<ex>edr</ex><hi rend="superscript">o</hi> Vidal
                         clauijo medico <lb break="yes"/>natural de la ysla de
@@ -5998,7 +5998,7 @@
                         lo di<lb break="no"/>xo y dipuso este t<ex>estig</ex><hi
                             rend="superscript">o</hi> en su dicho:</p>
                 </div>
-                <div type="chapitre">
+                <div type="chapitre" n="18">
                     <p><pb n="50v"/>
                         <lb break="yes"/><cb type="single-column"/><lb
                             break="yes"/><hi rend="initiale" n="7">G</hi>ASPAR de<choice>
@@ -6119,7 +6119,7 @@
                         enel sentencia difinitiua <lb break="yes"/>que su tenor
                         dela qual es lo que se sigue:</p>
                 </div>
-                <div type="chapitre">
+                <div type="chapitre" n="19">
                     <p><lb break="yes"/><hi rend="initiale" n="3">E</hi>N EL
                         PLEIto ques entre Al<ex>ons</ex><hi rend="superscript"
                             >o</hi>
@@ -6138,7 +6138,7 @@
                         </choice>se<lb break="no"/>uilla y Juan de horozco su
                         procurador en su <lb break="yes"/>nombre de la otra:</p>
                 </div>
-                <div type="chapitre">
+                <div type="chapitre" n="20">
                     <p><lb break="yes"/><hi rend="initiale" n="8">F</hi>allamos
                         que los alcal<lb break="no"/>des delos hijos dalgo de
                         esta <lb break="yes"/>corte que deste pleyto cono<lb
@@ -6403,7 +6403,7 @@
                         sentencia difinitiua en grado de Reuis<lb break="no"/>ta
                         del tenor siguiente:</p>
                 </div>
-                <div type="chapitre">
+                <div type="chapitre" n="21">
                     <p><lb break="yes"/><hi rend="initiale" n="9">E</hi>n el
                         pleito ques entre <lb break="yes"/>Alonso de montaluan
                             vezi<lb break="no"/>no de la ciudad de Seuilla <lb
@@ -6418,7 +6418,7 @@
                         <lb break="yes"/>y Juan de horozco su procurador ensu
                             nom<lb break="no"/>bre de la otra:</p>
                 </div>
-                <div type="chapitre">
+                <div type="chapitre" n="22">
                     <p><lb break="yes"/><hi rend="initiale" n="9">F</hi>allamos
                         que la sente<ex>n</ex><lb break="no"/>cia difinitiua
                         eneste pleyto <lb break="yes"/>dada y pronunciada por
