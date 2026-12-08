@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<collection xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:dc="http://purl.org/dc/terms/" identifier="text_HSMS-0186-0001">
+  <title>Razonamiento de las reales armas de los católicos reyes don Fernando y doña Isabel</title>
+  <dublinCore>
+    <dc:creator>García de Villalpando Antonio</dc:creator>
+    <dc:language>osp-x-med</dc:language>
+  </dublinCore>
+  <members>
+    <resource identifier="text_HSMS-0186-0001" filepath="./text_HSMS-0186-0001.xml">
+      <title>Razonamiento de las reales armas de los católicos reyes don Fernando y doña Isabel</title>
+      <description>García de Villalpando Antonio. (1482 a quo- 1492 ad quem). Razonamiento de las reales armas de los católicos reyes don Fernando y doña Isabel.</description>
+    </resource>
+  </members>
+</collection>
