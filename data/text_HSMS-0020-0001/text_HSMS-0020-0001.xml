@@ -221,9 +221,10 @@
             <refsDecl n="default">
                 <citeStructure match="/TEI/text/body/div" use="@n"
                     unit="bookpart">
-                    <citeStructure match="./div" use="@n" unit="act" delim="."/>
-                    <citeStructure match="./div" use="@n" unit="section"
-                        delim="."/>
+                    <citeStructure match="./div" use="@n" unit="act" delim=".">
+                        <citeStructure match="./div" use="@n" unit="section"
+                            delim="."/>
+                    </citeStructure>
                 </citeStructure>
             </refsDecl>
             <classDecl>
@@ -270,7 +271,7 @@
     </teiHeader>
     <text>
         <body>
-            <div type="page_titre">
+            <div type="page_titre" n="titlepage">
                 <pb n="1r"/>
                 <cb type="single-column"/>
                 <lb break="yes"/>
