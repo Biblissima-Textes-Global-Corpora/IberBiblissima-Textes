@@ -227,7 +227,7 @@
                 </citeStructure>
             </refsDecl>
             <refsDecl n="default">
-                <citeStructure match="/TEI/text/body/div" use="@type"
+                <citeStructure match="/TEI/text/body/div" use="@n"
                     unit="bookpart">
                     <citeStructure match="./div" use="@n" unit="book" delim=".">
                         <citeStructure match="./div" use="@n" unit="section"
@@ -1038,7 +1038,7 @@
                     />
                 </p>
             </div>
-            <div type="texte">
+            <div type="texte" n="text">
                 <div type="livre" n="1">
                     <pb n="7r"
                         facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/WIP/facsimiles/HSMS-0126/pg_0013.pdf"/>
@@ -84367,7 +84367,7 @@
                     </div>
                 </div>
             </div>
-            <div type="colophon">
+            <div type="colophon" n="colophon">
                 <p><hi rend="initiale" n="4"/><hi rend="rubrique"><choice>
                             <sic>p</sic>
                             <corr/>
