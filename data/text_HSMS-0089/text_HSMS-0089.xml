@@ -272,8 +272,8 @@
             <refsDecl n="default">
                 <citeStructure match="/TEI/text/body/div" use="@type"
                     unit="bookpart">
-                    <citeStructure match="./div" use="@n"
-                        unit="section"/>
+                    <citeStructure match="./div" use="@n" unit="section"
+                        delim="."/>
                 </citeStructure>
             </refsDecl>
             <classDecl>
