@@ -4059,7 +4059,7 @@
                     </lg>
                 </sp>
             </div>
-            <div type="autre">
+            <div type="autre" n="autre1">
                 <head>
                     <lb break="yes"/>
                     <hi rend="rubrique">Fin</hi>
@@ -4157,7 +4157,7 @@
                     </lg>
                 </sp>
             </div>
-            <div type="autre">
+            <div type="autre" n="autre2">
                 <head>
                     <lb break="yes"/>
                     <hi rend="rubrique">Villancico</hi>
