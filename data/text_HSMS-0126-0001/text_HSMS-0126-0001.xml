@@ -77747,18 +77747,18 @@
                                         cruz<g ref="#calderon1"/>
                                 </hi>
                             </head>
-                            <p><seg ana="#glose" hand="#self">El Rey don <lb
-                                        break="yes"/>alo<ex>n</ex>so en segouia
-                                        <lb break="yes"/>de las penas era <lb
-                                        break="yes"/>de <choice>
+                            <p><seg ana="#glose"><add hand="#self">El Rey don
+                                        <lb break="yes"/>alo<ex>n</ex>so en
+                                        segouia <lb break="yes"/>de las penas
+                                        era <lb break="yes"/>de <choice>
                                         <corr>m</corr>
                                         <sic/>
-                                    </choice>jll çcc<hi rend="superscript"
+                                        </choice>jll çcc<hi rend="superscript"
                                         >o</hi> lxxxj <lb break="yes"/><g
                                         ref="#calderon1"/> El Rey don <lb
                                         break="yes"/>e<ex>n</ex>rriq<ex>ue</ex>
-                                    ij eodem t<ex>itul</ex><hi
-                                        rend="superscript">o</hi></seg><lb
+                                        ij eodem t<ex>itul</ex><hi
+                                        rend="superscript">o</hi></add></seg><lb
                                     break="yes"/><hi rend="initiale" n="4"/><choice>
                                     <sic>o</sic>
                                     <corr/>
