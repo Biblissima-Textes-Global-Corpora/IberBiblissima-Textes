@@ -6,28 +6,28 @@ Analysed folder: `data`
 
 | Indicator | Value |
 |---|---:|
-| Texts | 63 |
-| Folios (`pb`) | 14437 |
-| Columns (`cb`) | 19974 |
-| Lines (`lb`) | 663160 |
-| Divisions (`div`) | 17380 |
-| Tokens | 6 765 591 |
+| Texts | 64 |
+| Folios (`pb`) | 15019 |
+| Columns (`cb`) | 20555 |
+| Lines (`lb`) | 677716 |
+| Divisions (`div`) | 17463 |
+| Tokens | 6 879 306 |
 
 ## Translations / original works
 
 | Category | Texts | Folios | Tokens |
 |---|---:|---:|---:|
 | Translations | 8 | 2224 | 927 804 |
-| Original works | 55 | 12213 | 5 837 787 |
-| **Total** | **63** | **14437** | **6 765 591** |
+| Original works | 56 | 12795 | 5 951 502 |
+| **Total** | **64** | **15019** | **6 879 306** |
 
 ## Manuscripts / print
 
 | Category | Texts | Folios | Tokens |
 |---|---:|---:|---:|
 | Print | 10 | 1769 | 1 230 157 |
-| Manuscripts | 53 | 12668 | 5 535 434 |
-| **Total** | **63** | **14437** | **6 765 591** |
+| Manuscripts | 54 | 13250 | 5 649 149 |
+| **Total** | **64** | **15019** | **6 879 306** |
 
 ## Formal categorisation (catRef)
 
@@ -36,16 +36,16 @@ Analysed folder: `data`
 | Category | Texts | Folios | Tokens |
 |---|---:|---:|---:|
 | vers | 7 | 353 | 105 673 |
-| prose | 56 | 14084 | 6 659 918 |
-| **Total** | **63** | **14437** | **6 765 591** |
+| prose | 57 | 14666 | 6 773 633 |
+| **Total** | **64** | **15019** | **6 879 306** |
 
 ### Breakdown by class (all classes, no merging)
 
 | Category | Texts | Folios | Tokens |
 |---|---:|---:|---:|
 | vers | 7 | 353 | 105 673 |
-| prose | 56 | 14084 | 6 659 918 |
-| **Total** | **63** | **14437** | **6 765 591** |
+| prose | 57 | 14666 | 6 773 633 |
+| **Total** | **64** | **15019** | **6 879 306** |
 
 ## Genre (catRef)
 
@@ -58,8 +58,8 @@ Analysed folder: `data`
 | ficcion | 5 | 1215 | 410 536 |
 | cientifica | 10 | 1822 | 865 600 |
 | historica | 16 | 4561 | 2 353 540 |
-| juridica | 22 | 6094 | 2 895 878 |
-| **Total** | **63** | **14437** | **6 765 591** |
+| juridica | 23 | 6676 | 3 009 593 |
+| **Total** | **64** | **15019** | **6 879 306** |
 
 ### Breakdown by class (all classes, no merging)
 
@@ -73,12 +73,12 @@ Analysed folder: `data`
 | ficcion | 5 | 1215 | 410 536 |
 | cientifica | 10 | 1822 | 865 600 |
 | historica | 16 | 4561 | 2 353 540 |
-| juridica | 22 | 6094 | 2 895 878 |
-| **Total** | **63** | **14437** | **6 765 591** |
+| juridica | 23 | 6676 | 3 009 593 |
+| **Total** | **64** | **15019** | **6 879 306** |
 
 ## Classification of works by formal categorisation
 
-### prose (56)
+### prose (57)
 
 - Abreviación del Halconero
 - Apelación de Francisco Vázquez de Coronado
@@ -130,6 +130,8 @@ Analysed folder: `data`
                     Valladolid
 - Primer viaje de Cristóbal Colón
 - Probanza de méritos de Vicente de Zaldívar
+- Razonamiento de las reales armas de los católicos reyes
+                    don Fernando y doña Isabel
 - Relación de la jornada de Cíbola: version XML-TEI
 - Relación verdadera de la jornada de Omagua y
                     Dorado
@@ -223,7 +225,7 @@ Analysed folder: `data`
 - Residencia de Francisco Vázquez de Coronado
 - Tercer viaje de Cristóbal Colón
 
-### juridica (22)
+### juridica (23)
 
 - Ejecutoria de hidalguía de Alonso de Montalbán
 - Ejecutoria de hidalguía de Johan Garcia y la
@@ -248,6 +250,8 @@ Analysed folder: `data`
 - Ordenamiento de las tafurerías
 - Ordenanzas de buen gobierno de la villa de
                     Valladolid
+- Razonamiento de las reales armas de los católicos reyes
+                    don Fernando y doña Isabel
 - Siete partidas
 - Vidal Mayor
 
@@ -263,7 +267,7 @@ Analysed folder: `data`
 
 ## Classification of works: translations and originals
 
-### Original works (55)
+### Original works (56)
 
 - A Nuestra Señora de Guadalupe yendo a ella en
                     romería
@@ -319,6 +323,8 @@ Analysed folder: `data`
                     Valladolid
 - Primer viaje de Cristóbal Colón
 - Probanza de méritos de Vicente de Zaldívar
+- Razonamiento de las reales armas de los católicos reyes
+                    don Fernando y doña Isabel
 - Relación de la jornada de Cíbola: version XML-TEI
 - Relación verdadera de la jornada de Omagua y
                     Dorado
@@ -395,7 +401,7 @@ Analysed folder: `data`
 - Tragicomedia de Calisto y Melibea
 - Vida de la Madre Juana Inés de la Cruz
 
-### before 1500 (29)
+### before 1500 (30)
 
 - Carta a don Álvaro de Luna
 - Claros varones de Castilla
@@ -424,6 +430,8 @@ Analysed folder: `data`
 - Libro del tesoro *(translation)*
 - Lucidario
 - Ordenamiento de las tafurerías
+- Razonamiento de las reales armas de los católicos reyes
+                    don Fernando y doña Isabel
 - Strategematon - Arte de caballería *(translation)*
 - Vidal Mayor
 - Árbol de batallas *(translation)*
