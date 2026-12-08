@@ -190,7 +190,7 @@
                 </citeStructure>
             </refsDecl>
             <refsDecl n="default">
-                <citeStructure match="/TEI/text/body/div'" use="@n" unit="bookpart">
+                <citeStructure match="/TEI/text/body/div" use="@n" unit="bookpart">
                     <citeStructure match="./div" use="@n" unit="act" delim="."/>
                     <citeStructure match="./div" use="@n" unit="section" delim="."/>
                 </citeStructure>
