@@ -30,10 +30,10 @@ jobs:
       - name: Install HookTest
         run: |
             python -m pip install --upgrade pip
-            pip3 install hooktest==2.0.0rc0 dapytains==1.0.0rc5
+            pip3 install hooktest==2.0.0rc0 dapytains==1.0.0rc5 lxml
 
       - name: Run HookTest
-        run: hooktest collection.xml -v verbose
+        run: hooktest collection.xml -v verbose -f
 
   # ------------------------------------------------------------------
   # Job 2 : validation (stats, RelaxNG/Schematron)
@@ -48,14 +48,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
-      # 1. Génération du README (racine) et des statistiques (stats/)
-      - name: Generate README and corpus stats
-        run: python scripts/create_readme.py data
-
-      # 2. Dépendances de validation
-      - name: Install lxml
-        run: pip install lxml
 
       - name: Install Jing (RelaxNG, parité oXygen)
         run: sudo apt-get install -y jing
