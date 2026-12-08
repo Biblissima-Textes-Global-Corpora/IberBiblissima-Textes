@@ -214,7 +214,7 @@
             <refsDecl n="default">
                 <citeStructure match="/TEI/text/body/div" use="@type"
                     unit="bookpart">
-                    <citeStructure match="descendant::div" use="@n"
+                    <citeStructure match="./div" use="@n"
                         unit="chapter" delim="."/>
                 </citeStructure>
             </refsDecl>
