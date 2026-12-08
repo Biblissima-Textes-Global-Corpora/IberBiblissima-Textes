@@ -6,28 +6,28 @@ Analysed folder: `data`
 
 | Indicator | Value |
 |---|---:|
-| Texts | 64 |
-| Folios (`pb`) | 15019 |
-| Columns (`cb`) | 20555 |
-| Lines (`lb`) | 677716 |
-| Divisions (`div`) | 17464 |
-| Tokens | 6 879 306 |
+| Texts | 65 |
+| Folios (`pb`) | 15538 |
+| Columns (`cb`) | 21568 |
+| Lines (`lb`) | 718743 |
+| Divisions (`div`) | 18697 |
+| Tokens | 7 196 217 |
 
 ## Translations / original works
 
 | Category | Texts | Folios | Tokens |
 |---|---:|---:|---:|
 | Translations | 8 | 2224 | 927 804 |
-| Original works | 56 | 12795 | 5 951 502 |
-| **Total** | **64** | **15019** | **6 879 306** |
+| Original works | 57 | 13314 | 6 268 413 |
+| **Total** | **65** | **15538** | **7 196 217** |
 
 ## Manuscripts / print
 
 | Category | Texts | Folios | Tokens |
 |---|---:|---:|---:|
-| Print | 10 | 1769 | 1 230 157 |
+| Print | 11 | 2288 | 1 547 068 |
 | Manuscripts | 54 | 13250 | 5 649 149 |
-| **Total** | **64** | **15019** | **6 879 306** |
+| **Total** | **65** | **15538** | **7 196 217** |
 
 ## Formal categorisation (catRef)
 
@@ -36,16 +36,16 @@ Analysed folder: `data`
 | Category | Texts | Folios | Tokens |
 |---|---:|---:|---:|
 | vers | 7 | 353 | 105 673 |
-| prose | 57 | 14666 | 6 773 633 |
-| **Total** | **64** | **15019** | **6 879 306** |
+| prose | 58 | 15185 | 7 090 544 |
+| **Total** | **65** | **15538** | **7 196 217** |
 
 ### Breakdown by class (all classes, no merging)
 
 | Category | Texts | Folios | Tokens |
 |---|---:|---:|---:|
 | vers | 7 | 353 | 105 673 |
-| prose | 57 | 14666 | 6 773 633 |
-| **Total** | **64** | **15019** | **6 879 306** |
+| prose | 58 | 15185 | 7 090 544 |
+| **Total** | **65** | **15538** | **7 196 217** |
 
 ## Genre (catRef)
 
@@ -58,8 +58,8 @@ Analysed folder: `data`
 | ficcion | 5 | 1215 | 410 536 |
 | cientifica | 10 | 1822 | 865 600 |
 | historica | 16 | 4561 | 2 353 540 |
-| juridica | 23 | 6676 | 3 009 593 |
-| **Total** | **64** | **15019** | **6 879 306** |
+| juridica | 24 | 7195 | 3 326 504 |
+| **Total** | **65** | **15538** | **7 196 217** |
 
 ### Breakdown by class (all classes, no merging)
 
@@ -73,12 +73,12 @@ Analysed folder: `data`
 | ficcion | 5 | 1215 | 410 536 |
 | cientifica | 10 | 1822 | 865 600 |
 | historica | 16 | 4561 | 2 353 540 |
-| juridica | 23 | 6676 | 3 009 593 |
-| **Total** | **64** | **15019** | **6 879 306** |
+| juridica | 24 | 7195 | 3 326 504 |
+| **Total** | **65** | **15538** | **7 196 217** |
 
 ## Classification of works by formal categorisation
 
-### prose (57)
+### prose (58)
 
 - Abreviación del Halconero
 - Apelación de Francisco Vázquez de Coronado
@@ -128,6 +128,7 @@ Analysed folder: `data`
 - Ordenamiento de las tafurerías
 - Ordenanzas de buen gobierno de la villa de
                     Valladolid
+- Ordenanzas reales
 - Primer viaje de Cristóbal Colón
 - Probanza de méritos de Vicente de Zaldívar
 - Razonamiento de las reales armas de los católicos reyes
@@ -225,7 +226,7 @@ Analysed folder: `data`
 - Residencia de Francisco Vázquez de Coronado
 - Tercer viaje de Cristóbal Colón
 
-### juridica (23)
+### juridica (24)
 
 - Ejecutoria de hidalguía de Alonso de Montalbán
 - Ejecutoria de hidalguía de Johan Garcia y la
@@ -250,6 +251,7 @@ Analysed folder: `data`
 - Ordenamiento de las tafurerías
 - Ordenanzas de buen gobierno de la villa de
                     Valladolid
+- Ordenanzas reales
 - Razonamiento de las reales armas de los católicos reyes
                     don Fernando y doña Isabel
 - Siete partidas
@@ -267,7 +269,7 @@ Analysed folder: `data`
 
 ## Classification of works: translations and originals
 
-### Original works (56)
+### Original works (57)
 
 - A Nuestra Señora de Guadalupe yendo a ella en
                     romería
@@ -321,6 +323,7 @@ Analysed folder: `data`
 - Ordenamiento de las tafurerías
 - Ordenanzas de buen gobierno de la villa de
                     Valladolid
+- Ordenanzas reales
 - Primer viaje de Cristóbal Colón
 - Probanza de méritos de Vicente de Zaldívar
 - Razonamiento de las reales armas de los católicos reyes
@@ -351,7 +354,7 @@ Analysed folder: `data`
 
 ## Classification of works: before / after 1500
 
-### (no date) (15)
+### (no date) (16)
 
 - Apelación de Francisco Vázquez de Coronado
 - Arte nuevo para criar seda
@@ -366,6 +369,7 @@ Analysed folder: `data`
 - Instrucción y regimiento de guerra
 - Ordenanzas de buen gobierno de la villa de
                     Valladolid
+- Ordenanzas reales
 - Relación verdadera de la jornada de Omagua y
                     Dorado
 - Residencia de Francisco Vázquez de Coronado
